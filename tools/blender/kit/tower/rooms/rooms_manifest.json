@@ -1,0 +1,2363 @@
+{
+ "songwriter": {
+  "file": "res://assets/tower/rooms/songwriter.glb",
+  "title": "The Songwriter's Room",
+  "guest": "A musician who checked in halfway through a song and is still trying to finish it.",
+  "height": 3.0,
+  "hint": "the same four notes, over and over",
+  "footprint": {
+   "min": [
+    -2.2,
+    -0.35,
+    0.25
+   ],
+   "max": [
+    5.25,
+    3.7,
+    10.91
+   ]
+  },
+  "triangles": 16938,
+  "slots": [
+   "black",
+   "brass",
+   "bulb",
+   "cobalt_enamel",
+   "glass_dark",
+   "gr_crimson_boards",
+   "gr_crimson_tile",
+   "gr_jade_plaster",
+   "gr_jade_tile",
+   "gr_quilt_navy",
+   "gr_sheet_music",
+   "gr_swirl_carpet",
+   "jade_enamel",
+   "lamp_green",
+   "leather",
+   "linen",
+   "linen_stripe",
+   "night_window",
+   "paper",
+   "plaster_dark",
+   "porcelain",
+   "shade_inner",
+   "steel",
+   "tile_checker",
+   "tile_crimson",
+   "window_dim",
+   "wood_dark",
+   "wood_red"
+  ],
+  "colliders": [
+   [
+    0.575,
+    -0.15,
+    3.25,
+    5.05,
+    0.3,
+    5.9,
+    0.0,
+    0.0
+   ],
+   [
+    -2.0,
+    1.5,
+    6.3,
+    0.3,
+    3.0,
+    0.2,
+    0.0,
+    0.0
+   ],
+   [
+    -1.1,
+    0.575,
+    6.3,
+    1.5,
+    1.15,
+    0.2,
+    0.0,
+    0.0
+   ],
+   [
+    -1.1,
+    2.675,
+    6.3,
+    1.5,
+    0.65,
+    0.2,
+    0.0,
+    0.0
+   ],
+   [
+    -0.225,
+    1.5,
+    6.3,
+    0.25,
+    3.0,
+    0.2,
+    0.0,
+    0.0
+   ],
+   [
+    1.3,
+    2.775,
+    6.3,
+    2.8,
+    0.45,
+    0.2,
+    0.0,
+    0.0
+   ],
+   [
+    3.0,
+    1.5,
+    6.3,
+    0.6,
+    3.0,
+    0.2,
+    0.0,
+    0.0
+   ],
+   [
+    -2.05,
+    1.5,
+    3.25,
+    0.2,
+    3.0,
+    5.9,
+    0.0,
+    0.0
+   ],
+   [
+    3.2,
+    1.5,
+    2.0,
+    0.2,
+    3.0,
+    3.4,
+    0.0,
+    0.0
+   ],
+   [
+    3.2,
+    2.65,
+    4.125,
+    0.2,
+    0.7,
+    0.85,
+    0.0,
+    0.0
+   ],
+   [
+    3.2,
+    1.5,
+    5.375,
+    0.2,
+    3.0,
+    1.65,
+    0.0,
+    0.0
+   ],
+   [
+    1.3,
+    -0.15,
+    6.55,
+    2.8,
+    0.3,
+    0.7,
+    0.0,
+    0.0
+   ],
+   [
+    1.3,
+    1.275,
+    6.975,
+    2.8,
+    2.55,
+    0.15,
+    0.0,
+    0.0
+   ],
+   [
+    -0.14,
+    1.275,
+    6.55,
+    0.08,
+    2.55,
+    0.7,
+    0.0,
+    0.0
+   ],
+   [
+    2.74,
+    1.275,
+    6.55,
+    0.08,
+    2.55,
+    0.7,
+    0.0,
+    0.0
+   ],
+   [
+    1.3,
+    0.4894,
+    6.25,
+    1.3,
+    0.9722,
+    0.5568,
+    3.1416,
+    0.0
+   ],
+   [
+    -1.38,
+    0.37,
+    4.85,
+    1.2,
+    0.74,
+    2.5,
+    0.0,
+    0.0
+   ],
+   [
+    -1.35,
+    0.252,
+    3.1,
+    0.846,
+    0.504,
+    0.486,
+    1.5708,
+    0.0
+   ],
+   [
+    4.05,
+    -0.15,
+    4.4,
+    1.9,
+    0.3,
+    3.6,
+    0.0,
+    0.0
+   ],
+   [
+    4.05,
+    1.3,
+    2.5,
+    1.9,
+    2.6,
+    0.2,
+    0.0,
+    0.0
+   ],
+   [
+    4.05,
+    1.3,
+    6.3,
+    1.9,
+    2.6,
+    0.2,
+    0.0,
+    0.0
+   ],
+   [
+    5.1,
+    1.3,
+    4.4,
+    0.2,
+    2.6,
+    3.6,
+    0.0,
+    0.0
+   ],
+   [
+    4.587,
+    0.41,
+    5.6,
+    0.44,
+    0.82,
+    0.646,
+    -1.5708,
+    0.0
+   ],
+   [
+    4.7,
+    0.5169,
+    4.3,
+    0.56,
+    1.0337,
+    0.44,
+    -1.5708,
+    0.0
+   ]
+  ],
+  "lights": [
+   {
+    "pos": [
+     0.5,
+     1.25,
+     6.45
+    ],
+    "color": [
+     0.55,
+     1.0,
+     0.45
+    ],
+    "energy": 1.8,
+    "range": 3.6,
+    "shadow": true,
+    "kind": "omni",
+    "atten": 1.0
+   },
+   {
+    "pos": [
+     -1.55,
+     1.75,
+     2.95
+    ],
+    "color": [
+     1.0,
+     0.7,
+     0.45
+    ],
+    "energy": 1.0,
+    "range": 5.5,
+    "shadow": true,
+    "kind": "omni",
+    "atten": 1.0
+   },
+   {
+    "pos": [
+     4.6,
+     2.0,
+     5.0
+    ],
+    "color": [
+     1.0,
+     0.78,
+     0.5
+    ],
+    "energy": 1.4,
+    "range": 3.2,
+    "shadow": false,
+    "kind": "omni",
+    "atten": 1.0
+   },
+   {
+    "pos": [
+     0.6,
+     2.6,
+     1.2
+    ],
+    "color": [
+     0.9,
+     0.3,
+     0.25
+    ],
+    "energy": 0.3,
+    "range": 5.0,
+    "shadow": false,
+    "kind": "omni",
+    "atten": 1.0
+   }
+  ],
+  "interactables": [
+   {
+    "id": "keyboard",
+    "pos": [
+     1.3,
+     1.0,
+     5.9
+    ],
+    "radius": 1.5,
+    "prompt": "Keyboard",
+    "lines": [
+     {
+      "speaker": "KEYBOARD",
+      "text": "One key still plays. It's the note you were about to hum."
+     },
+     {
+      "speaker": "KEYBOARD",
+      "text": "The rest are taped down. Someone was very sure about the one."
+     }
+    ]
+   },
+   {
+    "id": "sheet_music",
+    "pos": [
+     1.55,
+     1.1,
+     6.1
+    ],
+    "radius": 1.5,
+    "prompt": "Sheet music",
+    "lines": [
+     {
+      "speaker": "SHEET MUSIC",
+      "text": "Forty bars of the same chord, every one of them crossed out."
+     },
+     {
+      "speaker": "SHEET MUSIC",
+      "text": "At the bottom, in smaller writing: \"almost.\""
+     }
+    ]
+   },
+   {
+    "id": "window",
+    "pos": [
+     -1.1,
+     1.5,
+     5.5
+    ],
+    "radius": 1.5,
+    "prompt": "Blinds",
+    "lines": [
+     {
+      "speaker": "BLINDS",
+      "text": "The slats are bent outward, the way they bend when something leaves in a hurry."
+     },
+     {
+      "speaker": "BLINDS",
+      "text": "Or comes in."
+     }
+    ]
+   },
+   {
+    "id": "bed",
+    "pos": [
+     -1.0,
+     1.0,
+     4.4
+    ],
+    "radius": 1.5,
+    "prompt": "Bed",
+    "lines": [
+     {
+      "speaker": "BED",
+      "text": "Still warm. The sheets say nobody has slept here in years."
+     }
+    ]
+   }
+  ],
+  "routes": [
+   [
+    [
+     0,
+     0.0,
+     0.4
+    ],
+    [
+     0,
+     0.0,
+     2.0
+    ],
+    [
+     1.2,
+     0.0,
+     4.0
+    ],
+    [
+     1.2,
+     0.0,
+     5.4
+    ],
+    [
+     2.4,
+     0.0,
+     4.1
+    ],
+    [
+     3.5,
+     0.0,
+     4.1
+    ],
+    [
+     3.9,
+     0.0,
+     3.4
+    ]
+   ]
+  ],
+  "anims": [
+   {
+    "node": "anim_bath_door",
+    "type": "sway",
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "amp": 0.06,
+    "speed": 0.11,
+    "base": -0.9
+   }
+  ],
+  "labels": [],
+  "special": {},
+  "swaps": [
+   {},
+   {
+    "gr_crimson_boards": "gr_teal_hatch",
+    "gr_crimson_tile": "gr_navy_tile"
+   },
+   {
+    "gr_jade_plaster": "gr_pink_tile",
+    "gr_quilt_navy": "gr_plaid_yellow"
+   },
+   {
+    "gr_crimson_boards": "wallpaper_plum",
+    "gr_swirl_carpet": "gr_greek_carpet"
+   }
+  ],
+  "pictures": {},
+  "particles": [],
+  "shots": [
+   {
+    "eye": [
+     -0.3,
+     1.65,
+     1.5
+    ],
+    "at": [
+     -0.2,
+     1.2,
+     5.5
+    ]
+   },
+   {
+    "eye": [
+     2.3,
+     1.6,
+     2.0
+    ],
+    "at": [
+     -1.4,
+     1.4,
+     5.8
+    ]
+   }
+  ],
+  "mirror": true,
+  "fallback": false
+ },
+ "ledger": {
+  "file": "res://assets/tower/rooms/ledger.glb",
+  "title": "The Night Clerk's Room",
+  "guest": "The clerk who writes down every arrival, and never once saw the front of the hotel.",
+  "height": 3.1,
+  "hint": "letters on the mat",
+  "footprint": {
+   "min": [
+    -2.2,
+    -0.35,
+    0.25
+   ],
+   "max": [
+    11.95,
+    3.4,
+    7.639
+   ]
+  },
+  "triangles": 22780,
+  "slots": [
+   "black",
+   "brass",
+   "bulb",
+   "cobalt_enamel",
+   "door_paint",
+   "glass_dark",
+   "gr_crimson_boards",
+   "gr_crimson_tile",
+   "gr_greek_carpet",
+   "gr_jade_tile",
+   "gr_ledger",
+   "gr_pink_sheer",
+   "gr_plaid_yellow",
+   "gr_quilt_navy",
+   "jade_enamel",
+   "lamp_green",
+   "leather",
+   "linen",
+   "linen_stripe",
+   "night_window",
+   "paper",
+   "picture",
+   "plaster_dark",
+   "porcelain",
+   "shade_inner",
+   "steel",
+   "tile_crimson",
+   "velvet_rust",
+   "window_glow",
+   "wood_dark",
+   "wood_red"
+  ],
+  "colliders": [
+   [
+    1.225,
+    -0.15,
+    3.65,
+    6.35,
+    0.3,
+    6.7,
+    0.0,
+    0.0
+   ],
+   [
+    1.225,
+    1.55,
+    7.1,
+    6.75,
+    3.1,
+    0.2,
+    0.0,
+    0.0
+   ],
+   [
+    -2.05,
+    1.55,
+    3.65,
+    0.2,
+    3.1,
+    6.7,
+    0.0,
+    0.0
+   ],
+   [
+    4.525,
+    -0.15,
+    3.65,
+    0.25,
+    0.3,
+    6.7,
+    0.0,
+    0.0
+   ],
+   [
+    4.75,
+    1.55,
+    3.65,
+    0.2,
+    3.1,
+    6.7,
+    0.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.37,
+    3.9,
+    2.0,
+    0.74,
+    1.1,
+    0.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.5207,
+    4.876,
+    0.44,
+    1.0438,
+    0.472,
+    3.1416,
+    0.0
+   ],
+   [
+    -1.35,
+    0.37,
+    5.85,
+    1.15,
+    0.74,
+    2.1,
+    0.0,
+    0.0
+   ],
+   [
+    -1.6,
+    0.335,
+    4.4525,
+    0.54,
+    0.61,
+    0.465,
+    0,
+    0.0
+   ],
+   [
+    0.9,
+    0.975,
+    6.75,
+    1.2,
+    1.95,
+    0.5,
+    0.0,
+    0.0
+   ],
+   [
+    3.8,
+    0.5169,
+    6.73,
+    0.56,
+    1.0337,
+    0.44,
+    3.1416,
+    0.0
+   ]
+  ],
+  "lights": [
+   {
+    "pos": [
+     0.8,
+     1.1,
+     4.1
+    ],
+    "color": [
+     1.0,
+     0.82,
+     0.5
+    ],
+    "energy": 1.7,
+    "range": 4.5,
+    "shadow": true,
+    "kind": "omni",
+    "atten": 1.0
+   },
+   {
+    "pos": [
+     -1.6,
+     1.1,
+     4.45
+    ],
+    "color": [
+     1.0,
+     0.78,
+     0.45
+    ],
+    "energy": 0.8,
+    "range": 3.0,
+    "shadow": false,
+    "kind": "omni",
+    "atten": 1.0
+   },
+   {
+    "pos": [
+     6.4,
+     2.2,
+     3.65
+    ],
+    "color": [
+     1.0,
+     0.7,
+     0.4
+    ],
+    "energy": 1.6,
+    "range": 4.0,
+    "shadow": false,
+    "kind": "omni",
+    "atten": 1.0
+   },
+   {
+    "pos": [
+     9.4,
+     1.5,
+     3.65
+    ],
+    "color": [
+     1.0,
+     0.65,
+     0.35
+    ],
+    "energy": 1.0,
+    "range": 3.0,
+    "shadow": false,
+    "kind": "omni",
+    "atten": 1.0
+   },
+   {
+    "pos": [
+     3.8,
+     1.6,
+     3.6
+    ],
+    "color": [
+     1.0,
+     0.45,
+     0.7
+    ],
+    "energy": 0.6,
+    "range": 3.5,
+    "shadow": false,
+    "kind": "omni",
+    "atten": 1.0
+   }
+  ],
+  "interactables": [
+   {
+    "id": "ledger",
+    "pos": [
+     0.9,
+     1.0,
+     3.0
+    ],
+    "radius": 1.5,
+    "prompt": "Ledger",
+    "lines": [
+     {
+      "speaker": "LEDGER",
+      "text": "Tonight's arrivals. The ink on the last line is still wet."
+     },
+     {
+      "speaker": "LEDGER",
+      "text": "It's your name. They spelled it wrong, the way your grandmother did."
+     }
+    ]
+   },
+   {
+    "id": "keys",
+    "pos": [
+     1.5,
+     1.0,
+     3.0
+    ],
+    "radius": 1.5,
+    "prompt": "Keys",
+    "lines": [
+     {
+      "speaker": "KEYS",
+      "text": "Six brass keys, tagged for rooms that have not been built yet."
+     }
+    ]
+   },
+   {
+    "id": "fish",
+    "pos": [
+     1.6,
+     1.0,
+     3.3
+    ],
+    "radius": 1.5,
+    "prompt": "Porcelain fish",
+    "lines": [
+     {
+      "speaker": "PORCELAIN FISH",
+      "text": "A paperweight. It's warm, like something pretending not to be alive."
+     }
+    ]
+   },
+   {
+    "id": "curtain",
+    "pos": [
+     3.7,
+     1.2,
+     3.0
+    ],
+    "radius": 1.6,
+    "prompt": "Curtains",
+    "lines": [
+     {
+      "speaker": "CURTAINS",
+      "text": "Behind the curtains the corridor keeps going. It goes further than the room does."
+     }
+    ]
+   },
+   {
+    "id": "catalogue",
+    "pos": [
+     0.9,
+     1.0,
+     6.0
+    ],
+    "radius": 1.5,
+    "prompt": "Card catalogue",
+    "lines": [
+     {
+      "speaker": "CARD CATALOGUE",
+      "text": "Every drawer is labelled with a date. Tomorrow is empty."
+     }
+    ]
+   }
+  ],
+  "routes": [
+   [
+    [
+     0,
+     0.0,
+     0.4
+    ],
+    [
+     0,
+     0.0,
+     2.6
+    ],
+    [
+     -0.35,
+     0.0,
+     3.4
+    ],
+    [
+     -0.35,
+     0.0,
+     5.6
+    ],
+    [
+     2.6,
+     0.0,
+     5.6
+    ],
+    [
+     3.7,
+     0.0,
+     4.0
+    ],
+    [
+     3.8,
+     0.0,
+     1.4
+    ]
+   ]
+  ],
+  "anims": [],
+  "labels": [],
+  "special": {
+   "gr_pink_sheer": "sheer"
+  },
+  "swaps": [
+   {},
+   {
+    "gr_jade_tile": "tile_teal",
+    "gr_greek_carpet": "carpet"
+   },
+   {
+    "gr_pink_sheer": "gr_pink_sheer",
+    "jade_enamel": "cobalt_enamel",
+    "gr_jade_tile": "gr_crimson_boards"
+   }
+  ],
+  "pictures": {},
+  "particles": [],
+  "shots": [
+   {
+    "eye": [
+     -0.4,
+     1.65,
+     1.5
+    ],
+    "at": [
+     2.2,
+     1.0,
+     4.4
+    ]
+   },
+   {
+    "eye": [
+     -1.3,
+     1.7,
+     3.0
+    ],
+    "at": [
+     5.5,
+     1.5,
+     4.4
+    ]
+   }
+  ],
+  "mirror": true,
+  "fallback": false
+ },
+ "porch": {
+  "file": "res://assets/tower/rooms/porch.glb",
+  "title": "The Porch",
+  "guest": "Somebody who only ever wanted to sit outside at noon.",
+  "height": 5.0,
+  "hint": "daylight under the door",
+  "footprint": {
+   "min": [
+    -2.2,
+    -0.35,
+    0.25
+   ],
+   "max": [
+    7.65,
+    5.3,
+    10.25
+   ]
+  },
+  "triangles": 22114,
+  "slots": [
+   "black",
+   "brass",
+   "bulb",
+   "cobalt_enamel",
+   "daylight",
+   "gr_clock_face",
+   "gr_pink_tile",
+   "gr_plaid_yellow",
+   "gr_porch_paint",
+   "gr_rag_rug",
+   "gr_swirl_carpet",
+   "gr_void_hatch",
+   "gr_window_noon",
+   "jade_enamel",
+   "jade_top",
+   "linen",
+   "paper",
+   "picture",
+   "picture_landscape",
+   "porcelain",
+   "shade_inner",
+   "steel",
+   "tile_crimson",
+   "velvet_rust",
+   "wood_dark",
+   "wood_red"
+  ],
+  "colliders": [
+   [
+    2.725,
+    -0.15,
+    5.15,
+    9.35,
+    0.3,
+    9.7,
+    0.0,
+    0.0
+   ],
+   [
+    2.725,
+    2.5,
+    10.1,
+    9.75,
+    5.0,
+    0.2,
+    0.0,
+    0.0
+   ],
+   [
+    -2.05,
+    2.5,
+    5.15,
+    0.2,
+    5.0,
+    9.7,
+    0.0,
+    0.0
+   ],
+   [
+    7.5,
+    2.5,
+    5.15,
+    0.2,
+    5.0,
+    9.7,
+    0.0,
+    0.0
+   ],
+   [
+    3.4,
+    0.25,
+    5.9,
+    4.4,
+    0.5,
+    4.0,
+    0.0,
+    0.0
+   ],
+   [
+    3.4,
+    0.1969,
+    3.5029,
+    2.0,
+    0.12,
+    1.0735,
+    0.0,
+    -0.4845
+   ],
+   [
+    1.3,
+    2.0,
+    4.0,
+    0.16,
+    3.0,
+    0.16,
+    0.0,
+    0.0
+   ],
+   [
+    5.5,
+    2.0,
+    4.0,
+    0.16,
+    3.0,
+    0.16,
+    0.0,
+    0.0
+   ],
+   [
+    1.3,
+    2.0,
+    7.8,
+    0.16,
+    3.0,
+    0.16,
+    0.0,
+    0.0
+   ],
+   [
+    5.5,
+    2.0,
+    7.8,
+    0.16,
+    3.0,
+    0.16,
+    0.0,
+    0.0
+   ],
+   [
+    1.3,
+    1.0,
+    5.9,
+    0.08,
+    1.0,
+    3.88,
+    0.0,
+    0.0
+   ],
+   [
+    5.5,
+    1.0,
+    5.9,
+    0.08,
+    1.0,
+    3.88,
+    0.0,
+    0.0
+   ],
+   [
+    3.4,
+    1.0,
+    7.8,
+    4.28,
+    1.0,
+    0.08,
+    0.0,
+    0.0
+   ],
+   [
+    1.85,
+    1.0,
+    4.0,
+    1.18,
+    1.0,
+    0.08,
+    0.0,
+    0.0
+   ],
+   [
+    4.95,
+    1.0,
+    4.0,
+    1.18,
+    1.0,
+    0.08,
+    0.0,
+    0.0
+   ],
+   [
+    3.6,
+    1.0,
+    6.3,
+    0.6,
+    1.0,
+    0.8,
+    0.0,
+    0.0
+   ],
+   [
+    -1.0,
+    0.37,
+    5.4,
+    1.25,
+    0.74,
+    2.1,
+    -1.5708,
+    0.0
+   ],
+   [
+    -1.5487,
+    0.26,
+    3.9566,
+    0.45,
+    0.52,
+    0.4635,
+    0.2,
+    0.0
+   ],
+   [
+    -0.825,
+    0.525,
+    9.75,
+    1.35,
+    1.05,
+    0.5,
+    0.0,
+    0.0
+   ],
+   [
+    6.2,
+    0.4752,
+    9.596,
+    2.04,
+    0.9504,
+    0.608,
+    3.1416,
+    0.0
+   ],
+   [
+    7.005,
+    0.8438,
+    7.4,
+    0.7,
+    1.5875,
+    0.69,
+    -1.5708,
+    0.0
+   ]
+  ],
+  "lights": [
+   {
+    "pos": [
+     3.4,
+     3.4,
+     5.9
+    ],
+    "color": [
+     1.0,
+     0.95,
+     0.78
+    ],
+    "energy": 5.0,
+    "range": 6.5,
+    "shadow": true,
+    "kind": "spot",
+    "atten": 1.0,
+    "dir": [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    "angle": 55
+   },
+   {
+    "pos": [
+     3.4,
+     2.4,
+     5.9
+    ],
+    "color": [
+     1.0,
+     0.9,
+     0.7
+    ],
+    "energy": 1.6,
+    "range": 5.0,
+    "shadow": false,
+    "kind": "omni",
+    "atten": 1.0
+   },
+   {
+    "pos": [
+     -1.1,
+     1.6,
+     9.5
+    ],
+    "color": [
+     1.0,
+     0.7,
+     0.4
+    ],
+    "energy": 1.1,
+    "range": 3.6,
+    "shadow": true,
+    "kind": "omni",
+    "atten": 1.0
+   },
+   {
+    "pos": [
+     6.2,
+     2.2,
+     9.3
+    ],
+    "color": [
+     0.7,
+     1.0,
+     0.55
+    ],
+    "energy": 1.3,
+    "range": 3.6,
+    "shadow": false,
+    "kind": "omni",
+    "atten": 1.0
+   },
+   {
+    "pos": [
+     -1.45,
+     2.3,
+     7.4
+    ],
+    "color": [
+     1.0,
+     0.92,
+     0.45
+    ],
+    "energy": 0.7,
+    "range": 3.0,
+    "shadow": false,
+    "kind": "omni",
+    "atten": 1.0
+   }
+  ],
+  "interactables": [
+   {
+    "id": "rocker",
+    "pos": [
+     3.6,
+     1.4,
+     5.6
+    ],
+    "radius": 1.5,
+    "prompt": "Rocking chair",
+    "lines": [
+     {
+      "speaker": "ROCKING CHAIR",
+      "text": "It rocks by itself. Somebody is getting the most out of a nice day."
+     }
+    ]
+   },
+   {
+    "id": "porch",
+    "pos": [
+     3.4,
+     1.2,
+     3.3
+    ],
+    "radius": 1.7,
+    "prompt": "Porch",
+    "lines": [
+     {
+      "speaker": "PORCH",
+      "text": "It's noon on the porch. It's been noon on the porch for a while."
+     },
+     {
+      "speaker": "PORCH",
+      "text": "Out here it smells like cut grass and a road you used to know."
+     }
+    ]
+   },
+   {
+    "id": "painting",
+    "pos": [
+     -1.35,
+     1.6,
+     7.4
+    ],
+    "radius": 1.5,
+    "prompt": "Painting",
+    "lines": [
+     {
+      "speaker": "PAINTING",
+      "text": "A window, painted shut. The light comes through anyway."
+     }
+    ]
+   },
+   {
+    "id": "far_door",
+    "pos": [
+     4.0,
+     1.2,
+     9.2
+    ],
+    "radius": 1.5,
+    "prompt": "Door",
+    "lines": [
+     {
+      "speaker": "DOOR",
+      "text": "It opens onto the back of itself."
+     }
+    ]
+   },
+   {
+    "id": "bed",
+    "pos": [
+     -0.4,
+     1.0,
+     4.9
+    ],
+    "radius": 1.5,
+    "prompt": "Bed",
+    "lines": [
+     {
+      "speaker": "BED",
+      "text": "Made up tight. The slippers point at the porch."
+     }
+    ]
+   }
+  ],
+  "routes": [
+   [
+    [
+     0,
+     0.0,
+     0.4
+    ],
+    [
+     0,
+     0.0,
+     2.0
+    ],
+    [
+     3.4,
+     0.0,
+     2.7
+    ],
+    [
+     3.4,
+     0.0,
+     2.95
+    ],
+    [
+     3.4,
+     0.5,
+     3.9
+    ],
+    [
+     3.4,
+     0.5,
+     4.7
+    ],
+    [
+     2.0,
+     0.5,
+     5.3
+    ],
+    [
+     2.0,
+     0.5,
+     7.2
+    ]
+   ],
+   [
+    [
+     0,
+     0.0,
+     1.6
+    ],
+    [
+     4.6,
+     0.0,
+     2.2
+    ],
+    [
+     6.2,
+     0.0,
+     2.6
+    ],
+    [
+     6.2,
+     0.0,
+     8.4
+    ]
+   ],
+   [
+    [
+     0,
+     0.0,
+     1.6
+    ],
+    [
+     0.6,
+     0.0,
+     3.1
+    ],
+    [
+     0.6,
+     0.0,
+     8.6
+    ]
+   ]
+  ],
+  "anims": [
+   {
+    "node": "anim_rocker",
+    "type": "sway",
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "amp": 0.09,
+    "speed": 0.32
+   }
+  ],
+  "labels": [],
+  "special": {
+   "gr_window_noon": "glow:1.2"
+  },
+  "swaps": [
+   {},
+   {
+    "gr_plaid_yellow": "gr_quilt_navy",
+    "gr_pink_tile": "tile_checker"
+   },
+   {
+    "gr_porch_paint": "wood_red",
+    "gr_void_hatch": "gr_chained_wall"
+   }
+  ],
+  "pictures": {},
+  "particles": [],
+  "shots": [
+   {
+    "eye": [
+     -0.3,
+     1.7,
+     1.5
+    ],
+    "at": [
+     3.4,
+     1.6,
+     6.0
+    ]
+   },
+   {
+    "eye": [
+     -1.3,
+     1.8,
+     8.7
+    ],
+    "at": [
+     4.6,
+     1.2,
+     4.0
+    ]
+   }
+  ],
+  "mirror": true,
+  "fallback": false
+ },
+ "split": {
+  "file": "res://assets/tower/rooms/split.glb",
+  "title": "The Double Booking",
+  "guest": "Two guests given the same room. Neither will move, so the room gave up and split.",
+  "height": 3.0,
+  "hint": "two pairs of shoes",
+  "footprint": {
+   "min": [
+    -2.2,
+    -0.65,
+    0.006
+   ],
+   "max": [
+    6.774,
+    3.3,
+    9.65
+   ]
+  },
+  "triangles": 6264,
+  "slots": [
+   "black",
+   "brass",
+   "bulb",
+   "cobalt_enamel",
+   "floor_gallery",
+   "glass_clear",
+   "gr_crimson_tile",
+   "gr_pink_tile",
+   "gr_plaid_yellow",
+   "gr_rose_paper",
+   "gr_swirl_bedspread",
+   "gr_swirl_carpet",
+   "gr_teal_hatch",
+   "gr_teal_slab",
+   "jade_enamel",
+   "leather",
+   "linen",
+   "linen_stripe",
+   "plaster_dark",
+   "porcelain",
+   "red_bulb",
+   "shade_inner",
+   "tile_checker",
+   "velvet_crimson",
+   "wood_dark",
+   "wood_red"
+  ],
+  "colliders": [
+   [
+    -0.9,
+    0.37,
+    7.6,
+    1.2,
+    0.74,
+    2.2,
+    0.0,
+    0.0
+   ],
+   [
+    0.35,
+    0.335,
+    9.0975,
+    0.54,
+    0.61,
+    0.465,
+    3.1416,
+    0.0
+   ],
+   [
+    0.6018,
+    0.13,
+    5.6057,
+    0.5,
+    0.26,
+    0.412,
+    0.3,
+    0.0
+   ],
+   [
+    4.3966,
+    0.37,
+    4.7536,
+    1.05,
+    0.74,
+    2.1,
+    1.1508,
+    0.0
+   ],
+   [
+    -2.05,
+    1.5,
+    4.85,
+    0.2,
+    3.0,
+    9.1,
+    0.0,
+    0.0
+   ],
+   [
+    0.9036,
+    1.5,
+    9.5,
+    0.2,
+    3.0,
+    5.7071,
+    1.5708,
+    0.0
+   ],
+   [
+    3.6714,
+    1.5,
+    1.4727,
+    0.2,
+    3.0,
+    6.2,
+    1.1508,
+    0.0
+   ],
+   [
+    3.4845,
+    1.5,
+    9.4937,
+    0.2,
+    3.0,
+    0.0,
+    1.5708,
+    0.0
+   ],
+   [
+    5.0845,
+    1.5,
+    6.156,
+    0.2,
+    3.0,
+    7.2,
+    -0.42,
+    0.0
+   ],
+   [
+    2.5,
+    -0.15,
+    6.0,
+    14,
+    0.3,
+    12,
+    0.0,
+    0.0
+   ],
+   [
+    2.2143,
+    0.42,
+    4.7,
+    1.1,
+    0.05,
+    0.55,
+    -0.21,
+    0.0
+   ]
+  ],
+  "lights": [
+   {
+    "pos": [
+     -0.5,
+     2.7,
+     3.4
+    ],
+    "color": [
+     1.0,
+     0.82,
+     0.55
+    ],
+    "energy": 1.7,
+    "range": 6.5,
+    "shadow": true,
+    "kind": "omni",
+    "atten": 1.0
+   },
+   {
+    "pos": [
+     0.35,
+     1.1,
+     9.05
+    ],
+    "color": [
+     1.0,
+     0.7,
+     0.42
+    ],
+    "energy": 0.9,
+    "range": 3.0,
+    "shadow": false,
+    "kind": "omni",
+    "atten": 1.0
+   },
+   {
+    "pos": [
+     4.3948,
+     2.0,
+     5.7385
+    ],
+    "color": [
+     1.0,
+     0.22,
+     0.15
+    ],
+    "energy": 2.0,
+    "range": 5.5,
+    "shadow": true,
+    "kind": "omni",
+    "atten": 1.0
+   }
+  ],
+  "interactables": [
+   {
+    "id": "cups",
+    "pos": [
+     2.2143,
+     1.0,
+     4.1
+    ],
+    "radius": 1.5,
+    "prompt": "Two cups",
+    "lines": [
+     {
+      "speaker": "TWO CUPS",
+      "text": "Two cups on one table. One is still warm."
+     },
+     {
+      "speaker": "TWO CUPS",
+      "text": "The other has lipstick on it, from somebody who isn't here."
+     }
+    ]
+   },
+   {
+    "id": "seam",
+    "pos": [
+     1.5071,
+     1.0,
+     2.5
+    ],
+    "radius": 1.3,
+    "prompt": "The seam",
+    "lines": [
+     {
+      "speaker": "THE SEAM",
+      "text": "The rooms don't quite meet. A draught comes up from between them, smelling of somebody else's house."
+     }
+    ]
+   },
+   {
+    "id": "neat_bed",
+    "pos": [
+     3.8505,
+     1.0,
+     3.5241
+    ],
+    "radius": 1.5,
+    "prompt": "Neat bed",
+    "lines": [
+     {
+      "speaker": "NEAT BED",
+      "text": "Hospital corners. Nobody on this side has ever slept in it."
+     }
+    ]
+   },
+   {
+    "id": "messy_bed",
+    "pos": [
+     -0.2,
+     1.0,
+     6.6
+    ],
+    "radius": 1.5,
+    "prompt": "Messy bed",
+    "lines": [
+     {
+      "speaker": "MESSY BED",
+      "text": "Kicked-off covers. Somebody on this side never stops sleeping in it."
+     }
+    ]
+   },
+   {
+    "id": "tapes",
+    "pos": [
+     0.6,
+     0.6,
+     5.0
+    ],
+    "radius": 1.5,
+    "prompt": "Tapes",
+    "lines": [
+     {
+      "speaker": "TAPES",
+      "text": "Mixtapes, all labelled FOR YOU. None of them say who."
+     }
+    ]
+   }
+  ],
+  "routes": [
+   [
+    [
+     0,
+     0.0,
+     0.4
+    ],
+    [
+     0,
+     0.0,
+     2.0
+    ],
+    [
+     -0.2,
+     0.0,
+     5.0
+    ]
+   ],
+   [
+    [
+     0,
+     0.0,
+     2.0
+    ],
+    [
+     1.0,
+     0.0,
+     3.0
+    ],
+    [
+     2.6679,
+     0.0,
+     3.0
+    ],
+    [
+     3.5978,
+     0.0,
+     2.8636
+    ]
+   ]
+  ],
+  "anims": [],
+  "labels": [],
+  "special": {
+   "glass_clear": "glass"
+  },
+  "swaps": [
+   {},
+   {
+    "gr_rose_paper": "gr_crimson_boards",
+    "gr_teal_hatch": "gr_jade_tile"
+   },
+   {
+    "gr_swirl_carpet": "gr_diamond_carpet",
+    "gr_teal_slab": "gr_navy_tile"
+   }
+  ],
+  "pictures": {},
+  "particles": [],
+  "shots": [
+   {
+    "eye": [
+     -0.3,
+     1.7,
+     1.5
+    ],
+    "at": [
+     2.0,
+     1.0,
+     6.5
+    ]
+   },
+   {
+    "eye": [
+     -1.4,
+     1.8,
+     8.6
+    ],
+    "at": [
+     3.4,
+     0.9,
+     3.4
+    ]
+   }
+  ],
+  "mirror": true,
+  "fallback": false
+ },
+ "pit": {
+  "file": "res://assets/tower/rooms/pit.glb",
+  "title": "The Insomniac",
+  "guest": "A guest who could not sleep and could not stop looking down.",
+  "height": 3.2,
+  "hint": "a draught pulling under the door",
+  "footprint": {
+   "min": [
+    -2.2,
+    -28.35,
+    0.25
+   ],
+   "max": [
+    5.45,
+    3.5,
+    7.85
+   ]
+  },
+  "triangles": 9744,
+  "slots": [
+   "black",
+   "brass",
+   "bulb",
+   "cobalt_enamel",
+   "glass_dark",
+   "gr_bubble_rubber",
+   "gr_clock_face",
+   "gr_crimson_tile",
+   "gr_ledger",
+   "gr_mattress_stripe",
+   "gr_pink_tile",
+   "gr_teal_peel",
+   "gr_void_hatch",
+   "jade_enamel",
+   "leather",
+   "linen",
+   "linen_stripe",
+   "paper",
+   "picture_landscape",
+   "plaster_dark",
+   "porcelain",
+   "red_bulb",
+   "steel",
+   "velvet_crimson",
+   "velvet_rust",
+   "wood_dark"
+  ],
+  "colliders": [
+   [
+    1.625,
+    1.6,
+    7.7,
+    7.55,
+    3.2,
+    0.2,
+    0.0,
+    0.0
+   ],
+   [
+    -2.05,
+    1.6,
+    3.95,
+    0.2,
+    3.2,
+    7.3,
+    0.0,
+    0.0
+   ],
+   [
+    5.3,
+    1.6,
+    3.95,
+    0.2,
+    3.2,
+    7.3,
+    0.0,
+    0.0
+   ],
+   [
+    1.625,
+    -0.15,
+    1.1,
+    7.15,
+    0.3,
+    1.6,
+    0.0,
+    0.0
+   ],
+   [
+    -1.025,
+    -0.15,
+    3.15,
+    1.85,
+    0.3,
+    2.5,
+    0.0,
+    0.0
+   ],
+   [
+    4.55,
+    -0.15,
+    3.15,
+    1.3,
+    0.3,
+    2.5,
+    0.0,
+    0.0
+   ],
+   [
+    1.625,
+    0.075,
+    6.4,
+    7.15,
+    0.75,
+    2.4,
+    0.0,
+    0.0
+   ],
+   [
+    -1.025,
+    0.1708,
+    4.8007,
+    1.85,
+    0.12,
+    1.0512,
+    0.0,
+    -0.4424
+   ],
+   [
+    4.55,
+    0.1708,
+    4.8007,
+    1.3,
+    0.12,
+    1.0512,
+    0.0,
+    -0.4424
+   ],
+   [
+    1.9,
+    0.6,
+    1.875,
+    4.1,
+    1.2,
+    0.15,
+    0.0,
+    0.0
+   ],
+   [
+    1.9,
+    0.6,
+    5.225,
+    4.1,
+    1.2,
+    0.15,
+    0.0,
+    0.0
+   ],
+   [
+    -0.125,
+    0.6,
+    3.55,
+    0.15,
+    1.2,
+    3.4,
+    0.0,
+    0.0
+   ],
+   [
+    3.925,
+    0.6,
+    3.55,
+    0.15,
+    1.2,
+    3.4,
+    0.0,
+    0.0
+   ],
+   [
+    -1.5495,
+    0.925,
+    1.4,
+    2.04,
+    1.85,
+    0.729,
+    1.5708,
+    0.0
+   ],
+   [
+    2.0,
+    0.48,
+    6.85,
+    1.05,
+    0.96,
+    2.1,
+    -1.5708,
+    0.0
+   ]
+  ],
+  "lights": [
+   {
+    "pos": [
+     4.8,
+     2.3,
+     5.9
+    ],
+    "color": [
+     1.0,
+     0.2,
+     0.14
+    ],
+    "energy": 2.6,
+    "range": 7.0,
+    "shadow": true,
+    "kind": "omni",
+    "atten": 1.0
+   },
+   {
+    "pos": [
+     -1.25,
+     1.6,
+     1.4
+    ],
+    "color": [
+     1.0,
+     0.78,
+     0.5
+    ],
+    "energy": 0.7,
+    "range": 2.8,
+    "shadow": false,
+    "kind": "omni",
+    "atten": 1.0
+   },
+   {
+    "pos": [
+     2.5,
+     -27.4,
+     3.15
+    ],
+    "color": [
+     1.0,
+     0.8,
+     0.5
+    ],
+    "energy": 0.8,
+    "range": 5.0,
+    "shadow": false,
+    "kind": "omni",
+    "atten": 1.0
+   }
+  ],
+  "interactables": [
+   {
+    "id": "pit",
+    "pos": [
+     1.6,
+     1.0,
+     1.4
+    ],
+    "radius": 1.6,
+    "prompt": "The pit",
+    "lines": [
+     {
+      "speaker": "THE PIT",
+      "text": "You can hear someone down there. They're also looking up."
+     },
+     {
+      "speaker": "THE PIT",
+      "text": "If you're quiet, you can hear them being quiet."
+     }
+    ]
+   },
+   {
+    "id": "radio",
+    "pos": [
+     4.2,
+     1.05,
+     6.6
+    ],
+    "radius": 1.5,
+    "prompt": "Radio",
+    "lines": [
+     {
+      "speaker": "RADIO",
+      "text": "Static, then a weather report for a town with no sky."
+     }
+    ]
+   },
+   {
+    "id": "robe",
+    "pos": [
+     -1.25,
+     1.4,
+     2.95
+    ],
+    "radius": 1.5,
+    "prompt": "Bathrobe",
+    "lines": [
+     {
+      "speaker": "BATHROBE",
+      "text": "Hotel issue. The pockets are full of sleeping pills that never worked."
+     }
+    ]
+   },
+   {
+    "id": "mattress",
+    "pos": [
+     2.0,
+     1.05,
+     5.9
+    ],
+    "radius": 1.5,
+    "prompt": "Mattress",
+    "lines": [
+     {
+      "speaker": "MATTRESS",
+      "text": "It faces the pit. Whoever slept here wanted to keep an eye on it."
+     }
+    ]
+   }
+  ],
+  "routes": [
+   [
+    [
+     0,
+     0.0,
+     0.4
+    ],
+    [
+     0,
+     0.0,
+     1.2
+    ],
+    [
+     4.5,
+     0.0,
+     1.3
+    ],
+    [
+     4.55,
+     0.0,
+     4.3
+    ],
+    [
+     4.55,
+     0.45,
+     5.25
+    ],
+    [
+     4.5,
+     0.45,
+     5.65
+    ],
+    [
+     2.0,
+     0.45,
+     5.75
+    ],
+    [
+     -1.0,
+     0.45,
+     5.75
+    ],
+    [
+     -1.0,
+     0.45,
+     5.25
+    ],
+    [
+     -1.0,
+     0.0,
+     4.3
+    ],
+    [
+     -0.55,
+     0.0,
+     2.6
+    ],
+    [
+     -0.55,
+     0.0,
+     1.2
+    ]
+   ]
+  ],
+  "anims": [],
+  "labels": [],
+  "special": {},
+  "swaps": [
+   {},
+   {
+    "gr_teal_peel": "gr_rose_paper",
+    "gr_bubble_rubber": "gr_greek_carpet"
+   },
+   {
+    "gr_teal_peel": "gr_chained_wall",
+    "red_bulb": "bulb"
+   }
+  ],
+  "pictures": {},
+  "particles": [],
+  "shots": [
+   {
+    "eye": [
+     -0.3,
+     1.7,
+     1.5
+    ],
+    "at": [
+     2.2,
+     0.6,
+     6.4
+    ]
+   },
+   {
+    "eye": [
+     4.4,
+     2.05,
+     6.9
+    ],
+    "at": [
+     0.5,
+     -2.0,
+     2.4
+    ]
+   }
+  ],
+  "mirror": true,
+  "fallback": false
+ }
+}

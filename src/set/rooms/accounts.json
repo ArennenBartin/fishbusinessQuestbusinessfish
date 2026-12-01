@@ -1,0 +1,750 @@
+{
+ "key": "accounts",
+ "name": "The accounts office",
+ "size": {
+  "w": 14.0,
+  "d": 10.0,
+  "h": 3.4
+ },
+ "model": "sets/accounts.glb",
+ "bgm": "moon tower",
+ "light": "indoor",
+ "camera": {
+  "pitchDeg": 34,
+  "fovDeg": 30,
+  "distance": 15
+ },
+ "fishStart": {
+  "x": 7.0,
+  "y": 0,
+  "z": 8.4
+ },
+ "pieces": [
+  {
+   "id": "floor",
+   "min": {
+    "x": -1,
+    "y": -1,
+    "z": -1
+   },
+   "max": {
+    "x": 15.0,
+    "y": 0,
+    "z": 11.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-n",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": -1
+   },
+   "max": {
+    "x": 15.0,
+    "y": 3.4,
+    "z": 0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 0
+   },
+   "max": {
+    "x": 0,
+    "y": 3.4,
+    "z": 10.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e",
+   "min": {
+    "x": 14.0,
+    "y": 0,
+    "z": 0
+   },
+   "max": {
+    "x": 15.0,
+    "y": 3.4,
+    "z": 10.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-s",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 10.0
+   },
+   "max": {
+    "x": 15.0,
+    "y": 6.4,
+    "z": 11.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "accounts-desk-0",
+   "min": {
+    "x": 3.0,
+    "y": 0.0,
+    "z": 1.7
+   },
+   "max": {
+    "x": 4.2,
+    "y": 0.75,
+    "z": 2.3
+   },
+   "look": "desk",
+   "name": "Desk",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Desk status: at work."
+    }
+   ],
+   "hit": [
+    {
+     "face": "",
+     "text": "\u2014 *thunk*"
+    }
+   ]
+  },
+  {
+   "id": "accounts-desk-1",
+   "min": {
+    "x": 6.4,
+    "y": 0.0,
+    "z": 1.7
+   },
+   "max": {
+    "x": 7.6,
+    "y": 0.75,
+    "z": 2.3
+   },
+   "look": "desk",
+   "name": "Desk",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Desk status: at work."
+    }
+   ],
+   "hit": [
+    {
+     "face": "",
+     "text": "\u2014 *thunk*"
+    }
+   ]
+  },
+  {
+   "id": "accounts-desk-2",
+   "min": {
+    "x": 9.8,
+    "y": 0.0,
+    "z": 1.7
+   },
+   "max": {
+    "x": 11.0,
+    "y": 0.75,
+    "z": 2.3
+   },
+   "look": "desk",
+   "name": "Desk",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Desk status: at work."
+    }
+   ],
+   "hit": [
+    {
+     "face": "",
+     "text": "\u2014 *thunk*"
+    }
+   ]
+  },
+  {
+   "id": "accounts-desk-3",
+   "min": {
+    "x": 4.7,
+    "y": 0.0,
+    "z": 5.3
+   },
+   "max": {
+    "x": 5.8999999999999995,
+    "y": 0.75,
+    "z": 5.8999999999999995
+   },
+   "look": "desk",
+   "name": "Desk",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Desk status: at work."
+    }
+   ],
+   "hit": [
+    {
+     "face": "",
+     "text": "\u2014 *thunk*"
+    }
+   ]
+  },
+  {
+   "id": "accounts-desk-4",
+   "min": {
+    "x": 8.1,
+    "y": 0.0,
+    "z": 5.3
+   },
+   "max": {
+    "x": 9.299999999999999,
+    "y": 0.75,
+    "z": 5.8999999999999995
+   },
+   "look": "desk",
+   "name": "Desk",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Desk status: at work."
+    }
+   ],
+   "hit": [
+    {
+     "face": "",
+     "text": "\u2014 *thunk*"
+    }
+   ]
+  },
+  {
+   "id": "cubbies-0",
+   "min": {
+    "x": 0.019999999999999934,
+    "y": -0.013,
+    "z": 1.3880000000000001
+   },
+   "max": {
+    "x": 0.42000000000000004,
+    "y": 1.9000000000000001,
+    "z": 3.0120000000000005
+   },
+   "look": "none",
+   "name": "Cubbies",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Cubbies status: full."
+    }
+   ],
+   "hit": [
+    {
+     "face": "",
+     "text": "\u2014 *thunk*"
+    }
+   ]
+  },
+  {
+   "id": "cubbies-1",
+   "min": {
+    "x": 0.019999999999999934,
+    "y": -0.013,
+    "z": 3.1879999999999997
+   },
+   "max": {
+    "x": 0.42000000000000004,
+    "y": 1.9000000000000001,
+    "z": 4.812
+   },
+   "look": "none",
+   "name": "Cubbies",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Cubbies status: full."
+    }
+   ],
+   "hit": [
+    {
+     "face": "",
+     "text": "\u2014 *thunk*"
+    }
+   ]
+  },
+  {
+   "id": "cubbies-2",
+   "min": {
+    "x": 0.019999999999999934,
+    "y": -0.013,
+    "z": 4.9879999999999995
+   },
+   "max": {
+    "x": 0.42000000000000004,
+    "y": 1.9000000000000001,
+    "z": 6.612
+   },
+   "look": "none",
+   "name": "Cubbies",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Cubbies status: full."
+    }
+   ],
+   "hit": [
+    {
+     "face": "",
+     "text": "\u2014 *thunk*"
+    }
+   ]
+  },
+  {
+   "id": "coat-rack",
+   "min": {
+    "x": 11.46,
+    "y": 0.0,
+    "z": 8.549999999999999
+   },
+   "max": {
+    "x": 13.34,
+    "y": 1.7000000000000002,
+    "z": 8.65
+   },
+   "look": "none",
+   "name": "Coat rack",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Coat rack status: waiting for coats."
+    }
+   ],
+   "hit": [
+    {
+     "face": "",
+     "text": "\u2014 *thunk*"
+    }
+   ]
+  },
+  {
+   "id": "coat-rack~1",
+   "min": {
+    "x": 12.251578947368422,
+    "y": 0.0,
+    "z": 8.35
+   },
+   "max": {
+    "x": 12.350526315789475,
+    "y": 1.6,
+    "z": 8.549999999999999
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "coat-rack~2",
+   "min": {
+    "x": 12.449473684210528,
+    "y": 0.0,
+    "z": 8.35
+   },
+   "max": {
+    "x": 12.548421052631578,
+    "y": 1.7000000000000002,
+    "z": 8.549999999999999
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "coat-rack~3",
+   "min": {
+    "x": 12.647368421052633,
+    "y": 0.0,
+    "z": 8.35
+   },
+   "max": {
+    "x": 12.746315789473684,
+    "y": 1.7000000000000002,
+    "z": 8.549999999999999
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "coat-rack~4",
+   "min": {
+    "x": 12.845263157894736,
+    "y": 0.0,
+    "z": 8.35
+   },
+   "max": {
+    "x": 12.94421052631579,
+    "y": 1.7000000000000002,
+    "z": 8.549999999999999
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "coat-rack~5",
+   "min": {
+    "x": 13.043157894736842,
+    "y": 0.0,
+    "z": 8.35
+   },
+   "max": {
+    "x": 13.142105263157895,
+    "y": 1.6,
+    "z": 8.549999999999999
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "coat-rack~6",
+   "min": {
+    "x": 11.558947368421054,
+    "y": 0.0,
+    "z": 8.65
+   },
+   "max": {
+    "x": 11.657894736842106,
+    "y": 1.6,
+    "z": 8.85
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "coat-rack~7",
+   "min": {
+    "x": 12.053684210526317,
+    "y": 0.0,
+    "z": 8.65
+   },
+   "max": {
+    "x": 12.15263157894737,
+    "y": 1.6,
+    "z": 8.85
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "coat-rack~8",
+   "min": {
+    "x": 12.251578947368422,
+    "y": 0.0,
+    "z": 8.65
+   },
+   "max": {
+    "x": 12.350526315789475,
+    "y": 1.6,
+    "z": 8.85
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "coat-rack~9",
+   "min": {
+    "x": 12.449473684210528,
+    "y": 0.0,
+    "z": 8.65
+   },
+   "max": {
+    "x": 12.548421052631578,
+    "y": 1.7000000000000002,
+    "z": 8.85
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "coat-rack~10",
+   "min": {
+    "x": 12.647368421052633,
+    "y": 0.0,
+    "z": 8.65
+   },
+   "max": {
+    "x": 12.746315789473684,
+    "y": 1.7000000000000002,
+    "z": 8.85
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "coat-rack~11",
+   "min": {
+    "x": 12.845263157894736,
+    "y": 0.0,
+    "z": 8.65
+   },
+   "max": {
+    "x": 12.94421052631579,
+    "y": 1.7000000000000002,
+    "z": 8.85
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "coat-rack~12",
+   "min": {
+    "x": 13.043157894736842,
+    "y": 0.0,
+    "z": 8.65
+   },
+   "max": {
+    "x": 13.142105263157895,
+    "y": 1.6,
+    "z": 8.85
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "coat-rack~13",
+   "min": {
+    "x": 12.053684210526317,
+    "y": 0.0,
+    "z": 8.45
+   },
+   "max": {
+    "x": 12.15263157894737,
+    "y": 1.6,
+    "z": 8.549999999999999
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  }
+ ],
+ "doors": [
+  {
+   "box": {
+    "min": {
+     "x": 6.3,
+     "y": -0.5,
+     "z": 9.45
+    },
+    "max": {
+     "x": 7.7,
+     "y": 2.0,
+     "z": 10.5
+    }
+   },
+   "to": "officelobby",
+   "at": null
+  }
+ ],
+ "entrances": {
+  "officelobby": {
+   "at": {
+    "x": 7.0,
+    "y": 0,
+    "z": 8.4
+   },
+   "facing": {
+    "x": 0.0,
+    "z": -1.0
+   }
+  }
+ },
+ "props": [
+  {
+   "id": "accounts-desk-0-monitor0",
+   "kind": "monitor",
+   "at": {
+    "x": 3.6,
+    "y": 0.76,
+    "z": 2.07
+   },
+   "setMesh": "Prop_accounts-desk-0-monitor0"
+  },
+  {
+   "id": "accounts-desk-1-monitor0",
+   "kind": "monitor",
+   "at": {
+    "x": 7.0,
+    "y": 0.76,
+    "z": 2.07
+   },
+   "setMesh": "Prop_accounts-desk-1-monitor0"
+  },
+  {
+   "id": "accounts-desk-1-chair",
+   "kind": "swivelChair",
+   "at": {
+    "x": 7.0,
+    "y": 0,
+    "z": 2.75
+   },
+   "setMesh": "Prop_accounts-desk-1-chair"
+  },
+  {
+   "id": "accounts-desk-2-monitor0",
+   "kind": "monitor",
+   "at": {
+    "x": 10.19,
+    "y": 0.76,
+    "z": 2.07
+   },
+   "setMesh": "Prop_accounts-desk-2-monitor0"
+  },
+  {
+   "id": "accounts-desk-2-printer1",
+   "kind": "deskPrinter",
+   "at": {
+    "x": 10.610000000000001,
+    "y": 0.76,
+    "z": 2.0
+   },
+   "setMesh": "Prop_accounts-desk-2-printer1"
+  },
+  {
+   "id": "accounts-desk-2-chair",
+   "kind": "swivelChair",
+   "at": {
+    "x": 10.4,
+    "y": 0,
+    "z": 2.75
+   },
+   "setMesh": "Prop_accounts-desk-2-chair"
+  },
+  {
+   "id": "accounts-desk-3-monitor0",
+   "kind": "monitor",
+   "at": {
+    "x": 5.3,
+    "y": 0.76,
+    "z": 5.67
+   },
+   "setMesh": "Prop_accounts-desk-3-monitor0"
+  },
+  {
+   "id": "accounts-desk-3-chair",
+   "kind": "swivelChair",
+   "at": {
+    "x": 5.3,
+    "y": 0,
+    "z": 6.35
+   },
+   "setMesh": "Prop_accounts-desk-3-chair"
+  },
+  {
+   "id": "accounts-desk-4-monitor0",
+   "kind": "monitor",
+   "at": {
+    "x": 8.7,
+    "y": 0.76,
+    "z": 5.67
+   },
+   "setMesh": "Prop_accounts-desk-4-monitor0"
+  },
+  {
+   "id": "accounts:tree:0",
+   "kind": "tree",
+   "at": {
+    "x": 13.3,
+    "y": 0,
+    "z": 0.7
+   }
+  },
+  {
+   "id": "accounts:printer:0",
+   "kind": "printer",
+   "at": {
+    "x": 2.0,
+    "y": 0,
+    "z": 8.2
+   },
+   "form": "DEF-a2"
+  },
+  {
+   "id": "accounts:bin:0",
+   "kind": "bin",
+   "at": {
+    "x": 9.4,
+    "y": 0,
+    "z": 6.6
+   }
+  }
+ ],
+ "npcs": [
+  {
+   "id": "accounts:sums",
+   "at": {
+    "x": 3.6,
+    "y": 0,
+    "z": 2.62
+   },
+   "facing": {
+    "x": 0.0,
+    "z": -1.0
+   },
+   "sprite": "workerCoral",
+   "talk": [
+    {
+     "face": "",
+     "text": "It comes to the same number every time. That's what worries me."
+    }
+   ]
+  },
+  {
+   "id": "accounts:stamp",
+   "at": {
+    "x": 8.7,
+    "y": 0,
+    "z": 6.22
+   },
+   "facing": {
+    "x": 0.0,
+    "z": -1.0
+   },
+   "sprite": "workerCream",
+   "talk": [
+    {
+     "face": "",
+     "text": "Approved. Approved. Approved. Sorry, it's a habit."
+    }
+   ]
+  }
+ ],
+ "pickups": [],
+ "hints": [],
+ "glows": [],
+ "spots": []
+}

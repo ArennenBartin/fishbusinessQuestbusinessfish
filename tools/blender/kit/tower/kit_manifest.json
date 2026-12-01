@@ -1,0 +1,1781 @@
+{
+ "amp_combo": {
+  "file": "res://assets/tower/kit/amp_combo.glb",
+  "kind": "prop",
+  "triangles": 432,
+  "slots": [
+   "black",
+   "paper",
+   "brass"
+  ],
+  "aabb_min": [
+   -0.3,
+   0.01,
+   -0.15
+  ],
+  "aabb_max": [
+   0.3,
+   0.59,
+   0.17
+  ],
+  "markers": {}
+ },
+ "arch_bay_4m": {
+  "file": "res://assets/tower/kit/arch_bay_4m.glb",
+  "kind": "structure",
+  "triangles": 1680,
+  "slots": [
+   "iron_crimson",
+   "crimson_panel"
+  ],
+  "aabb_min": [
+   -2.0,
+   0.0,
+   -0.23
+  ],
+  "aabb_max": [
+   2.0,
+   4.65,
+   0.26
+  ],
+  "markers": {}
+ },
+ "arch_bay_lo": {
+  "file": "res://assets/tower/kit/arch_bay_lo.glb",
+  "kind": "structure",
+  "triangles": 540,
+  "slots": [
+   "iron_crimson",
+   "crimson_panel"
+  ],
+  "aabb_min": [
+   -2.0,
+   0.0,
+   -0.23
+  ],
+  "aabb_max": [
+   2.0,
+   4.5,
+   0.23
+  ],
+  "markers": {}
+ },
+ "back_bar_2m": {
+  "file": "res://assets/tower/kit/back_bar_2m.glb",
+  "kind": "prop",
+  "triangles": 3080,
+  "slots": [
+   "jade_enamel",
+   "jade_top",
+   "wood_dark",
+   "brass",
+   "glass_dark",
+   "window_glow",
+   "steel"
+  ],
+  "aabb_min": [
+   -1.02,
+   0.0,
+   -0.235
+  ],
+  "aabb_max": [
+   1.02,
+   2.45,
+   0.275
+  ],
+  "markers": {}
+ },
+ "bar_counter_2m": {
+  "file": "res://assets/tower/kit/bar_counter_2m.glb",
+  "kind": "prop",
+  "triangles": 812,
+  "slots": [
+   "wood_red",
+   "jade_top",
+   "wood_dark",
+   "brass"
+  ],
+  "aabb_min": [
+   -1.02,
+   0.0,
+   -0.425
+  ],
+  "aabb_max": [
+   1.02,
+   1.115,
+   0.525
+  ],
+  "markers": {
+   "top": [
+    0,
+    1.12,
+    0
+   ]
+  }
+ },
+ "bathtub": {
+  "file": "res://assets/tower/kit/bathtub.glb",
+  "kind": "prop",
+  "triangles": 672,
+  "slots": [
+   "porcelain",
+   "glass_dark",
+   "brass"
+  ],
+  "aabb_min": [
+   -0.85,
+   -0.02,
+   -0.395
+  ],
+  "aabb_max": [
+   0.85,
+   0.809,
+   0.38
+  ],
+  "markers": {}
+ },
+ "beam_riveted_4m": {
+  "file": "res://assets/tower/kit/beam_riveted_4m.glb",
+  "kind": "structure",
+  "triangles": 1492,
+  "slots": [
+   "iron_crimson"
+  ],
+  "aabb_min": [
+   -2.0,
+   0.0,
+   -0.13
+  ],
+  "aabb_max": [
+   2.0,
+   0.45,
+   0.13
+  ],
+  "markers": {}
+ },
+ "bed_guest": {
+  "file": "res://assets/tower/kit/bed_guest.glb",
+  "kind": "prop",
+  "triangles": 636,
+  "slots": [
+   "wood_dark",
+   "linen",
+   "velvet_crimson"
+  ],
+  "aabb_min": [
+   -0.84,
+   0.0,
+   -1.12
+  ],
+  "aabb_max": [
+   0.84,
+   1.24,
+   1.05
+  ],
+  "markers": {
+   "sit": [
+    0,
+    0.55,
+    0.3
+   ]
+  }
+ },
+ "bell_cage": {
+  "file": "res://assets/tower/kit/bell_cage.glb",
+  "kind": "prop",
+  "triangles": 1628,
+  "slots": [
+   "brass",
+   "wood_dark",
+   "bulb"
+  ],
+  "aabb_min": [
+   -0.452,
+   0.0,
+   -0.452
+  ],
+  "aabb_max": [
+   0.452,
+   1.277,
+   0.452
+  ],
+  "markers": {
+   "light": [
+    0,
+    0.63,
+    0
+   ],
+   "cable": [
+    0,
+    1.23,
+    0
+   ]
+  }
+ },
+ "bell_desk": {
+  "file": "res://assets/tower/kit/bell_desk.glb",
+  "kind": "prop",
+  "triangles": 372,
+  "slots": [
+   "wood_dark",
+   "brass"
+  ],
+  "aabb_min": [
+   -0.058,
+   -0.009,
+   -0.06
+  ],
+  "aabb_max": [
+   0.058,
+   0.095,
+   0.06
+  ],
+  "markers": {}
+ },
+ "bin_laundry": {
+  "file": "res://assets/tower/kit/bin_laundry.glb",
+  "kind": "prop",
+  "triangles": 848,
+  "slots": [
+   "cobalt_enamel",
+   "rubber",
+   "linen_stripe"
+  ],
+  "aabb_min": [
+   -0.57,
+   0.0,
+   -0.37
+  ],
+  "aabb_max": [
+   0.57,
+   0.86,
+   0.37
+  ],
+  "markers": {}
+ },
+ "booth_bench": {
+  "file": "res://assets/tower/kit/booth_bench.glb",
+  "kind": "prop",
+  "triangles": 220,
+  "slots": [
+   "wood_dark",
+   "velvet_crimson",
+   "brass"
+  ],
+  "aabb_min": [
+   -0.75,
+   0.0,
+   -0.37
+  ],
+  "aabb_max": [
+   0.75,
+   1.27,
+   0.31
+  ],
+  "markers": {
+   "sit": [
+    0,
+    0.55,
+    0.05
+   ]
+  }
+ },
+ "cabinet_tv": {
+  "file": "res://assets/tower/kit/cabinet_tv.glb",
+  "kind": "prop",
+  "triangles": 1120,
+  "slots": [
+   "cobalt_enamel",
+   "black",
+   "brass"
+  ],
+  "aabb_min": [
+   -0.53,
+   0.0,
+   -0.27
+  ],
+  "aabb_max": [
+   0.53,
+   0.82,
+   0.28
+  ],
+  "markers": {}
+ },
+ "cart_linen": {
+  "file": "res://assets/tower/kit/cart_linen.glb",
+  "kind": "prop",
+  "triangles": 1808,
+  "slots": [
+   "cobalt_enamel",
+   "rubber",
+   "steel",
+   "linen_stripe"
+  ],
+  "aabb_min": [
+   -0.45,
+   0.005,
+   -0.3
+  ],
+  "aabb_max": [
+   0.45,
+   1.515,
+   0.3
+  ],
+  "markers": {}
+ },
+ "chair_bentwood": {
+  "file": "res://assets/tower/kit/chair_bentwood.glb",
+  "kind": "prop",
+  "triangles": 396,
+  "slots": [
+   "wood_red"
+  ],
+  "aabb_min": [
+   -0.22,
+   -0.001,
+   -0.261
+  ],
+  "aabb_max": [
+   0.22,
+   1.042,
+   0.21
+  ],
+  "markers": {
+   "sit": [
+    0,
+    0.48,
+    0
+   ]
+  }
+ },
+ "coat_hooks": {
+  "file": "res://assets/tower/kit/coat_hooks.glb",
+  "kind": "wall",
+  "triangles": 1236,
+  "slots": [
+   "wood_dark",
+   "brass",
+   "umbrella_cloth",
+   "velvet_crimson"
+  ],
+  "aabb_min": [
+   -0.773,
+   1.036,
+   -0.0
+  ],
+  "aabb_max": [
+   0.7,
+   1.812,
+   0.33
+  ],
+  "markers": {}
+ },
+ "coat_rack": {
+  "file": "res://assets/tower/kit/coat_rack.glb",
+  "kind": "prop",
+  "triangles": 972,
+  "slots": [
+   "brass",
+   "leather",
+   "black",
+   "umbrella_cloth",
+   "cobalt_enamel",
+   "velvet_rust",
+   "wood_dark",
+   "linen"
+  ],
+  "aabb_min": [
+   -0.94,
+   0.0,
+   -0.25
+  ],
+  "aabb_max": [
+   0.94,
+   1.72,
+   0.25
+  ],
+  "markers": {}
+ },
+ "cot": {
+  "file": "res://assets/tower/kit/cot.glb",
+  "kind": "prop",
+  "triangles": 472,
+  "slots": [
+   "linen",
+   "steel",
+   "umbrella_cloth"
+  ],
+  "aabb_min": [
+   -0.49,
+   -0.009,
+   -0.975
+  ],
+  "aabb_max": [
+   0.49,
+   0.528,
+   0.975
+  ],
+  "markers": {}
+ },
+ "couch_low": {
+  "file": "res://assets/tower/kit/couch_low.glb",
+  "kind": "prop",
+  "triangles": 264,
+  "slots": [
+   "wood_dark",
+   "velvet_rust"
+  ],
+  "aabb_min": [
+   -1.01,
+   0.07,
+   -0.46
+  ],
+  "aabb_max": [
+   1.01,
+   1.0,
+   0.45
+  ],
+  "markers": {
+   "sit": [
+    0,
+    0.55,
+    0.1
+   ]
+  }
+ },
+ "counter_enamel_2m": {
+  "file": "res://assets/tower/kit/counter_enamel_2m.glb",
+  "kind": "prop",
+  "triangles": 308,
+  "slots": [
+   "jade_enamel",
+   "jade_top",
+   "black",
+   "brass"
+  ],
+  "aabb_min": [
+   -1.02,
+   0.0,
+   -0.35
+  ],
+  "aabb_max": [
+   1.02,
+   1.08,
+   0.41
+  ],
+  "markers": {
+   "top": [
+    0,
+    1.08,
+    0.03
+   ]
+  }
+ },
+ "crate": {
+  "file": "res://assets/tower/kit/crate.glb",
+  "kind": "prop",
+  "triangles": 396,
+  "slots": [
+   "wood_dark",
+   "wood_red",
+   "black"
+  ],
+  "aabb_min": [
+   -0.25,
+   0.0,
+   -0.25
+  ],
+  "aabb_max": [
+   0.25,
+   0.52,
+   0.265
+  ],
+  "markers": {}
+ },
+ "crt_tv": {
+  "file": "res://assets/tower/kit/crt_tv.glb",
+  "kind": "prop",
+  "triangles": 514,
+  "slots": [
+   "wood_red",
+   "black",
+   "screen",
+   "brass",
+   "steel"
+  ],
+  "aabb_min": [
+   -0.31,
+   0.02,
+   -0.33
+  ],
+  "aabb_max": [
+   0.31,
+   0.78,
+   0.27
+  ],
+  "markers": {
+   "screen": [
+    -0.06,
+    0.29,
+    0.27
+   ]
+  }
+ },
+ "cubby_wall": {
+  "file": "res://assets/tower/kit/cubby_wall.glb",
+  "kind": "prop",
+  "triangles": 1584,
+  "slots": [
+   "jade_enamel",
+   "paper"
+  ],
+  "aabb_min": [
+   -0.812,
+   -0.013,
+   -0.2
+  ],
+  "aabb_max": [
+   0.812,
+   1.913,
+   0.2
+  ],
+  "markers": {}
+ },
+ "desk_writing": {
+  "file": "res://assets/tower/kit/desk_writing.glb",
+  "kind": "prop",
+  "triangles": 308,
+  "slots": [
+   "wood_red",
+   "wood_dark",
+   "brass"
+  ],
+  "aabb_min": [
+   -0.6,
+   0.0,
+   -0.3
+  ],
+  "aabb_max": [
+   0.6,
+   0.76,
+   0.3
+  ],
+  "markers": {}
+ },
+ "diving_board": {
+  "file": "res://assets/tower/kit/diving_board.glb",
+  "kind": "prop",
+  "triangles": 2376,
+  "slots": [
+   "tile_teal",
+   "brass"
+  ],
+  "aabb_min": [
+   -0.71,
+   0.0,
+   -0.645
+  ],
+  "aabb_max": [
+   0.71,
+   6.43,
+   2.5
+  ],
+  "markers": {
+   "top": [
+    0,
+    5.43,
+    1.0
+   ]
+  }
+ },
+ "door_double_frame": {
+  "file": "res://assets/tower/kit/door_double_frame.glb",
+  "kind": "wall",
+  "triangles": 1942,
+  "slots": [
+   "iron_crimson",
+   "jade_enamel",
+   "picture"
+  ],
+  "aabb_min": [
+   -1.25,
+   0.0,
+   -0.2
+  ],
+  "aabb_max": [
+   1.25,
+   3.28,
+   0.361
+  ],
+  "markers": {
+   "sign": [
+    0,
+    3.18,
+    0.37
+   ],
+   "leaf_hinge_l": [
+    -0.95,
+    0,
+    0.03
+   ],
+   "leaf_hinge_r": [
+    0.95,
+    0,
+    0.03
+   ]
+  }
+ },
+ "door_double_leaf": {
+  "file": "res://assets/tower/kit/door_double_leaf.glb",
+  "kind": "leaf",
+  "triangles": 528,
+  "slots": [
+   "door_paint",
+   "window_glow",
+   "steel",
+   "brass"
+  ],
+  "aabb_min": [
+   0.0,
+   0.0,
+   -0.03
+  ],
+  "aabb_max": [
+   0.95,
+   2.68,
+   0.08
+  ],
+  "markers": {}
+ },
+ "door_far": {
+  "file": "res://assets/tower/kit/door_far.glb",
+  "kind": "wall",
+  "triangles": 132,
+  "slots": [
+   "door_paint",
+   "wood_dark",
+   "brass"
+  ],
+  "aabb_min": [
+   -0.7,
+   0.0,
+   -0.03
+  ],
+  "aabb_max": [
+   0.7,
+   2.43,
+   0.1
+  ],
+  "markers": {}
+ },
+ "door_guest_frame": {
+  "file": "res://assets/tower/kit/door_guest_frame.glb",
+  "kind": "wall",
+  "triangles": 530,
+  "slots": [
+   "wood_dark",
+   "brass",
+   "picture"
+  ],
+  "aabb_min": [
+   -0.81,
+   0.0,
+   -0.17
+  ],
+  "aabb_max": [
+   0.81,
+   2.74,
+   0.31
+  ],
+  "markers": {
+   "number": [
+    0,
+    2.67,
+    0.25
+   ],
+   "leaf_hinge": [
+    -0.5,
+    0,
+    0.02
+   ]
+  }
+ },
+ "door_guest_leaf": {
+  "file": "res://assets/tower/kit/door_guest_leaf.glb",
+  "kind": "leaf",
+  "triangles": 744,
+  "slots": [
+   "door_paint",
+   "brass"
+  ],
+  "aabb_min": [
+   0.0,
+   0.0,
+   -0.107
+  ],
+  "aabb_max": [
+   1.0,
+   2.24,
+   0.107
+  ],
+  "markers": {
+   "handle": [
+    0.88,
+    1.0,
+    0.07
+   ]
+  }
+ },
+ "elevator_car": {
+  "file": "res://assets/tower/kit/elevator_car.glb",
+  "kind": "prop",
+  "triangles": 2452,
+  "slots": [
+   "brass",
+   "carpet",
+   "bulb"
+  ],
+  "aabb_min": [
+   -0.9,
+   0.0,
+   -0.9
+  ],
+  "aabb_max": [
+   0.9,
+   3.55,
+   0.9
+  ],
+  "markers": {
+   "light": [
+    0,
+    2.4,
+    0
+   ],
+   "cable": [
+    0,
+    3.55,
+    0
+   ]
+  }
+ },
+ "elevator_door": {
+  "file": "res://assets/tower/kit/elevator_door.glb",
+  "kind": "leaf",
+  "triangles": 352,
+  "slots": [
+   "brass",
+   "steel"
+  ],
+  "aabb_min": [
+   0.0,
+   0.0,
+   -0.02
+  ],
+  "aabb_max": [
+   0.76,
+   2.48,
+   0.036
+  ],
+  "markers": {}
+ },
+ "elevator_front": {
+  "file": "res://assets/tower/kit/elevator_front.glb",
+  "kind": "wall",
+  "triangles": 1588,
+  "slots": [
+   "brass",
+   "black",
+   "bulb",
+   "iron_crimson"
+  ],
+  "aabb_min": [
+   -1.03,
+   0.0,
+   -0.15
+  ],
+  "aabb_max": [
+   1.33,
+   3.58,
+   0.325
+  ],
+  "markers": {
+   "dial": [
+    0,
+    3.12,
+    0.32
+   ],
+   "call": [
+    1.25,
+    1.15,
+    0.08
+   ],
+   "door_l": [
+    -0.75,
+    0,
+    0.02
+   ],
+   "door_r": [
+    0.75,
+    0,
+    0.02
+   ]
+  }
+ },
+ "flip_clock": {
+  "file": "res://assets/tower/kit/flip_clock.glb",
+  "kind": "prop",
+  "triangles": 192,
+  "slots": [
+   "wood_red",
+   "porcelain",
+   "brass"
+  ],
+  "aabb_min": [
+   -0.17,
+   0.01,
+   -0.08
+  ],
+  "aabb_max": [
+   0.17,
+   0.27,
+   0.087
+  ],
+  "markers": {}
+ },
+ "fridge_retro": {
+  "file": "res://assets/tower/kit/fridge_retro.glb",
+  "kind": "prop",
+  "triangles": 452,
+  "slots": [
+   "porcelain",
+   "steel"
+  ],
+  "aabb_min": [
+   -0.35,
+   0.05,
+   -0.33
+  ],
+  "aabb_max": [
+   0.35,
+   1.637,
+   0.36
+  ],
+  "markers": {}
+ },
+ "gallery_slab_4m": {
+  "file": "res://assets/tower/kit/gallery_slab_4m.glb",
+  "kind": "structure",
+  "triangles": 900,
+  "slots": [
+   "floor_gallery",
+   "iron_crimson"
+  ],
+  "aabb_min": [
+   -2.0,
+   -1.4,
+   -0.0
+  ],
+  "aabb_max": [
+   2.0,
+   0.03,
+   2.214
+  ],
+  "markers": {}
+ },
+ "hat_box": {
+  "file": "res://assets/tower/kit/hat_box.glb",
+  "kind": "prop",
+  "triangles": 248,
+  "slots": [
+   "paper",
+   "leather"
+  ],
+  "aabb_min": [
+   -0.21,
+   0.0,
+   -0.21
+  ],
+  "aabb_max": [
+   0.21,
+   0.26,
+   0.21
+  ],
+  "markers": {}
+ },
+ "hat_brim": {
+  "file": "res://assets/tower/kit/hat_brim.glb",
+  "kind": "prop",
+  "triangles": 340,
+  "slots": [
+   "leather",
+   "black"
+  ],
+  "aabb_min": [
+   -0.2,
+   0.0,
+   -0.2
+  ],
+  "aabb_max": [
+   0.2,
+   0.15,
+   0.2
+  ],
+  "markers": {}
+ },
+ "ice_machine": {
+  "file": "res://assets/tower/kit/ice_machine.glb",
+  "kind": "prop",
+  "triangles": 176,
+  "slots": [
+   "steel",
+   "glass_dark",
+   "black",
+   "window_glow"
+  ],
+  "aabb_min": [
+   -0.4,
+   0.0,
+   -0.35
+  ],
+  "aabb_max": [
+   0.4,
+   1.8,
+   0.38
+  ],
+  "markers": {}
+ },
+ "key_hanging": {
+  "file": "res://assets/tower/kit/key_hanging.glb",
+  "kind": "prop",
+  "triangles": 208,
+  "slots": [
+   "black",
+   "brass"
+  ],
+  "aabb_min": [
+   -0.029,
+   -1.46,
+   -0.005
+  ],
+  "aabb_max": [
+   0.035,
+   0.0,
+   0.005
+  ],
+  "markers": {}
+ },
+ "keyboard_stand": {
+  "file": "res://assets/tower/kit/keyboard_stand.glb",
+  "kind": "prop",
+  "triangles": 2596,
+  "slots": [
+   "black",
+   "porcelain",
+   "steel"
+  ],
+  "aabb_min": [
+   -0.65,
+   0.006,
+   -0.275
+  ],
+  "aabb_max": [
+   0.65,
+   0.975,
+   0.275
+  ],
+  "markers": {}
+ },
+ "kitchenette": {
+  "file": "res://assets/tower/kit/kitchenette.glb",
+  "kind": "prop",
+  "triangles": 1080,
+  "slots": [
+   "cobalt_enamel",
+   "steel",
+   "glass_dark",
+   "black"
+  ],
+  "aabb_min": [
+   -1.02,
+   0.0,
+   -0.46
+  ],
+  "aabb_max": [
+   1.02,
+   1.85,
+   0.35
+  ],
+  "markers": {}
+ },
+ "ladder_pool": {
+  "file": "res://assets/tower/kit/ladder_pool.glb",
+  "kind": "prop",
+  "triangles": 1404,
+  "slots": [
+   "brass"
+  ],
+  "aabb_min": [
+   -0.286,
+   -2.5,
+   -0.426
+  ],
+  "aabb_max": [
+   0.286,
+   1.176,
+   0.026
+  ],
+  "markers": {
+   "top": [
+    0,
+    0,
+    -0.4
+   ]
+  }
+ },
+ "lamp_bulkhead": {
+  "file": "res://assets/tower/kit/lamp_bulkhead.glb",
+  "kind": "wall",
+  "triangles": 400,
+  "slots": [
+   "brass",
+   "bulb"
+  ],
+  "aabb_min": [
+   -0.14,
+   -0.14,
+   -0.004
+  ],
+  "aabb_max": [
+   0.14,
+   0.14,
+   0.124
+  ],
+  "markers": {
+   "light": [
+    0,
+    0,
+    0.25
+   ]
+  }
+ },
+ "lamp_ceiling_tube": {
+  "file": "res://assets/tower/kit/lamp_ceiling_tube.glb",
+  "kind": "prop",
+  "triangles": 268,
+  "slots": [
+   "jade_enamel",
+   "shade_inner",
+   "tube_glow",
+   "steel"
+  ],
+  "aabb_min": [
+   -0.748,
+   -0.175,
+   -0.13
+  ],
+  "aabb_max": [
+   0.748,
+   0.5,
+   0.13
+  ],
+  "markers": {
+   "light": [
+    0,
+    -0.3,
+    0
+   ]
+  }
+ },
+ "lamp_floor_arc": {
+  "file": "res://assets/tower/kit/lamp_floor_arc.glb",
+  "kind": "prop",
+  "triangles": 1152,
+  "slots": [
+   "brass",
+   "jade_enamel",
+   "shade_inner",
+   "bulb"
+  ],
+  "aabb_min": [
+   -0.26,
+   0.0,
+   -0.2
+  ],
+  "aabb_max": [
+   0.26,
+   1.973,
+   0.88
+  ],
+  "markers": {
+   "light": [
+    0,
+    1.5,
+    0.62
+   ]
+  }
+ },
+ "lamp_wall_green": {
+  "file": "res://assets/tower/kit/lamp_wall_green.glb",
+  "kind": "wall",
+  "triangles": 640,
+  "slots": [
+   "brass",
+   "jade_enamel",
+   "shade_inner",
+   "bulb"
+  ],
+  "aabb_min": [
+   -0.22,
+   -0.115,
+   -0.0
+  ],
+  "aabb_max": [
+   0.22,
+   0.154,
+   0.68
+  ],
+  "markers": {
+   "light": [
+    0,
+    -0.14,
+    0.46
+   ]
+  }
+ },
+ "luggage_cart": {
+  "file": "res://assets/tower/kit/luggage_cart.glb",
+  "kind": "prop",
+  "triangles": 1628,
+  "slots": [
+   "brass",
+   "carpet",
+   "rubber"
+  ],
+  "aabb_min": [
+   -0.56,
+   0.0,
+   -0.3
+  ],
+  "aabb_max": [
+   0.56,
+   1.822,
+   0.3
+  ],
+  "markers": {}
+ },
+ "mic_stand": {
+  "file": "res://assets/tower/kit/mic_stand.glb",
+  "kind": "prop",
+  "triangles": 328,
+  "slots": [
+   "black",
+   "steel"
+  ],
+  "aabb_min": [
+   -0.156,
+   0.0,
+   -0.16
+  ],
+  "aabb_max": [
+   0.156,
+   1.675,
+   0.363
+  ],
+  "markers": {
+   "mic": [
+    0,
+    1.63,
+    0.32
+   ]
+  }
+ },
+ "mug": {
+  "file": "res://assets/tower/kit/mug.glb",
+  "kind": "prop",
+  "triangles": 612,
+  "slots": [
+   "porcelain",
+   "black"
+  ],
+  "aabb_min": [
+   -0.039,
+   0.0,
+   -0.04
+  ],
+  "aabb_max": [
+   0.072,
+   0.101,
+   0.04
+  ],
+  "markers": {}
+ },
+ "nightstand": {
+  "file": "res://assets/tower/kit/nightstand.glb",
+  "kind": "prop",
+  "triangles": 176,
+  "slots": [
+   "wood_dark",
+   "wood_red",
+   "brass"
+  ],
+  "aabb_min": [
+   -0.27,
+   0.03,
+   -0.23
+  ],
+  "aabb_max": [
+   0.27,
+   0.64,
+   0.235
+  ],
+  "markers": {}
+ },
+ "number_plate_wall": {
+  "file": "res://assets/tower/kit/number_plate_wall.glb",
+  "kind": "wall",
+  "triangles": 46,
+  "slots": [
+   "porcelain",
+   "picture"
+  ],
+  "aabb_min": [
+   -0.17,
+   -0.17,
+   -0.0
+  ],
+  "aabb_max": [
+   0.17,
+   0.17,
+   0.021
+  ],
+  "markers": {}
+ },
+ "picture_frame": {
+  "file": "res://assets/tower/kit/picture_frame.glb",
+  "kind": "wall",
+  "triangles": 222,
+  "slots": [
+   "brass",
+   "black",
+   "picture"
+  ],
+  "aabb_min": [
+   -0.58,
+   1.145,
+   -0.0
+  ],
+  "aabb_max": [
+   0.58,
+   2.055,
+   0.06
+  ],
+  "markers": {}
+ },
+ "pillar_lo": {
+  "file": "res://assets/tower/kit/pillar_lo.glb",
+  "kind": "structure",
+  "triangles": 132,
+  "slots": [
+   "iron_crimson"
+  ],
+  "aabb_min": [
+   -0.33,
+   0.0,
+   -0.33
+  ],
+  "aabb_max": [
+   0.33,
+   4.5,
+   0.33
+  ],
+  "markers": {}
+ },
+ "pillar_riveted": {
+  "file": "res://assets/tower/kit/pillar_riveted.glb",
+  "kind": "structure",
+  "triangles": 5292,
+  "slots": [
+   "iron_crimson"
+  ],
+  "aabb_min": [
+   -0.33,
+   0.0,
+   -0.33
+  ],
+  "aabb_max": [
+   0.33,
+   4.5,
+   0.33
+  ],
+  "markers": {}
+ },
+ "planter_jade": {
+  "file": "res://assets/tower/kit/planter_jade.glb",
+  "kind": "prop",
+  "triangles": 132,
+  "slots": [
+   "jade_enamel",
+   "black"
+  ],
+  "aabb_min": [
+   -0.63,
+   0.0,
+   -0.28
+  ],
+  "aabb_max": [
+   0.63,
+   0.63,
+   0.28
+  ],
+  "markers": {}
+ },
+ "rail_brass_4m": {
+  "file": "res://assets/tower/kit/rail_brass_4m.glb",
+  "kind": "structure",
+  "triangles": 876,
+  "slots": [
+   "brass"
+  ],
+  "aabb_min": [
+   -2.048,
+   0.0,
+   -0.05
+  ],
+  "aabb_max": [
+   2.048,
+   1.033,
+   0.05
+  ],
+  "markers": {}
+ },
+ "rail_iron_4m": {
+  "file": "res://assets/tower/kit/rail_iron_4m.glb",
+  "kind": "structure",
+  "triangles": 1584,
+  "slots": [
+   "iron_crimson"
+  ],
+  "aabb_min": [
+   -2.025,
+   0.0,
+   -0.035
+  ],
+  "aabb_max": [
+   2.025,
+   1.045,
+   0.035
+  ],
+  "markers": {}
+ },
+ "shelf_pipe_2m": {
+  "file": "res://assets/tower/kit/shelf_pipe_2m.glb",
+  "kind": "prop",
+  "triangles": 2968,
+  "slots": [
+   "brass",
+   "wood_dark",
+   "paper"
+  ],
+  "aabb_min": [
+   -1.013,
+   0.0,
+   -0.315
+  ],
+  "aabb_max": [
+   1.013,
+   2.2,
+   0.315
+  ],
+  "markers": {
+   "shelves": [
+    0,
+    0.2,
+    -0.0
+   ]
+  }
+ },
+ "sink_pedestal": {
+  "file": "res://assets/tower/kit/sink_pedestal.glb",
+  "kind": "prop",
+  "triangles": 364,
+  "slots": [
+   "porcelain",
+   "glass_dark",
+   "brass"
+  ],
+  "aabb_min": [
+   -0.28,
+   0.0,
+   -0.2
+  ],
+  "aabb_max": [
+   0.28,
+   1.033,
+   0.24
+  ],
+  "markers": {}
+ },
+ "stairs_service": {
+  "file": "res://assets/tower/kit/stairs_service.glb",
+  "kind": "structure",
+  "triangles": 3248,
+  "slots": [
+   "iron_crimson",
+   "floor_gallery"
+  ],
+  "aabb_min": [
+   -0.194,
+   -0.24,
+   -0.595
+  ],
+  "aabb_max": [
+   6.194,
+   5.516,
+   0.595
+  ],
+  "markers": {
+   "top": [
+    6.0,
+    4.5,
+    0
+   ]
+  }
+ },
+ "stool_bar": {
+  "file": "res://assets/tower/kit/stool_bar.glb",
+  "kind": "prop",
+  "triangles": 1272,
+  "slots": [
+   "brass",
+   "black",
+   "velvet_crimson"
+  ],
+  "aabb_min": [
+   -0.24,
+   0.0,
+   -0.24
+  ],
+  "aabb_max": [
+   0.24,
+   0.923,
+   0.24
+  ],
+  "markers": {
+   "sit": [
+    0,
+    0.9,
+    0
+   ]
+  }
+ },
+ "suitcase": {
+  "file": "res://assets/tower/kit/suitcase.glb",
+  "kind": "prop",
+  "triangles": 440,
+  "slots": [
+   "leather",
+   "wood_dark",
+   "black"
+  ],
+  "aabb_min": [
+   -0.31,
+   0.02,
+   -0.11
+  ],
+  "aabb_max": [
+   0.31,
+   0.534,
+   0.117
+  ],
+  "markers": {}
+ },
+ "table_round_diner": {
+  "file": "res://assets/tower/kit/table_round_diner.glb",
+  "kind": "prop",
+  "triangles": 576,
+  "slots": [
+   "wood_red",
+   "brass"
+  ],
+  "aabb_min": [
+   -0.55,
+   0.0,
+   -0.55
+  ],
+  "aabb_max": [
+   0.55,
+   0.765,
+   0.55
+  ],
+  "markers": {}
+ },
+ "table_side_brass": {
+  "file": "res://assets/tower/kit/table_side_brass.glb",
+  "kind": "prop",
+  "triangles": 552,
+  "slots": [
+   "wood_red",
+   "brass"
+  ],
+  "aabb_min": [
+   -0.3,
+   -0.01,
+   -0.3
+  ],
+  "aabb_max": [
+   0.3,
+   0.64,
+   0.3
+  ],
+  "markers": {}
+ },
+ "table_square": {
+  "file": "res://assets/tower/kit/table_square.glb",
+  "kind": "prop",
+  "triangles": 264,
+  "slots": [
+   "wood_red"
+  ],
+  "aabb_min": [
+   -0.75,
+   0.0,
+   -0.4
+  ],
+  "aabb_max": [
+   0.75,
+   0.765,
+   0.4
+  ],
+  "markers": {}
+ },
+ "toilet": {
+  "file": "res://assets/tower/kit/toilet.glb",
+  "kind": "prop",
+  "triangles": 376,
+  "slots": [
+   "porcelain"
+  ],
+  "aabb_min": [
+   -0.22,
+   0.0,
+   -0.31
+  ],
+  "aabb_max": [
+   0.22,
+   0.82,
+   0.331
+  ],
+  "markers": {}
+ },
+ "towel_hanging": {
+  "file": "res://assets/tower/kit/towel_hanging.glb",
+  "kind": "prop",
+  "triangles": 148,
+  "slots": [
+   "linen_stripe"
+  ],
+  "aabb_min": [
+   -0.25,
+   -0.7,
+   -0.05
+  ],
+  "aabb_max": [
+   0.25,
+   0.025,
+   0.055
+  ],
+  "markers": {}
+ },
+ "towel_stack": {
+  "file": "res://assets/tower/kit/towel_stack.glb",
+  "kind": "prop",
+  "triangles": 312,
+  "slots": [
+   "linen_stripe"
+  ],
+  "aabb_min": [
+   -0.26,
+   0.003,
+   -0.18
+  ],
+  "aabb_max": [
+   0.302,
+   0.267,
+   0.18
+  ],
+  "markers": {}
+ },
+ "trunk_luggage": {
+  "file": "res://assets/tower/kit/trunk_luggage.glb",
+  "kind": "prop",
+  "triangles": 396,
+  "slots": [
+   "leather",
+   "wood_dark",
+   "brass"
+  ],
+  "aabb_min": [
+   -0.47,
+   0.0,
+   -0.27
+  ],
+  "aabb_max": [
+   0.47,
+   0.56,
+   0.27
+  ],
+  "markers": {}
+ },
+ "tub_chair": {
+  "file": "res://assets/tower/kit/tub_chair.glb",
+  "kind": "prop",
+  "triangles": 1244,
+  "slots": [
+   "velvet_rust",
+   "wood_dark"
+  ],
+  "aabb_min": [
+   -0.42,
+   0.0,
+   -0.44
+  ],
+  "aabb_max": [
+   0.42,
+   0.78,
+   0.381
+  ],
+  "markers": {
+   "sit": [
+    0,
+    0.45,
+    0.05
+   ]
+  }
+ },
+ "umbrella_hanging": {
+  "file": "res://assets/tower/kit/umbrella_hanging.glb",
+  "kind": "prop",
+  "triangles": 1404,
+  "slots": [
+   "umbrella_cloth",
+   "black",
+   "brass"
+  ],
+  "aabb_min": [
+   -0.85,
+   -1.6,
+   -0.85
+  ],
+  "aabb_max": [
+   0.85,
+   -0.014,
+   0.85
+  ],
+  "markers": {}
+ },
+ "wall_clock": {
+  "file": "res://assets/tower/kit/wall_clock.glb",
+  "kind": "wall",
+  "triangles": 1156,
+  "slots": [
+   "brass",
+   "jade_enamel",
+   "black"
+  ],
+  "aabb_min": [
+   -0.6,
+   -0.6,
+   -0.0
+  ],
+  "aabb_max": [
+   0.6,
+   0.6,
+   0.16
+  ],
+  "markers": {}
+ },
+ "wardrobe": {
+  "file": "res://assets/tower/kit/wardrobe.glb",
+  "kind": "prop",
+  "triangles": 264,
+  "slots": [
+   "wood_dark",
+   "wood_red",
+   "brass"
+  ],
+  "aabb_min": [
+   -0.65,
+   0.05,
+   -0.34
+  ],
+  "aabb_max": [
+   0.65,
+   2.15,
+   0.345
+  ],
+  "markers": {}
+ },
+ "washer": {
+  "file": "res://assets/tower/kit/washer.glb",
+  "kind": "prop",
+  "triangles": 948,
+  "slots": [
+   "cobalt_enamel",
+   "steel",
+   "glass_dark",
+   "linen",
+   "black"
+  ],
+  "aabb_min": [
+   -0.38,
+   0.0,
+   -0.37
+  ],
+  "aabb_max": [
+   0.38,
+   1.16,
+   0.418
+  ],
+  "markers": {}
+ },
+ "window_far": {
+  "file": "res://assets/tower/kit/window_far.glb",
+  "kind": "wall",
+  "triangles": 176,
+  "slots": [
+   "window_glow",
+   "wood_dark"
+  ],
+  "aabb_min": [
+   -0.8,
+   0.95,
+   -0.02
+  ],
+  "aabb_max": [
+   0.8,
+   3.0,
+   0.2
+  ],
+  "markers": {}
+ },
+ "window_tall": {
+  "file": "res://assets/tower/kit/window_tall.glb",
+  "kind": "wall",
+  "triangles": 396,
+  "slots": [
+   "window_glow",
+   "wood_dark"
+  ],
+  "aabb_min": [
+   -0.72,
+   0.82,
+   -0.06
+  ],
+  "aabb_max": [
+   0.72,
+   3.15,
+   0.22
+  ],
+  "markers": {}
+ }
+}

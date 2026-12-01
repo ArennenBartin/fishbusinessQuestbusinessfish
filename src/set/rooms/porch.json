@@ -1,0 +1,939 @@
+{
+ "key": "porch",
+ "name": "The Porch",
+ "size": {
+  "w": 11.850000000000001,
+  "d": 10.8,
+  "h": 5.0
+ },
+ "model": "sets/porch.glb",
+ "bgm": "moon tower",
+ "light": "indoor",
+ "camera": {
+  "pitchDeg": 34,
+  "fovDeg": 30,
+  "distance": 15
+ },
+ "fishStart": {
+  "x": 3.2,
+  "y": 0,
+  "z": 1.5999999999999999
+ },
+ "pieces": [
+  {
+   "id": "porch-0",
+   "min": {
+    "x": 1.2500000000000009,
+    "y": -0.3,
+    "z": 0.45000000000000107
+   },
+   "max": {
+    "x": 10.600000000000001,
+    "y": 0.0,
+    "z": 10.15
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "porch-1",
+   "min": {
+    "x": 1.0500000000000007,
+    "y": 0.0,
+    "z": 10.15
+   },
+   "max": {
+    "x": 10.8,
+    "y": 5.0,
+    "z": 10.35
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "porch-2",
+   "min": {
+    "x": 1.0500000000000003,
+    "y": 0.0,
+    "z": 0.45000000000000107
+   },
+   "max": {
+    "x": 1.2500000000000004,
+    "y": 5.0,
+    "z": 10.15
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "porch-3",
+   "min": {
+    "x": 10.6,
+    "y": 0.0,
+    "z": 0.45000000000000107
+   },
+   "max": {
+    "x": 10.799999999999999,
+    "y": 5.0,
+    "z": 10.15
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "porch-4",
+   "min": {
+    "x": 4.3999999999999995,
+    "y": 0.0,
+    "z": 4.050000000000001
+   },
+   "max": {
+    "x": 8.8,
+    "y": 0.5,
+    "z": 8.05
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "porch-5",
+   "min": {
+    "x": 5.6,
+    "y": -0.10619435758648468,
+    "z": 3.149979703935912
+   },
+   "max": {
+    "x": 7.6,
+    "y": 0.4999943575864847,
+    "z": 4.155820296064087
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true,
+   "hull": [
+    5.6,
+    -0.1062,
+    3.2059,
+    5.6,
+    0.3938,
+    4.1558,
+    5.6,
+    -0.0,
+    3.15,
+    5.6,
+    0.5,
+    4.0999,
+    7.6,
+    -0.1062,
+    3.2059,
+    7.6,
+    0.3938,
+    4.1558,
+    7.6,
+    -0.0,
+    3.15,
+    7.6,
+    0.5,
+    4.0999
+   ]
+  },
+  {
+   "id": "porch-6",
+   "min": {
+    "x": 4.42,
+    "y": 0.5,
+    "z": 4.07
+   },
+   "max": {
+    "x": 4.58,
+    "y": 3.5,
+    "z": 4.23
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "porch-7",
+   "min": {
+    "x": 8.62,
+    "y": 0.5,
+    "z": 4.07
+   },
+   "max": {
+    "x": 8.78,
+    "y": 3.5,
+    "z": 4.23
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "porch-8",
+   "min": {
+    "x": 4.42,
+    "y": 0.5,
+    "z": 7.87
+   },
+   "max": {
+    "x": 4.58,
+    "y": 3.5,
+    "z": 8.03
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "porch-9",
+   "min": {
+    "x": 8.62,
+    "y": 0.5,
+    "z": 7.87
+   },
+   "max": {
+    "x": 8.78,
+    "y": 3.5,
+    "z": 8.03
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "porch-10",
+   "min": {
+    "x": 4.46,
+    "y": 0.5,
+    "z": 4.110000000000001
+   },
+   "max": {
+    "x": 4.54,
+    "y": 1.5,
+    "z": 7.99
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "porch-11",
+   "min": {
+    "x": 8.66,
+    "y": 0.5,
+    "z": 4.110000000000001
+   },
+   "max": {
+    "x": 8.739999999999998,
+    "y": 1.5,
+    "z": 7.99
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "porch-12",
+   "min": {
+    "x": 4.459999999999999,
+    "y": 0.5,
+    "z": 7.91
+   },
+   "max": {
+    "x": 8.74,
+    "y": 1.5,
+    "z": 7.99
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "porch-13",
+   "min": {
+    "x": 4.460000000000001,
+    "y": 0.5,
+    "z": 4.11
+   },
+   "max": {
+    "x": 5.640000000000001,
+    "y": 1.5,
+    "z": 4.19
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "porch-14",
+   "min": {
+    "x": 7.5600000000000005,
+    "y": 0.5,
+    "z": 4.11
+   },
+   "max": {
+    "x": 8.74,
+    "y": 1.5,
+    "z": 4.19
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "porch-15",
+   "min": {
+    "x": 6.500000000000001,
+    "y": 0.5,
+    "z": 6.05
+   },
+   "max": {
+    "x": 7.1000000000000005,
+    "y": 1.5,
+    "z": 6.8500000000000005
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "porch-16",
+   "min": {
+    "x": 1.1499977042538942,
+    "y": 0.0,
+    "z": 4.924996143138858
+   },
+   "max": {
+    "x": 3.250002295746106,
+    "y": 0.74,
+    "z": 6.175003856861143
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true,
+   "hull": [
+    3.25,
+    0.0,
+    4.925,
+    1.15,
+    0.0,
+    4.925,
+    3.25,
+    0.74,
+    4.925,
+    1.15,
+    0.74,
+    4.925,
+    3.25,
+    0.0,
+    6.175,
+    1.15,
+    0.0,
+    6.175,
+    3.25,
+    0.74,
+    6.175,
+    1.15,
+    0.74,
+    6.175
+   ]
+  },
+  {
+   "id": "porch-17",
+   "min": {
+    "x": 1.3847434025739653,
+    "y": 0.0,
+    "z": 3.8347689711564037
+   },
+   "max": {
+    "x": 1.917856597426035,
+    "y": 0.52,
+    "z": 4.378431028843597
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true,
+   "hull": [
+    1.3847,
+    0.0,
+    3.9242,
+    1.4768,
+    0.0,
+    4.3784,
+    1.3847,
+    0.52,
+    3.9242,
+    1.4768,
+    0.52,
+    4.3784,
+    1.8258,
+    0.0,
+    3.8348,
+    1.9179,
+    0.0,
+    4.289,
+    1.8258,
+    0.52,
+    3.8348,
+    1.9179,
+    0.52,
+    4.289
+   ]
+  },
+  {
+   "id": "porch-18",
+   "min": {
+    "x": 1.7,
+    "y": 0.0,
+    "z": 9.65
+   },
+   "max": {
+    "x": 3.05,
+    "y": 1.05,
+    "z": 10.15
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "porch-19",
+   "min": {
+    "x": 8.379997766718823,
+    "y": 0.0,
+    "z": 9.441992506669793
+   },
+   "max": {
+    "x": 10.420002233281178,
+    "y": 0.9504,
+    "z": 10.050007493330208
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true,
+   "hull": [
+    10.42,
+    0.0,
+    10.05,
+    10.42,
+    0.0,
+    9.442,
+    10.42,
+    0.9504,
+    10.05,
+    10.42,
+    0.9504,
+    9.442,
+    8.38,
+    0.0,
+    10.05,
+    8.38,
+    0.0,
+    9.442,
+    8.38,
+    0.9504,
+    10.05,
+    8.38,
+    0.9504,
+    9.442
+   ]
+  },
+  {
+   "id": "porch-20",
+   "min": {
+    "x": 9.859998714380541,
+    "y": 0.05005000000000004,
+    "z": 7.199998732746601
+   },
+   "max": {
+    "x": 10.550001285619459,
+    "y": 1.63755,
+    "z": 7.9000012672534
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true,
+   "hull": [
+    10.55,
+    0.0501,
+    7.2,
+    9.86,
+    0.0501,
+    7.2,
+    10.55,
+    1.6376,
+    7.2,
+    9.86,
+    1.6376,
+    7.2,
+    10.55,
+    0.0501,
+    7.9,
+    9.86,
+    0.0501,
+    7.9,
+    10.55,
+    1.6376,
+    7.9,
+    9.86,
+    1.6376,
+    7.9
+   ]
+  },
+  {
+   "id": "edge-door-w",
+   "min": {
+    "x": -1,
+    "y": -0.5,
+    "z": 0.050000000000001044
+   },
+   "max": {
+    "x": 2.6500000000000004,
+    "y": 8.0,
+    "z": 0.45000000000000107
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "edge-door-e",
+   "min": {
+    "x": 3.75,
+    "y": -0.5,
+    "z": 0.050000000000001044
+   },
+   "max": {
+    "x": 12.850000000000001,
+    "y": 8.0,
+    "z": 0.45000000000000107
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "edge-ceiling",
+   "min": {
+    "x": -1,
+    "y": 5.0,
+    "z": -1
+   },
+   "max": {
+    "x": 12.850000000000001,
+    "y": 5.3,
+    "z": 11.8
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "edge-under",
+   "min": {
+    "x": -1,
+    "y": -40,
+    "z": -1
+   },
+   "max": {
+    "x": 12.850000000000001,
+    "y": -39,
+    "z": 11.8
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  }
+ ],
+ "doors": [
+  {
+   "box": {
+    "min": {
+     "x": 2.6500000000000004,
+     "y": -0.5,
+     "z": -0.39999999999999997
+    },
+    "max": {
+     "x": 3.75,
+     "y": 2.0,
+     "z": 0.65
+    }
+   },
+   "to": "corridor",
+   "at": null
+  }
+ ],
+ "entrances": {
+  "corridor": {
+   "at": {
+    "x": 3.2,
+    "y": 0,
+    "z": 1.5999999999999999
+   },
+   "facing": {
+    "x": 0,
+    "z": 1
+   }
+  }
+ },
+ "props": [
+  {
+   "id": "porch:listing",
+   "kind": "listing",
+   "at": {
+    "x": 4.45,
+    "y": 1.15,
+    "z": 0.5
+   },
+   "bolted": true,
+   "always": true
+  },
+  {
+   "id": "porch:stool:0",
+   "kind": "stool",
+   "at": {
+    "x": 2.2,
+    "y": 0,
+    "z": 1.4
+   },
+   "always": true
+  },
+  {
+   "id": "porch:stool:1",
+   "kind": "stool",
+   "at": {
+    "x": 8.6,
+    "y": 0,
+    "z": 1.2
+   },
+   "always": true
+  },
+  {
+   "id": "porch:pouf:0",
+   "kind": "pouf",
+   "at": {
+    "x": 5.6,
+    "y": 0,
+    "z": 2.6
+   },
+   "always": true
+  },
+  {
+   "id": "porch:pouf:1",
+   "kind": "pouf",
+   "at": {
+    "x": 10.2,
+    "y": 0,
+    "z": 3.0
+   },
+   "always": true
+  },
+  {
+   "id": "porch:crate:0",
+   "kind": "crate",
+   "at": {
+    "x": 2.0,
+    "y": 0,
+    "z": 3.0
+   },
+   "always": true
+  },
+  {
+   "id": "porch:crate:1",
+   "kind": "crate",
+   "at": {
+    "x": 9.8,
+    "y": 0,
+    "z": 6.0
+   },
+   "always": true
+  },
+  {
+   "id": "porch:bucket:0",
+   "kind": "bucket",
+   "at": {
+    "x": 7.0,
+    "y": 0,
+    "z": 1.4
+   },
+   "always": true
+  },
+  {
+   "id": "porch:bucket:1",
+   "kind": "bucket",
+   "at": {
+    "x": 2.6,
+    "y": 0,
+    "z": 8.6
+   },
+   "always": true
+  },
+  {
+   "id": "porch:bin:0",
+   "kind": "bin",
+   "at": {
+    "x": 6.2,
+    "y": 0,
+    "z": 8.8
+   },
+   "always": true
+  }
+ ],
+ "npcs": [],
+ "pickups": [],
+ "hints": [],
+ "glows": [
+  {
+   "at": {
+    "x": 6.6,
+    "y": 3.4,
+    "z": 6.050000000000001
+   },
+   "color": "#fff2c6",
+   "r": 0.7,
+   "floor": 0.0,
+   "reflect": false
+  },
+  {
+   "at": {
+    "x": 6.6,
+    "y": 2.4,
+    "z": 6.050000000000001
+   },
+   "color": "#ffe5b2",
+   "r": 0.7,
+   "floor": 0.0,
+   "reflect": false
+  },
+  {
+   "at": {
+    "x": 2.1,
+    "y": 1.6,
+    "z": 9.65
+   },
+   "color": "#ffb266",
+   "r": 0.7,
+   "floor": 0.0,
+   "reflect": false
+  },
+  {
+   "at": {
+    "x": 9.4,
+    "y": 2.2,
+    "z": 9.450000000000001
+   },
+   "color": "#b2ff8c",
+   "r": 0.7,
+   "floor": 0.0,
+   "reflect": false
+  },
+  {
+   "at": {
+    "x": 1.7500000000000002,
+    "y": 2.3,
+    "z": 7.550000000000001
+   },
+   "color": "#ffea72",
+   "r": 0.7,
+   "floor": 0.0,
+   "reflect": false
+  }
+ ],
+ "spots": [
+  {
+   "id": "porch:rocker",
+   "kind": "fixture",
+   "name": "Rocking chair",
+   "box": {
+    "min": {
+     "x": 6.500000000000001,
+     "y": 0.7999999999999999,
+     "z": 5.45
+    },
+    "max": {
+     "x": 7.1000000000000005,
+     "y": 1.7,
+     "z": 6.05
+    }
+   },
+   "talk": [
+    {
+     "face": "",
+     "text": "It rocks by itself. Somebody is getting the most out of a nice day."
+    }
+   ],
+   "account": [
+    {
+     "face": "",
+     "text": "It rocks by itself. Somebody is getting the most out of a nice day."
+    }
+   ],
+   "hit": [
+    [
+     {
+      "face": "",
+      "text": "\u2014 *thunk*"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "porch:porch",
+   "kind": "fixture",
+   "name": "Porch",
+   "box": {
+    "min": {
+     "x": 6.3,
+     "y": 0.6,
+     "z": 3.15
+    },
+    "max": {
+     "x": 6.8999999999999995,
+     "y": 1.5,
+     "z": 3.7499999999999996
+    }
+   },
+   "talk": [
+    {
+     "face": "",
+     "text": "It's noon on the porch. It's been noon on the porch for a while."
+    }
+   ],
+   "account": [
+    {
+     "face": "",
+     "text": "It's noon on the porch. It's been noon on the porch for a while."
+    },
+    {
+     "face": "",
+     "text": "Out here it smells like cut grass and a road you used to know."
+    }
+   ],
+   "hit": [
+    [
+     {
+      "face": "",
+      "text": "\u2014 *thunk*"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "porch:painting",
+   "kind": "fixture",
+   "name": "Painting",
+   "box": {
+    "min": {
+     "x": 1.55,
+     "y": 1.0,
+     "z": 7.250000000000001
+    },
+    "max": {
+     "x": 2.15,
+     "y": 1.9000000000000001,
+     "z": 7.8500000000000005
+    }
+   },
+   "talk": [
+    {
+     "face": "",
+     "text": "A window, painted shut. The light comes through anyway."
+    }
+   ],
+   "account": [
+    {
+     "face": "",
+     "text": "A window, painted shut. The light comes through anyway."
+    }
+   ],
+   "hit": [
+    [
+     {
+      "face": "",
+      "text": "\u2014 *thunk*"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "porch:far_door",
+   "kind": "fixture",
+   "name": "Door",
+   "box": {
+    "min": {
+     "x": 6.9,
+     "y": 0.6,
+     "z": 9.049999999999999
+    },
+    "max": {
+     "x": 7.5,
+     "y": 1.5,
+     "z": 9.65
+    }
+   },
+   "talk": [
+    {
+     "face": "",
+     "text": "It opens onto the back of itself."
+    }
+   ],
+   "account": [
+    {
+     "face": "",
+     "text": "It opens onto the back of itself."
+    }
+   ],
+   "hit": [
+    [
+     {
+      "face": "",
+      "text": "\u2014 *thunk*"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "porch:bed",
+   "kind": "fixture",
+   "name": "Bed",
+   "box": {
+    "min": {
+     "x": 2.5000000000000004,
+     "y": 0.4,
+     "z": 4.750000000000001
+    },
+    "max": {
+     "x": 3.1,
+     "y": 1.3,
+     "z": 5.3500000000000005
+    }
+   },
+   "talk": [
+    {
+     "face": "",
+     "text": "Made up tight. The slippers point at the porch."
+    }
+   ],
+   "account": [
+    {
+     "face": "",
+     "text": "Made up tight. The slippers point at the porch."
+    }
+   ],
+   "hit": [
+    [
+     {
+      "face": "",
+      "text": "\u2014 *thunk*"
+     }
+    ]
+   ]
+  }
+ ]
+}

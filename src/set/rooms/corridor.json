@@ -1,0 +1,432 @@
+{
+ "key": "corridor",
+ "name": "The guest corridor",
+ "size": {
+  "w": 26.0,
+  "d": 6.4,
+  "h": 3.4
+ },
+ "model": "sets/corridor.glb",
+ "bgm": "moon tower",
+ "light": "indoor",
+ "camera": {
+  "pitchDeg": 34,
+  "fovDeg": 30,
+  "distance": 15
+ },
+ "fishStart": {
+  "x": 1.6,
+  "y": 0,
+  "z": 3.0
+ },
+ "pieces": [
+  {
+   "id": "floor",
+   "min": {
+    "x": -1,
+    "y": -1,
+    "z": -1
+   },
+   "max": {
+    "x": 27.0,
+    "y": 0,
+    "z": 7.4
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-n",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": -1
+   },
+   "max": {
+    "x": 27.0,
+    "y": 3.4,
+    "z": 0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 0
+   },
+   "max": {
+    "x": 0,
+    "y": 3.4,
+    "z": 6.4
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e",
+   "min": {
+    "x": 26.0,
+    "y": 0,
+    "z": 0
+   },
+   "max": {
+    "x": 27.0,
+    "y": 3.4,
+    "z": 6.4
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-s",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 6.4
+   },
+   "max": {
+    "x": 27.0,
+    "y": 6.4,
+    "z": 7.4
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "corridor:door:6",
+   "min": {
+    "x": 20.45,
+    "y": 0,
+    "z": 0.0
+   },
+   "max": {
+    "x": 21.55,
+    "y": 2.3,
+    "z": 0.25
+   },
+   "look": "none",
+   "name": "Room 706",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Door status: locked."
+    },
+    {
+     "face": "Actor1",
+     "text": "Somebody is breathing against it."
+    }
+   ],
+   "hit": [
+    {
+     "face": "",
+     "text": "\u2014 *knock knock*"
+    },
+    {
+     "face": "",
+     "text": "\u2014 Nobody answers. The breathing stops."
+    }
+   ],
+   "noise": "Knock"
+  },
+  {
+   "id": "corridor:door:7",
+   "min": {
+    "x": 23.45,
+    "y": 0,
+    "z": 0.0
+   },
+   "max": {
+    "x": 24.55,
+    "y": 2.3,
+    "z": 0.25
+   },
+   "look": "none",
+   "name": "Room 707",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Door status: locked."
+    },
+    {
+     "face": "Actor1",
+     "text": "Somebody is breathing against it."
+    }
+   ],
+   "hit": [
+    {
+     "face": "",
+     "text": "\u2014 *knock knock*"
+    },
+    {
+     "face": "",
+     "text": "\u2014 Nobody answers. The breathing stops."
+    }
+   ],
+   "noise": "Knock"
+  },
+  {
+   "id": "ice-machine",
+   "min": {
+    "x": 16.1,
+    "y": 0.0,
+    "z": 0.10000000000000003
+   },
+   "max": {
+    "x": 16.9,
+    "y": 1.8,
+    "z": 0.8300000000000001
+   },
+   "look": "none",
+   "name": "Ice machine",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Ice status: still waiting for the next cube."
+    }
+   ],
+   "hit": [
+    {
+     "face": "",
+     "text": "\u2014 *thunk*"
+    }
+   ]
+  }
+ ],
+ "doors": [
+  {
+   "box": {
+    "min": {
+     "x": 2.45,
+     "y": -0.5,
+     "z": -0.2
+    },
+    "max": {
+     "x": 3.55,
+     "y": 2.0,
+     "z": 0.35
+    }
+   },
+   "to": "songwriter",
+   "at": null
+  },
+  {
+   "box": {
+    "min": {
+     "x": 5.45,
+     "y": -0.5,
+     "z": -0.2
+    },
+    "max": {
+     "x": 6.55,
+     "y": 2.0,
+     "z": 0.35
+    }
+   },
+   "to": "nightclerk",
+   "at": null
+  },
+  {
+   "box": {
+    "min": {
+     "x": 8.45,
+     "y": -0.5,
+     "z": -0.2
+    },
+    "max": {
+     "x": 9.55,
+     "y": 2.0,
+     "z": 0.35
+    }
+   },
+   "to": "porch",
+   "at": null
+  },
+  {
+   "box": {
+    "min": {
+     "x": 14.45,
+     "y": -0.5,
+     "z": -0.2
+    },
+    "max": {
+     "x": 15.55,
+     "y": 2.0,
+     "z": 0.35
+    }
+   },
+   "to": "doublebooking",
+   "at": null
+  },
+  {
+   "box": {
+    "min": {
+     "x": 17.45,
+     "y": -0.5,
+     "z": -0.2
+    },
+    "max": {
+     "x": 18.55,
+     "y": 2.0,
+     "z": 0.35
+    }
+   },
+   "to": "insomniac",
+   "at": null
+  },
+  {
+   "box": {
+    "min": {
+     "x": 0.10000000000000003,
+     "y": -0.5,
+     "z": 2.1
+    },
+    "max": {
+     "x": 1.0,
+     "y": 2.0,
+     "z": 3.9
+    }
+   },
+   "to": "lobby",
+   "at": null
+  },
+  {
+   "box": {
+    "min": {
+     "x": 11.45,
+     "y": -0.5,
+     "z": -0.2
+    },
+    "max": {
+     "x": 12.55,
+     "y": 2,
+     "z": 0.35
+    }
+   },
+   "to": "garden",
+   "at": null
+  }
+ ],
+ "entrances": {
+  "songwriter": {
+   "at": {
+    "x": 3,
+    "y": 0,
+    "z": 1.3
+   },
+   "facing": {
+    "x": 0,
+    "z": 1
+   }
+  },
+  "nightclerk": {
+   "at": {
+    "x": 6,
+    "y": 0,
+    "z": 1.3
+   },
+   "facing": {
+    "x": 0,
+    "z": 1
+   }
+  },
+  "porch": {
+   "at": {
+    "x": 9,
+    "y": 0,
+    "z": 1.3
+   },
+   "facing": {
+    "x": 0,
+    "z": 1
+   }
+  },
+  "doublebooking": {
+   "at": {
+    "x": 15,
+    "y": 0,
+    "z": 1.3
+   },
+   "facing": {
+    "x": 0,
+    "z": 1
+   }
+  },
+  "insomniac": {
+   "at": {
+    "x": 18,
+    "y": 0,
+    "z": 1.3
+   },
+   "facing": {
+    "x": 0,
+    "z": 1
+   }
+  },
+  "lobby": {
+   "at": {
+    "x": 1.6,
+    "y": 0,
+    "z": 3.0
+   },
+   "facing": {
+    "x": 1.0,
+    "z": 0.0
+   }
+  },
+  "garden": {
+   "at": {
+    "x": 12,
+    "y": 0,
+    "z": 1.3
+   },
+   "facing": {
+    "x": 0,
+    "z": 1
+   }
+  }
+ },
+ "props": [
+  {
+   "id": "corridor:bin:0",
+   "kind": "bin",
+   "at": {
+    "x": 17.4,
+    "y": 0,
+    "z": 0.6
+   }
+  }
+ ],
+ "npcs": [
+  {
+   "id": "corridor:walls",
+   "at": {
+    "x": 11.2,
+    "y": 0,
+    "z": 1.0
+   },
+   "facing": {
+    "x": 0,
+    "z": -1
+   },
+   "sprite": "npc2dusk",
+   "talk": [
+    {
+     "face": "",
+     "text": "They say the walls have ears. And mouths. And eyes."
+    }
+   ]
+  }
+ ],
+ "pickups": [],
+ "hints": [],
+ "glows": [],
+ "spots": []
+}

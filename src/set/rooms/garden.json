@@ -1,0 +1,209 @@
+{
+ "key": "garden",
+ "name": "Spirits Garden",
+ "size": {
+  "w": 14,
+  "d": 8,
+  "h": 4.8
+ },
+ "model": "sets/garden.glb",
+ "bgm": "moon tower",
+ "light": "indoor",
+ "camera": {
+  "pitchDeg": 34,
+  "fovDeg": 30,
+  "distance": 14.5
+ },
+ "fishStart": {
+  "x": 1.6,
+  "y": 0,
+  "z": 4.45
+ },
+ "pieces": [
+  {
+   "id": "floor",
+   "min": {
+    "x": -1,
+    "y": -1,
+    "z": -1
+   },
+   "max": {
+    "x": 15,
+    "y": 0,
+    "z": 9
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-n",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": -1
+   },
+   "max": {
+    "x": 15,
+    "y": 4.8,
+    "z": 0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 0
+   },
+   "max": {
+    "x": 0,
+    "y": 4.8,
+    "z": 8
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e",
+   "min": {
+    "x": 14,
+    "y": 0,
+    "z": 0
+   },
+   "max": {
+    "x": 15,
+    "y": 4.8,
+    "z": 8
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-s",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 8
+   },
+   "max": {
+    "x": 15,
+    "y": 7.8,
+    "z": 9
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "bed-0",
+   "min": {
+    "x": 0.1,
+    "y": 0,
+    "z": 0.02
+   },
+   "max": {
+    "x": 13.9,
+    "y": 0.65,
+    "z": 1.75
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "bed-1",
+   "min": {
+    "x": 0.6,
+    "y": 0,
+    "z": 6.42
+   },
+   "max": {
+    "x": 5.2,
+    "y": 0.65,
+    "z": 7.94
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "bed-2",
+   "min": {
+    "x": 8,
+    "y": 0,
+    "z": 6.42
+   },
+   "max": {
+    "x": 13.8,
+    "y": 0.65,
+    "z": 7.94
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  }
+ ],
+ "doors": [
+  {
+   "box": {
+    "min": {
+     "x": 0.10000000000000003,
+     "y": -0.5,
+     "z": 3.5500000000000003
+    },
+    "max": {
+     "x": 1.0,
+     "y": 2.0,
+     "z": 5.3500000000000005
+    }
+   },
+   "to": "corridor",
+   "at": null
+  }
+ ],
+ "entrances": {
+  "corridor": {
+   "at": {
+    "x": 1.6,
+    "y": 0,
+    "z": 4.45
+   },
+   "facing": {
+    "x": 1.0,
+    "z": 0.0
+   }
+  }
+ },
+ "props": [],
+ "npcs": [
+  {
+   "id": "garden:stir",
+   "at": {
+    "x": 10.0,
+    "y": 0,
+    "z": 4.45
+   },
+   "facing": {
+    "x": -1,
+    "z": 0
+   },
+   "sprite": "stir",
+   "talk": [
+    {
+     "face": "",
+     "text": "Hey, dawg."
+    }
+   ]
+  }
+ ],
+ "pickups": [],
+ "hints": [],
+ "glows": [],
+ "spots": []
+}

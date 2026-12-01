@@ -1,0 +1,584 @@
+{
+ "key": "diner",
+ "name": "The diner",
+ "size": {
+  "w": 12.0,
+  "d": 8.0,
+  "h": 3.8
+ },
+ "model": "sets/diner.glb",
+ "bgm": "moon tower",
+ "light": "indoor",
+ "camera": {
+  "pitchDeg": 34,
+  "fovDeg": 30,
+  "distance": 15
+ },
+ "fishStart": {
+  "x": 10.4,
+  "y": 0,
+  "z": 5.4
+ },
+ "pieces": [
+  {
+   "id": "floor",
+   "min": {
+    "x": -1,
+    "y": -1,
+    "z": -1
+   },
+   "max": {
+    "x": 13.0,
+    "y": 0,
+    "z": 9.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-n",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": -1
+   },
+   "max": {
+    "x": 13.0,
+    "y": 3.8,
+    "z": 0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 0
+   },
+   "max": {
+    "x": 0,
+    "y": 3.8,
+    "z": 8.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e",
+   "min": {
+    "x": 12.0,
+    "y": 0,
+    "z": 0
+   },
+   "max": {
+    "x": 13.0,
+    "y": 3.8,
+    "z": 8.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-s",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 8.0
+   },
+   "max": {
+    "x": 13.0,
+    "y": 6.8,
+    "z": 9.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "booth-0--1",
+   "min": {
+    "x": 1.8742857142857146,
+    "y": 0.0,
+    "z": 0.8
+   },
+   "max": {
+    "x": 2.3600000000000003,
+    "y": 0.55,
+    "z": 2.3
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "booth-0--1~1",
+   "min": {
+    "x": 1.6800000000000002,
+    "y": 0.0,
+    "z": 0.8
+   },
+   "max": {
+    "x": 1.8742857142857146,
+    "y": 1.25,
+    "z": 2.3
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "booth-0-1",
+   "min": {
+    "x": 4.04,
+    "y": 0.0,
+    "z": 0.8
+   },
+   "max": {
+    "x": 4.525714285714286,
+    "y": 0.55,
+    "z": 2.3
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "booth-0-1~1",
+   "min": {
+    "x": 4.525714285714285,
+    "y": 0.0,
+    "z": 0.8
+   },
+   "max": {
+    "x": 4.72,
+    "y": 1.25,
+    "z": 2.3
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "booth-1--1",
+   "min": {
+    "x": 6.874285714285713,
+    "y": 0.0,
+    "z": 0.8
+   },
+   "max": {
+    "x": 7.3599999999999985,
+    "y": 0.55,
+    "z": 2.3
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "booth-1--1~1",
+   "min": {
+    "x": 6.679999999999999,
+    "y": 0.0,
+    "z": 0.8
+   },
+   "max": {
+    "x": 6.874285714285714,
+    "y": 1.25,
+    "z": 2.3
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "booth-1-1",
+   "min": {
+    "x": 9.04,
+    "y": 0.0,
+    "z": 0.8
+   },
+   "max": {
+    "x": 9.525714285714285,
+    "y": 0.55,
+    "z": 2.3
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "booth-1-1~1",
+   "min": {
+    "x": 9.525714285714285,
+    "y": 0.0,
+    "z": 0.8
+   },
+   "max": {
+    "x": 9.719999999999999,
+    "y": 1.25,
+    "z": 2.3
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "diner:counter",
+   "min": {
+    "x": 0.4,
+    "y": 0,
+    "z": 2.98
+   },
+   "max": {
+    "x": 1.16,
+    "y": 1.08,
+    "z": 7.02
+   },
+   "look": "desk",
+   "name": "Counter",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Counter status: wiped. Recently."
+    }
+   ],
+   "hit": [
+    {
+     "face": "",
+     "text": "— *thunk*"
+    }
+   ]
+  }
+ ],
+ "doors": [
+  {
+   "box": {
+    "min": {
+     "x": 11.0,
+     "y": -0.5,
+     "z": 4.5
+    },
+    "max": {
+     "x": 11.899999999999999,
+     "y": 2.0,
+     "z": 6.300000000000001
+    }
+   },
+   "to": "lobby",
+   "at": null
+  }
+ ],
+ "entrances": {
+  "lobby": {
+   "at": {
+    "x": 10.4,
+    "y": 0,
+    "z": 5.4
+   },
+   "facing": {
+    "x": -1.0,
+    "z": 0.0
+   }
+  }
+ },
+ "props": [
+  {
+   "id": "diner:table:0",
+   "kind": "diningTable",
+   "at": {
+    "x": 3.2,
+    "y": 0,
+    "z": 1.55
+   },
+   "setMesh": "Prop_diner-table-0",
+   "rotation": {
+    "x": 0,
+    "y": 0.0,
+    "z": 0,
+    "w": 1.0
+   }
+  },
+  {
+   "id": "diner:mug:0",
+   "kind": "mug",
+   "at": {
+    "x": 3.4000000000000004,
+    "y": 0.77,
+    "z": 1.6
+   },
+   "setMesh": "Prop_diner-mug-0",
+   "rotation": {
+    "x": 0,
+    "y": 0.0,
+    "z": 0,
+    "w": 1.0
+   }
+  },
+  {
+   "id": "diner:table:1",
+   "kind": "diningTable",
+   "at": {
+    "x": 8.2,
+    "y": 0,
+    "z": 1.55
+   },
+   "setMesh": "Prop_diner-table-1",
+   "rotation": {
+    "x": 0,
+    "y": 0.0,
+    "z": 0,
+    "w": 1.0
+   }
+  },
+  {
+   "id": "diner:mug:1",
+   "kind": "mug",
+   "at": {
+    "x": 8.399999999999999,
+    "y": 0.77,
+    "z": 1.6
+   },
+   "setMesh": "Prop_diner-mug-1",
+   "rotation": {
+    "x": 0,
+    "y": 0.0,
+    "z": 0,
+    "w": 1.0
+   }
+  },
+  {
+   "id": "diner:counter-stool:3.6",
+   "kind": "barStool",
+   "at": {
+    "x": 1.8,
+    "y": 0,
+    "z": 3.6
+   },
+   "setMesh": "Prop_diner-counter-stool-3_6",
+   "rotation": {
+    "x": 0,
+    "y": -0.7071067811865475,
+    "z": 0,
+    "w": 0.7071067811865476
+   }
+  },
+  {
+   "id": "diner:counter-stool:4.7",
+   "kind": "barStool",
+   "at": {
+    "x": 1.8,
+    "y": 0,
+    "z": 4.7
+   },
+   "setMesh": "Prop_diner-counter-stool-4_7",
+   "rotation": {
+    "x": 0,
+    "y": -0.7071067811865475,
+    "z": 0,
+    "w": 0.7071067811865476
+   }
+  },
+  {
+   "id": "diner:counter-stool:5.8",
+   "kind": "barStool",
+   "at": {
+    "x": 1.8,
+    "y": 0,
+    "z": 5.8
+   },
+   "setMesh": "Prop_diner-counter-stool-5_8",
+   "rotation": {
+    "x": 0,
+    "y": -0.7071067811865475,
+    "z": 0,
+    "w": 0.7071067811865476
+   }
+  },
+  {
+   "id": "diner:counter-stool:6.8",
+   "kind": "barStool",
+   "at": {
+    "x": 1.8,
+    "y": 0,
+    "z": 6.8
+   },
+   "setMesh": "Prop_diner-counter-stool-6_8",
+   "rotation": {
+    "x": 0,
+    "y": -0.7071067811865475,
+    "z": 0,
+    "w": 0.7071067811865476
+   }
+  },
+  {
+   "id": "diner:stool:0",
+   "kind": "stool",
+   "at": {
+    "x": 5.6,
+    "y": 0,
+    "z": 5.2
+   }
+  },
+  {
+   "id": "diner:bin:0",
+   "kind": "bin",
+   "at": {
+    "x": 11.2,
+    "y": 0,
+    "z": 7.2
+   }
+  }
+ ],
+ "npcs": [
+  {
+   "id": "diner:cook",
+   "at": {
+    "x": 0.8,
+    "y": 0,
+    "z": 2.46
+   },
+   "facing": {
+    "x": 1,
+    "z": 0
+   },
+   "sprite": "cook",
+   "talk": [
+    {
+     "face": "",
+     "text": "You can sit anywhere. Except where somebody is sitting."
+    }
+   ]
+  },
+  {
+   "id": "diner:maddness",
+   "at": {
+    "x": 5.0,
+    "y": 0,
+    "z": 2.6
+   },
+   "facing": {
+    "x": 0,
+    "z": 1
+   },
+   "sprite": "girlAmber",
+   "talk": [
+    {
+     "face": "",
+     "text": "How do you make sense of all of this! It's maddness!"
+    }
+   ]
+  },
+  {
+   "id": "diner:peace",
+   "at": {
+    "x": 2.6,
+    "y": 0,
+    "z": 6.3
+   },
+   "facing": {
+    "x": -1,
+    "z": 0
+   },
+   "sprite": "residentSensing",
+   "talk": [
+    {
+     "face": "",
+     "text": "They say some souls find peace here. I haven't"
+    }
+   ]
+  }
+ ],
+ "pickups": [],
+ "hints": [],
+ "glows": [
+  {
+   "at": {
+    "x": 3.2,
+    "y": 2.0,
+    "z": 0.25
+   },
+   "color": "#f7af63",
+   "r": 1.1,
+   "floor": 0.0,
+   "reflect": false
+  },
+  {
+   "at": {
+    "x": 3.2,
+    "y": 2.6,
+    "z": 1.55
+   },
+   "color": "#ffc070",
+   "r": 0.8,
+   "floor": 0.0,
+   "reflect": false
+  },
+  {
+   "at": {
+    "x": 8.2,
+    "y": 2.0,
+    "z": 0.25
+   },
+   "color": "#f7af63",
+   "r": 1.1,
+   "floor": 0.0,
+   "reflect": false
+  },
+  {
+   "at": {
+    "x": 8.2,
+    "y": 2.6,
+    "z": 1.55
+   },
+   "color": "#ffc070",
+   "r": 0.8,
+   "floor": 0.0,
+   "reflect": false
+  }
+ ],
+ "spots": [
+  {
+   "id": "diner:lunch",
+   "box": {
+    "min": {
+     "x": 0.66,
+     "y": 1.06,
+     "z": 4.98
+    },
+    "max": {
+     "x": 1.29,
+     "y": 1.3,
+     "z": 5.6
+    }
+   },
+   "kind": "fixture",
+   "name": "Lunch plate",
+   "talk": [
+    {
+     "face": "Actor1",
+     "text": "One half for here. One to go."
+    }
+   ],
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Sandwich status: spoken for."
+    }
+   ],
+   "hit": [
+    [
+     {
+      "face": "",
+      "text": "*The plate rattles.*"
+     }
+    ]
+   ]
+  }
+ ]
+}

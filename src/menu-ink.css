@@ -1,0 +1,18 @@
+/* Pigment from the Crossing, cropped to the scale of paper and binding. */
+:root {
+  --fbq-paper-grain: url('../tools/blender/textures/crossing/whorls.jpg');
+  --fbq-metal-grain: url('../tools/blender/textures/crossing/patina.jpg');
+  --fbq-paper:
+    linear-gradient(115deg, rgb(9 18 23 / 70%), rgb(17 18 27 / 90%) 68%, rgb(37 29 32 / 74%)) padding-box,
+    var(--fbq-paper-grain) 38% 45% / cover no-repeat padding-box;
+  --fbq-binding: linear-gradient(125deg, #d6ad70, #6a5045 29%, #6d8279 62%, #b08a5d) border-box;
+  --fbq-well:
+    linear-gradient(110deg, rgb(12 21 25 / 67%), rgb(16 18 26 / 88%)),
+    var(--fbq-paper-grain) center / cover no-repeat;
+  --fbq-selection:
+    linear-gradient(100deg, rgb(55 54 39 / 34%), rgb(22 41 43 / 72%) 55%, rgb(18 30 34 / 90%)),
+    var(--fbq-metal-grain) 25% 67% / cover no-repeat;
+  --fbq-cream: #f7eddc;
+  --fbq-amber: #efc185;
+  --fbq-mist: #bdc5c0;
+}

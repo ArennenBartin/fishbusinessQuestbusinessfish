@@ -1,0 +1,98 @@
+{
+ "gr_bubble_rubber": [
+  "bubble_rubber",
+  1.0
+ ],
+ "gr_clock_face": [
+  "clock_face",
+  1.0
+ ],
+ "gr_crimson_boards": [
+  "crimson_boards",
+  2.0
+ ],
+ "gr_crimson_tile": [
+  "crimson_tile",
+  2.0
+ ],
+ "gr_greek_carpet": [
+  "greek_carpet",
+  1.6
+ ],
+ "gr_jade_plaster": [
+  "jade_plaster",
+  2.0
+ ],
+ "gr_jade_tile": [
+  "jade_tile",
+  1.4
+ ],
+ "gr_ledger": [
+  "ledger",
+  1.0
+ ],
+ "gr_mattress_stripe": [
+  "mattress_stripe",
+  1.2
+ ],
+ "gr_pink_sheer": [
+  "pink_sheer",
+  1.6
+ ],
+ "gr_pink_tile": [
+  "pink_tile",
+  1.6
+ ],
+ "gr_plaid_yellow": [
+  "plaid_yellow",
+  1.2
+ ],
+ "gr_porch_paint": [
+  "porch_paint",
+  1.8
+ ],
+ "gr_quilt_navy": [
+  "quilt_navy",
+  1.4
+ ],
+ "gr_rag_rug": [
+  "rag_rug",
+  1.4
+ ],
+ "gr_rose_paper": [
+  "rose_paper",
+  1.8
+ ],
+ "gr_sheet_music": [
+  "sheet_music",
+  1.0
+ ],
+ "gr_swirl_bedspread": [
+  "swirl_bedspread",
+  1.6
+ ],
+ "gr_swirl_carpet": [
+  "swirl_carpet",
+  2.0
+ ],
+ "gr_teal_hatch": [
+  "teal_hatch",
+  2.2
+ ],
+ "gr_teal_peel": [
+  "teal_peel",
+  2.2
+ ],
+ "gr_teal_slab": [
+  "teal_slab",
+  2.4
+ ],
+ "gr_void_hatch": [
+  "void_hatch",
+  2.5
+ ],
+ "gr_window_noon": [
+  "window_noon",
+  1.0
+ ]
+}

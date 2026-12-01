@@ -1,0 +1,823 @@
+{
+ "key": "home",
+ "name": "Home",
+ "size": {
+  "w": 10.0,
+  "d": 7.0,
+  "h": 3.4
+ },
+ "model": "sets/home.glb",
+ "bgm": "",
+ "light": "indoor",
+ "camera": {
+  "pitchDeg": 34,
+  "fovDeg": 30,
+  "distance": 15
+ },
+ "fishStart": {
+  "x": 3.2,
+  "y": 0,
+  "z": 4.4
+ },
+ "pieces": [
+  {
+   "id": "home:window",
+   "min": {
+    "x": 4.0,
+    "y": 0,
+    "z": 0.5226015614576034
+   },
+   "max": {
+    "x": 6.0,
+    "y": 0.85,
+    "z": 1.0726015614576034
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "home:fridge",
+   "min": {
+    "x": 7.2,
+    "y": 0,
+    "z": 0.9393898768048277
+   },
+   "max": {
+    "x": 8.3,
+    "y": 1.9,
+    "z": 1.6893898768048277
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "home:flowers",
+   "min": {
+    "x": 2.05,
+    "y": 0,
+    "z": 0.7222177977364022
+   },
+   "max": {
+    "x": 2.75,
+    "y": 1.5,
+    "z": 1.3222177977364022
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "bed",
+   "min": {
+    "x": 0.9,
+    "y": 0,
+    "z": 3.2
+   },
+   "max": {
+    "x": 2.1,
+    "y": 0.55,
+    "z": 5.4
+   },
+   "look": "none",
+   "name": "Bed",
+   "bounce": true,
+   "use": "rest",
+   "noise": "Push",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Bed status: mine. Made, mostly."
+    }
+   ],
+   "hit": [
+    {
+     "face": "",
+     "text": "*boing*"
+    }
+   ]
+  },
+  {
+   "id": "coat-rack",
+   "min": {
+    "x": 8.67,
+    "y": 0,
+    "z": 5.77
+   },
+   "max": {
+    "x": 9.03,
+    "y": 1.85,
+    "z": 6.13
+   },
+   "look": "none",
+   "name": "Coat rack",
+   "noise": "Knock",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Rack status: one spare tie. For emergencies."
+    }
+   ],
+   "hit": [
+    {
+     "face": "",
+     "text": "*clonk*"
+    }
+   ]
+  },
+  {
+   "id": "wall-n",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": -1
+   },
+   "max": {
+    "x": 11.0,
+    "y": 6.0,
+    "z": 0.5
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w0",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 0.5
+   },
+   "max": {
+    "x": 5.0,
+    "y": 6.0,
+    "z": 0.9
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e0",
+   "min": {
+    "x": 5.0,
+    "y": 0,
+    "z": 0.5
+   },
+   "max": {
+    "x": 11.0,
+    "y": 6.0,
+    "z": 0.9
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w1",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 0.9
+   },
+   "max": {
+    "x": 1.5588672889630422,
+    "y": 6.0,
+    "z": 1.3
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e1",
+   "min": {
+    "x": 8.441132711036957,
+    "y": 0,
+    "z": 0.9
+   },
+   "max": {
+    "x": 11.0,
+    "y": 6.0,
+    "z": 1.3
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w2",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 1.3
+   },
+   "max": {
+    "x": 1.002326001319633,
+    "y": 6.0,
+    "z": 1.7000000000000002
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e2",
+   "min": {
+    "x": 8.997673998680368,
+    "y": 0,
+    "z": 1.3
+   },
+   "max": {
+    "x": 11.0,
+    "y": 6.0,
+    "z": 1.7000000000000002
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w3",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 1.7000000000000002
+   },
+   "max": {
+    "x": 0.6786140854466884,
+    "y": 6.0,
+    "z": 2.1
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e3",
+   "min": {
+    "x": 9.32138591455331,
+    "y": 0,
+    "z": 1.7000000000000002
+   },
+   "max": {
+    "x": 11.0,
+    "y": 6.0,
+    "z": 2.1
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w4",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 2.1
+   },
+   "max": {
+    "x": 0.4644943313510801,
+    "y": 6.0,
+    "z": 2.5
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e4",
+   "min": {
+    "x": 9.53550566864892,
+    "y": 0,
+    "z": 2.1
+   },
+   "max": {
+    "x": 11.0,
+    "y": 6.0,
+    "z": 2.5
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w5",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 2.5
+   },
+   "max": {
+    "x": 0.31583351680420435,
+    "y": 6.0,
+    "z": 2.9
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e5",
+   "min": {
+    "x": 9.684166483195796,
+    "y": 0,
+    "z": 2.5
+   },
+   "max": {
+    "x": 11.0,
+    "y": 6.0,
+    "z": 2.9
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w6",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 2.9
+   },
+   "max": {
+    "x": 0.21084067752540037,
+    "y": 6.0,
+    "z": 3.3
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e6",
+   "min": {
+    "x": 9.7891593224746,
+    "y": 0,
+    "z": 2.9
+   },
+   "max": {
+    "x": 11.0,
+    "y": 6.0,
+    "z": 3.3
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w7",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 3.3
+   },
+   "max": {
+    "x": 0.13674755306478126,
+    "y": 6.0,
+    "z": 3.6999999999999997
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e7",
+   "min": {
+    "x": 9.863252446935219,
+    "y": 0,
+    "z": 3.3
+   },
+   "max": {
+    "x": 11.0,
+    "y": 6.0,
+    "z": 3.6999999999999997
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w8",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 3.6999999999999997
+   },
+   "max": {
+    "x": 0.08519774668803581,
+    "y": 6.0,
+    "z": 4.1
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e8",
+   "min": {
+    "x": 9.914802253311965,
+    "y": 0,
+    "z": 3.6999999999999997
+   },
+   "max": {
+    "x": 11.0,
+    "y": 6.0,
+    "z": 4.1
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w9",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 4.1
+   },
+   "max": {
+    "x": 0.05028113330627004,
+    "y": 6.0,
+    "z": 4.5
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e9",
+   "min": {
+    "x": 9.949718866693729,
+    "y": 0,
+    "z": 4.1
+   },
+   "max": {
+    "x": 11.0,
+    "y": 6.0,
+    "z": 4.5
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w10",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 4.5
+   },
+   "max": {
+    "x": 0.02758111132329777,
+    "y": 6.0,
+    "z": 4.9
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e10",
+   "min": {
+    "x": 9.972418888676703,
+    "y": 0,
+    "z": 4.5
+   },
+   "max": {
+    "x": 11.0,
+    "y": 6.0,
+    "z": 4.9
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w11",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 4.9
+   },
+   "max": {
+    "x": 0.01367463730148799,
+    "y": 6.0,
+    "z": 5.300000000000001
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e11",
+   "min": {
+    "x": 9.986325362698512,
+    "y": 0,
+    "z": 4.9
+   },
+   "max": {
+    "x": 11.0,
+    "y": 6.0,
+    "z": 5.300000000000001
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w12",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 5.300000000000001
+   },
+   "max": {
+    "x": 0.00585889469254397,
+    "y": 6.0,
+    "z": 5.700000000000001
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e12",
+   "min": {
+    "x": 9.994141105307456,
+    "y": 0,
+    "z": 5.300000000000001
+   },
+   "max": {
+    "x": 11.0,
+    "y": 6.0,
+    "z": 5.700000000000001
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w13",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 5.700000000000001
+   },
+   "max": {
+    "x": 0.0020012011212333647,
+    "y": 6.0,
+    "z": 6.100000000000001
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e13",
+   "min": {
+    "x": 9.997998798878767,
+    "y": 0,
+    "z": 5.700000000000001
+   },
+   "max": {
+    "x": 11.0,
+    "y": 6.0,
+    "z": 6.100000000000001
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w14",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 6.100000000000001
+   },
+   "max": {
+    "x": 0.0004595010332373306,
+    "y": 6.0,
+    "z": 6.500000000000002
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e14",
+   "min": {
+    "x": 9.999540498966763,
+    "y": 0,
+    "z": 6.100000000000001
+   },
+   "max": {
+    "x": 11.0,
+    "y": 6.0,
+    "z": 6.500000000000002
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w15",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 6.500000000000002
+   },
+   "max": {
+    "x": 4.376654923010648e-05,
+    "y": 6.0,
+    "z": 6.900000000000002
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e15",
+   "min": {
+    "x": 9.99995623345077,
+    "y": 0,
+    "z": 6.500000000000002
+   },
+   "max": {
+    "x": 11.0,
+    "y": 6.0,
+    "z": 6.900000000000002
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w16",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 6.900000000000002
+   },
+   "max": {
+    "x": 7.002556046131758e-08,
+    "y": 6.0,
+    "z": 7.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e16",
+   "min": {
+    "x": 9.99999992997444,
+    "y": 0,
+    "z": 6.900000000000002
+   },
+   "max": {
+    "x": 11.0,
+    "y": 6.0,
+    "z": 7.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "floor",
+   "min": {
+    "x": -1,
+    "y": -1,
+    "z": -1
+   },
+   "max": {
+    "x": 11.0,
+    "y": 0,
+    "z": 8.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-s",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 7.0
+   },
+   "max": {
+    "x": 11.0,
+    "y": 6.4,
+    "z": 8.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  }
+ ],
+ "doors": [
+  {
+   "box": {
+    "min": {
+     "x": 4.3,
+     "y": -0.5,
+     "z": 6.45
+    },
+    "max": {
+     "x": 5.7,
+     "y": 2,
+     "z": 7.5
+    }
+   },
+   "to": "fishland",
+   "at": null
+  }
+ ],
+ "entrances": {},
+ "props": [
+  {
+   "id": "home:table",
+   "kind": "table",
+   "at": {
+    "x": 7.8,
+    "y": 0,
+    "z": 4.7
+   },
+   "setMesh": "SM_Home_table"
+  },
+  {
+   "id": "home:mug",
+   "kind": "mug",
+   "at": {
+    "x": 7.49,
+    "y": 0.78,
+    "z": 4.89
+   },
+   "setMesh": "Prop_home-mug",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Coffee status: still yesterday."
+    }
+   ]
+  },
+  {
+   "id": "chair",
+   "kind": "chair",
+   "at": {
+    "x": 6.85,
+    "y": 0,
+    "z": 4.69
+   },
+   "setMesh": "Prop_chair",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Chair status: one. There is only ever one."
+    }
+   ]
+  },
+  {
+   "id": "home:briefcase",
+   "kind": "briefcase",
+   "at": {
+    "x": 3.26,
+    "y": 0,
+    "z": 5.54
+   },
+   "setMesh": "Prop_home-briefcase",
+   "known": false
+  }
+ ],
+ "npcs": [],
+ "pickups": [
+  {
+   "id": "home:med",
+   "form": "MED-5",
+   "at": {
+    "x": 7.75,
+    "y": 2.36,
+    "z": 1.31
+   }
+  }
+ ],
+ "hints": [],
+ "glows": [
+  {
+   "at": {
+    "x": 6.512016731375622,
+    "y": 2.07,
+    "z": 1.1371448067803416
+   },
+   "color": "#ffb050",
+   "r": 0.47,
+   "floor": 0.0,
+   "reflect": false
+  }
+ ],
+ "spots": []
+}

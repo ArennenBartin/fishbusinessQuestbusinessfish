@@ -1,0 +1,298 @@
+{
+ "key": "elevator",
+ "name": "The elevator room",
+ "size": {
+  "w": 17.0,
+  "d": 12.0,
+  "h": 4.0
+ },
+ "model": "sets/elevator.glb",
+ "bgm": "moon tower",
+ "light": "indoor",
+ "camera": {
+  "pitchDeg": 34,
+  "fovDeg": 30,
+  "distance": 18
+ },
+ "fishStart": {
+  "x": 4.2,
+  "y": 0,
+  "z": 1.6
+ },
+ "pieces": [
+  {
+   "id": "elevator:door",
+   "min": {
+    "x": 2.85,
+    "y": 0,
+    "z": 0
+   },
+   "max": {
+    "x": 5.550000000000001,
+    "y": 3.0,
+    "z": 0.35
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "stub-W",
+   "min": {
+    "x": 0,
+    "y": 0,
+    "z": 11.0
+   },
+   "max": {
+    "x": 5.6,
+    "y": 1.5,
+    "z": 12.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "stub-E",
+   "min": {
+    "x": 11.4,
+    "y": 0,
+    "z": 11.0
+   },
+   "max": {
+    "x": 17.0,
+    "y": 1.5,
+    "z": 12.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "floor",
+   "min": {
+    "x": -1,
+    "y": -1,
+    "z": -1
+   },
+   "max": {
+    "x": 18.0,
+    "y": 0,
+    "z": 13.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-n",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": -1
+   },
+   "max": {
+    "x": 18.0,
+    "y": 4.0,
+    "z": 0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 0
+   },
+   "max": {
+    "x": 0,
+    "y": 4.0,
+    "z": 12.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e",
+   "min": {
+    "x": 17.0,
+    "y": 0,
+    "z": 0
+   },
+   "max": {
+    "x": 18.0,
+    "y": 4.0,
+    "z": 12.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-s",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 12.0
+   },
+   "max": {
+    "x": 18.0,
+    "y": 7.0,
+    "z": 13.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  }
+ ],
+ "doors": [
+  {
+   "box": {
+    "min": {
+     "x": 3.3000000000000003,
+     "y": -0.5,
+     "z": 0.35
+    },
+    "max": {
+     "x": 5.1000000000000005,
+     "y": 2,
+     "z": 0.8
+    }
+   },
+   "to": "fishland4",
+   "at": null
+  },
+  {
+   "box": {
+    "min": {
+     "x": 6.0,
+     "y": -0.5,
+     "z": 11.5
+    },
+    "max": {
+     "x": 11.0,
+     "y": 2,
+     "z": 12.6
+    }
+   },
+   "to": "lobby",
+   "at": null
+  }
+ ],
+ "entrances": {
+  "fishland4": {
+   "at": {
+    "x": 4.2,
+    "y": 0,
+    "z": 1.6
+   },
+   "facing": {
+    "x": 0,
+    "z": 1
+   }
+  }
+ },
+ "props": [
+  {
+   "id": "elevator:tree:0",
+   "kind": "tree",
+   "at": {
+    "x": 1.6,
+    "y": 0,
+    "z": 1.3
+   }
+  },
+  {
+   "id": "elevator:tree:1",
+   "kind": "tree",
+   "at": {
+    "x": 7.6,
+    "y": 0,
+    "z": 1.3
+   }
+  },
+  {
+   "id": "elevator:tree:2",
+   "kind": "tree",
+   "at": {
+    "x": 11.0,
+    "y": 0,
+    "z": 1.3
+   }
+  },
+  {
+   "id": "elevator:tree:3",
+   "kind": "tree",
+   "at": {
+    "x": 15.4,
+    "y": 0,
+    "z": 1.3
+   }
+  }
+ ],
+ "npcs": [],
+ "pickups": [],
+ "hints": [],
+ "glows": [
+  {
+   "at": {
+    "x": 4.2,
+    "y": 3.3,
+    "z": 0.5
+   },
+   "color": "#ffb050",
+   "r": 0.8,
+   "floor": 0.0,
+   "reflect": true
+  },
+  {
+   "at": {
+    "x": 8.5,
+    "y": 3.15,
+    "z": 0.16
+   },
+   "color": "#ffb050",
+   "r": 0.8,
+   "floor": 0.0,
+   "reflect": true
+  },
+  {
+   "at": {
+    "x": 12.5,
+    "y": 3.15,
+    "z": 0.16
+   },
+   "color": "#ffb050",
+   "r": 0.8,
+   "floor": 0.0,
+   "reflect": true
+  },
+  {
+   "at": {
+    "x": 4.8,
+    "y": 1.0,
+    "z": 11.120000000000001
+   },
+   "color": "#ffb050",
+   "r": 0.8,
+   "floor": 0.0,
+   "reflect": true
+  },
+  {
+   "at": {
+    "x": 12.200000000000001,
+    "y": 1.0,
+    "z": 11.120000000000001
+   },
+   "color": "#ffb050",
+   "r": 0.8,
+   "floor": 0.0,
+   "reflect": true
+  }
+ ],
+ "spots": []
+}

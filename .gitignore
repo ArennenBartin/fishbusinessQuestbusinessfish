@@ -1,0 +1,12 @@
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+node_modules/
+dist/
+tools/blender/out/
+__pycache__/
+
+# Meshy CLI work files: task JSON (signed links), raw downloads. Models in use live in tools/blender/meshy/.
+meshy_output/
+tools/blender/.pydeps/

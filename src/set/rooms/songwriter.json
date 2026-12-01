@@ -1,0 +1,835 @@
+{
+ "key": "songwriter",
+ "name": "The Songwriter's Room",
+ "size": {
+  "w": 9.45,
+  "d": 11.46,
+  "h": 3.0
+ },
+ "model": "sets/songwriter.glb",
+ "bgm": "moon tower",
+ "light": "indoor",
+ "camera": {
+  "pitchDeg": 34,
+  "fovDeg": 30,
+  "distance": 15
+ },
+ "fishStart": {
+  "x": 3.2,
+  "y": 0,
+  "z": 1.5999999999999999
+ },
+ "pieces": [
+  {
+   "id": "songwriter-0",
+   "min": {
+    "x": 1.2500000000000004,
+    "y": -0.3,
+    "z": 0.44999999999999973
+   },
+   "max": {
+    "x": 6.300000000000001,
+    "y": 0.0,
+    "z": 6.35
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "songwriter-1",
+   "min": {
+    "x": 1.0500000000000003,
+    "y": 0.0,
+    "z": 6.3500000000000005
+   },
+   "max": {
+    "x": 1.35,
+    "y": 3.0,
+    "z": 6.55
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "songwriter-2",
+   "min": {
+    "x": 1.35,
+    "y": 0.0,
+    "z": 6.3500000000000005
+   },
+   "max": {
+    "x": 2.85,
+    "y": 1.15,
+    "z": 6.55
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "songwriter-3",
+   "min": {
+    "x": 1.35,
+    "y": 2.3499999999999996,
+    "z": 6.3500000000000005
+   },
+   "max": {
+    "x": 2.85,
+    "y": 3.0,
+    "z": 6.55
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "songwriter-4",
+   "min": {
+    "x": 2.85,
+    "y": 0.0,
+    "z": 6.3500000000000005
+   },
+   "max": {
+    "x": 3.1,
+    "y": 3.0,
+    "z": 6.55
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "songwriter-5",
+   "min": {
+    "x": 3.1,
+    "y": 2.55,
+    "z": 6.3500000000000005
+   },
+   "max": {
+    "x": 5.9,
+    "y": 3.0,
+    "z": 6.55
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "songwriter-6",
+   "min": {
+    "x": 5.9,
+    "y": 0.0,
+    "z": 6.3500000000000005
+   },
+   "max": {
+    "x": 6.5,
+    "y": 3.0,
+    "z": 6.55
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "songwriter-7",
+   "min": {
+    "x": 1.0500000000000003,
+    "y": 0.0,
+    "z": 0.44999999999999973
+   },
+   "max": {
+    "x": 1.2500000000000004,
+    "y": 3.0,
+    "z": 6.35
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "songwriter-8",
+   "min": {
+    "x": 6.300000000000001,
+    "y": 0.0,
+    "z": 0.44999999999999996
+   },
+   "max": {
+    "x": 6.5,
+    "y": 3.0,
+    "z": 3.8499999999999996
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "songwriter-9",
+   "min": {
+    "x": 6.300000000000001,
+    "y": 2.3,
+    "z": 3.8500000000000005
+   },
+   "max": {
+    "x": 6.5,
+    "y": 3.0,
+    "z": 4.7
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "songwriter-10",
+   "min": {
+    "x": 6.300000000000001,
+    "y": 0.0,
+    "z": 4.7
+   },
+   "max": {
+    "x": 6.5,
+    "y": 3.0,
+    "z": 6.3500000000000005
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "songwriter-11",
+   "min": {
+    "x": 3.1,
+    "y": -0.3,
+    "z": 6.3500000000000005
+   },
+   "max": {
+    "x": 5.9,
+    "y": 0.0,
+    "z": 7.05
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "songwriter-12",
+   "min": {
+    "x": 3.1,
+    "y": 0.0,
+    "z": 7.05
+   },
+   "max": {
+    "x": 5.9,
+    "y": 2.55,
+    "z": 7.2
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "songwriter-13",
+   "min": {
+    "x": 3.02,
+    "y": 0.0,
+    "z": 6.3500000000000005
+   },
+   "max": {
+    "x": 3.1,
+    "y": 2.55,
+    "z": 7.05
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "songwriter-14",
+   "min": {
+    "x": 5.9,
+    "y": 0.0,
+    "z": 6.3500000000000005
+   },
+   "max": {
+    "x": 5.98,
+    "y": 2.55,
+    "z": 7.05
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "songwriter-15",
+   "min": {
+    "x": 3.8499979547769385,
+    "y": 0.003300000000000025,
+    "z": 6.1215952248408785
+   },
+   "max": {
+    "x": 5.1500020452230615,
+    "y": 0.9755,
+    "z": 6.678404775159122
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true,
+   "hull": [
+    5.15,
+    0.0033,
+    6.6784,
+    5.15,
+    0.0033,
+    6.1216,
+    5.15,
+    0.9755,
+    6.6784,
+    5.15,
+    0.9755,
+    6.1216,
+    3.85,
+    0.0033,
+    6.6784,
+    3.85,
+    0.0033,
+    6.1216,
+    3.85,
+    0.9755,
+    6.6784,
+    3.85,
+    0.9755,
+    6.1216
+   ]
+  },
+  {
+   "id": "songwriter-16",
+   "min": {
+    "x": 1.2200000000000002,
+    "y": 0.0,
+    "z": 3.75
+   },
+   "max": {
+    "x": 2.4200000000000004,
+    "y": 0.74,
+    "z": 6.25
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "songwriter-17",
+   "min": {
+    "x": 1.6069984462358806,
+    "y": 0.0,
+    "z": 2.8269991074140135
+   },
+   "max": {
+    "x": 2.0930015537641196,
+    "y": 0.504,
+    "z": 3.6730008925859865
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true,
+   "hull": [
+    1.607,
+    0.0,
+    3.673,
+    2.093,
+    0.0,
+    3.673,
+    1.607,
+    0.504,
+    3.673,
+    2.093,
+    0.504,
+    3.673,
+    1.607,
+    0.0,
+    2.827,
+    2.093,
+    0.0,
+    2.827,
+    1.607,
+    0.504,
+    2.827,
+    2.093,
+    0.504,
+    2.827
+   ]
+  },
+  {
+   "id": "songwriter-18",
+   "min": {
+    "x": 6.3,
+    "y": -0.3,
+    "z": 2.750000000000001
+   },
+   "max": {
+    "x": 8.2,
+    "y": 0.0,
+    "z": 6.3500000000000005
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "songwriter-19",
+   "min": {
+    "x": 6.3,
+    "y": 0.0,
+    "z": 2.55
+   },
+   "max": {
+    "x": 8.2,
+    "y": 2.6,
+    "z": 2.75
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "songwriter-20",
+   "min": {
+    "x": 6.3,
+    "y": 0.0,
+    "z": 6.3500000000000005
+   },
+   "max": {
+    "x": 8.2,
+    "y": 2.6,
+    "z": 6.55
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "songwriter-21",
+   "min": {
+    "x": 8.200000000000001,
+    "y": 0.0,
+    "z": 2.750000000000001
+   },
+   "max": {
+    "x": 8.4,
+    "y": 2.6,
+    "z": 6.3500000000000005
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "songwriter-22",
+   "min": {
+    "x": 7.463999191897056,
+    "y": 0.0,
+    "z": 5.529998813556236
+   },
+   "max": {
+    "x": 8.110000808102944,
+    "y": 0.82,
+    "z": 5.970001186443764
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true,
+   "hull": [
+    8.11,
+    0.0,
+    5.53,
+    7.464,
+    0.0,
+    5.53,
+    8.11,
+    0.82,
+    5.53,
+    7.464,
+    0.82,
+    5.53,
+    8.11,
+    0.0,
+    5.97,
+    7.464,
+    0.0,
+    5.97,
+    8.11,
+    0.82,
+    5.97,
+    7.464,
+    0.82,
+    5.97
+   ]
+  },
+  {
+   "id": "songwriter-23",
+   "min": {
+    "x": 7.679998971504055,
+    "y": 4.999999999999449e-05,
+    "z": 4.169999191896767
+   },
+   "max": {
+    "x": 8.120001028495945,
+    "y": 1.03375,
+    "z": 4.730000808103234
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true,
+   "hull": [
+    8.12,
+    0.0,
+    4.17,
+    7.68,
+    0.0,
+    4.17,
+    8.12,
+    1.0337,
+    4.17,
+    7.68,
+    1.0337,
+    4.17,
+    8.12,
+    0.0,
+    4.73,
+    7.68,
+    0.0,
+    4.73,
+    8.12,
+    1.0337,
+    4.73,
+    7.68,
+    1.0337,
+    4.73
+   ]
+  },
+  {
+   "id": "edge-door-w",
+   "min": {
+    "x": -1,
+    "y": -0.5,
+    "z": 0.04999999999999971
+   },
+   "max": {
+    "x": 2.6500000000000004,
+    "y": 6.0,
+    "z": 0.44999999999999973
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "edge-door-e",
+   "min": {
+    "x": 3.75,
+    "y": -0.5,
+    "z": 0.04999999999999971
+   },
+   "max": {
+    "x": 10.45,
+    "y": 6.0,
+    "z": 0.44999999999999973
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "edge-glass-2",
+   "min": {
+    "x": 1.35,
+    "y": 1.15,
+    "z": 6.3500000000000005
+   },
+   "max": {
+    "x": 2.85,
+    "y": 2.3499999999999996,
+    "z": 6.55
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "edge-ceiling",
+   "min": {
+    "x": -1,
+    "y": 3.0,
+    "z": -1
+   },
+   "max": {
+    "x": 10.45,
+    "y": 3.3,
+    "z": 12.46
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "edge-under",
+   "min": {
+    "x": -1,
+    "y": -40,
+    "z": -1
+   },
+   "max": {
+    "x": 10.45,
+    "y": -39,
+    "z": 12.46
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  }
+ ],
+ "doors": [
+  {
+   "box": {
+    "min": {
+     "x": 2.6500000000000004,
+     "y": -0.5,
+     "z": -0.39999999999999997
+    },
+    "max": {
+     "x": 3.75,
+     "y": 2.0,
+     "z": 0.65
+    }
+   },
+   "to": "corridor",
+   "at": null
+  }
+ ],
+ "entrances": {
+  "corridor": {
+   "at": {
+    "x": 3.2,
+    "y": 0,
+    "z": 1.5999999999999999
+   },
+   "facing": {
+    "x": 0,
+    "z": 1
+   }
+  }
+ },
+ "props": [],
+ "npcs": [],
+ "pickups": [],
+ "hints": [],
+ "glows": [
+  {
+   "at": {
+    "x": 3.7,
+    "y": 1.25,
+    "z": 6.6000000000000005
+   },
+   "color": "#8cff72",
+   "r": 0.7,
+   "floor": 0.0,
+   "reflect": false
+  },
+  {
+   "at": {
+    "x": 1.6500000000000001,
+    "y": 1.75,
+    "z": 3.1
+   },
+   "color": "#ffb272",
+   "r": 0.7,
+   "floor": 0.0,
+   "reflect": false
+  },
+  {
+   "at": {
+    "x": 7.8,
+    "y": 2.0,
+    "z": 5.15
+   },
+   "color": "#ffc67f",
+   "r": 0.7,
+   "floor": 0.0,
+   "reflect": false
+  },
+  {
+   "at": {
+    "x": 3.8000000000000003,
+    "y": 2.6,
+    "z": 1.35
+   },
+   "color": "#e54c3f",
+   "r": 0.7,
+   "floor": 0.0,
+   "reflect": false
+  }
+ ],
+ "spots": [
+  {
+   "id": "songwriter:keyboard",
+   "kind": "fixture",
+   "name": "Keyboard",
+   "box": {
+    "min": {
+     "x": 4.2,
+     "y": 0.4,
+     "z": 5.750000000000001
+    },
+    "max": {
+     "x": 4.8,
+     "y": 1.3,
+     "z": 6.3500000000000005
+    }
+   },
+   "talk": [
+    {
+     "face": "",
+     "text": "One key still plays. It's the note you were about to hum."
+    }
+   ],
+   "account": [
+    {
+     "face": "",
+     "text": "One key still plays. It's the note you were about to hum."
+    },
+    {
+     "face": "",
+     "text": "The rest are taped down. Someone was very sure about the one."
+    }
+   ],
+   "hit": [
+    [
+     {
+      "face": "",
+      "text": "\u2014 *thunk*"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "songwriter:sheet_music",
+   "kind": "fixture",
+   "name": "Sheet music",
+   "box": {
+    "min": {
+     "x": 4.45,
+     "y": 0.5000000000000001,
+     "z": 5.95
+    },
+    "max": {
+     "x": 5.05,
+     "y": 1.4000000000000001,
+     "z": 6.55
+    }
+   },
+   "talk": [
+    {
+     "face": "",
+     "text": "Forty bars of the same chord, every one of them crossed out."
+    }
+   ],
+   "account": [
+    {
+     "face": "",
+     "text": "Forty bars of the same chord, every one of them crossed out."
+    },
+    {
+     "face": "",
+     "text": "At the bottom, in smaller writing: \"almost.\""
+    }
+   ],
+   "hit": [
+    [
+     {
+      "face": "",
+      "text": "\u2014 *thunk*"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "songwriter:window",
+   "kind": "fixture",
+   "name": "Blinds",
+   "box": {
+    "min": {
+     "x": 1.8,
+     "y": 0.9,
+     "z": 5.3500000000000005
+    },
+    "max": {
+     "x": 2.4,
+     "y": 1.8,
+     "z": 5.95
+    }
+   },
+   "talk": [
+    {
+     "face": "",
+     "text": "The slats are bent outward, the way they bend when something leaves in a hurry."
+    }
+   ],
+   "account": [
+    {
+     "face": "",
+     "text": "The slats are bent outward, the way they bend when something leaves in a hurry."
+    },
+    {
+     "face": "",
+     "text": "Or comes in."
+    }
+   ],
+   "hit": [
+    [
+     {
+      "face": "",
+      "text": "\u2014 *thunk*"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "songwriter:bed",
+   "kind": "fixture",
+   "name": "Bed",
+   "box": {
+    "min": {
+     "x": 1.9000000000000001,
+     "y": 0.4,
+     "z": 4.250000000000001
+    },
+    "max": {
+     "x": 2.5,
+     "y": 1.3,
+     "z": 4.8500000000000005
+    }
+   },
+   "talk": [
+    {
+     "face": "",
+     "text": "Still warm. The sheets say nobody has slept here in years."
+    }
+   ],
+   "account": [
+    {
+     "face": "",
+     "text": "Still warm. The sheets say nobody has slept here in years."
+    }
+   ],
+   "hit": [
+    [
+     {
+      "face": "",
+      "text": "\u2014 *thunk*"
+     }
+    ]
+   ]
+  }
+ ]
+}

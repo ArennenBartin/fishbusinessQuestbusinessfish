@@ -1,0 +1,397 @@
+/* The feel test reuses the commute's windows. These are its touch controls. */
+.s-menu {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  font: 16px 'Yoster', monospace;
+  color: #fff;
+  background: var(--fbq-paper), var(--fbq-binding);
+  border: 2px solid transparent;
+  border-radius: 6px;
+  padding: 4px 10px;
+  display: none;
+}
+@media (pointer: coarse) {
+  .s-menu {
+    display: block;
+  }
+  .set .c-foe {
+    top: 52px;
+  }
+}
+
+.s-touch {
+  align-items: flex-end;
+}
+.s-combat-tip {
+  top: 108px;
+  left: 50%;
+  width: max-content;
+  max-width: min(460px, calc(100% - 16px));
+  transform: translateX(-50%);
+  text-align: center;
+  box-sizing: border-box;
+  padding: 6px 10px;
+  font-size: 16px;
+  line-height: 21px;
+  pointer-events: none;
+}
+.s-combat-tip.s-tip-low {
+  top: auto;
+  bottom: 94px;
+}
+@media (pointer: coarse) {
+  .s-combat-tip {
+    top: 122px;
+    font-size: 22px;
+    line-height: 27px;
+  }
+}
+.s-stick {
+  flex: none;
+  width: 132px;
+  height: 132px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.45);
+  background: rgba(255, 255, 255, 0.05);
+  position: relative;
+  touch-action: none;
+}
+.s-knob {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 54px;
+  height: 54px;
+  margin: -27px 0 0 -27px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.28);
+  border: 2px solid rgba(255, 255, 255, 0.8);
+  pointer-events: none;
+}
+.s-acts {
+  flex: 1;
+  max-width: 290px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.s-acts button {
+  font: inherit;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.08);
+  border: 2px solid rgba(255, 255, 255, 0.55);
+  border-radius: 12px;
+  height: 64px;
+  padding: 4px 6px;
+  touch-action: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  overflow: hidden;
+}
+.s-acts button b {
+  font-weight: normal;
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--fbq-amber);
+}
+.s-acts button span {
+  font-size: 13px;
+  line-height: 1.1;
+  max-width: 100%;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+.s-acts button:active {
+  background: rgba(255, 255, 255, 0.3);
+}
+.s-acts button.off {
+  opacity: 0.4;
+}
+.s-acts .s-jump {
+  border-color: #ffe14d;
+}
+
+/* Phone on its side: the controls sit either side of the game instead of under it,
+   so the game can use the full height. */
+@media (pointer: coarse) and (orientation: landscape) {
+  .s-touch {
+    position: fixed;
+    inset: 0;
+    max-width: none;
+    pointer-events: none;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding: 0 max(10px, env(safe-area-inset-right, 0px)) max(12px, env(safe-area-inset-bottom, 0px)) max(10px, env(safe-area-inset-left, 0px));
+  }
+  .s-touch > * {
+    pointer-events: auto;
+  }
+  .s-stick {
+    width: 120px;
+    height: 120px;
+    margin-bottom: 8px;
+  }
+  .s-acts {
+    flex: none;
+    width: 168px;
+    gap: 6px;
+  }
+  .s-acts button {
+    height: 56px;
+    background: rgba(8, 6, 18, 0.55);
+  }
+  .s-acts button span {
+    font-size: 12px;
+  }
+}
+
+/* The quick strip (hold Q): one row above the verb bar, in the game's own window. */
+.s-strip {
+  left: 8px;
+  bottom: 44px;
+  padding: 4px 6px;
+  display: flex;
+  align-items: stretch;
+  gap: 2px;
+  font-size: 14px;
+  max-width: calc(100% - 16px);
+  overflow-x: auto;
+}
+.s-slot {
+  font: inherit;
+  color: #fff;
+  text-shadow: inherit;
+  background: none;
+  border: 0;
+  border-radius: 4px;
+  padding: 3px 8px;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  cursor: pointer;
+  touch-action: none;
+}
+.s-slot b {
+  color: var(--fbq-amber);
+  font-weight: normal;
+}
+.s-slot small {
+  display: block;
+  font-size: 11px;
+  line-height: 13px;
+  color: var(--fbq-mist);
+}
+.s-slot.sel,
+.s-slot:focus-visible {
+  background: var(--fbq-selection);
+  color: var(--fbq-cream);
+  outline: 1px solid var(--fbq-amber);
+  outline-offset: -1px;
+  box-shadow: inset 0 -2px var(--fbq-amber);
+}
+.s-slot.no {
+  opacity: 0.68;
+}
+.s-slot.no.sel {
+  opacity: 1;
+}
+.s-sep {
+  flex: none;
+  width: 2px;
+  margin: 2px 4px;
+  background: rgba(244, 241, 255, 0.35);
+}
+.s-strip-on {
+  position: absolute;
+  left: 12px;
+  bottom: 96px;
+  max-width: 560px;
+  font-size: 13px;
+  line-height: 17px;
+  color: #fff;
+  text-shadow: 2px 2px 0 #000;
+  pointer-events: none;
+}
+.s-paused canvas {
+  filter: saturate(0.55) brightness(0.8);
+}
+.s-filed canvas {
+  animation: s-filed 0.5s;
+}
+@keyframes s-filed {
+  30% {
+    filter: hue-rotate(140deg) saturate(2.2);
+  }
+}
+.s-acts .s-skills {
+  grid-column: 1 / -1;
+  height: 48px;
+  flex-direction: row;
+  gap: 8px;
+  border-color: #ff2fa8;
+}
+.s-acts .s-skills span {
+  font-size: 12px;
+  color: var(--fbq-mist);
+}
+@media (pointer: coarse) and (orientation: landscape) {
+  .s-acts .s-skills {
+    height: 44px;
+  }
+}
+/* A skill's stamp: slams down over the game, tilted, inked in split colour, then lifts off. */
+.s-stamp {
+  position: absolute;
+  left: 50%;
+  top: 40%;
+  font: 64px 'Yoster', monospace;
+  color: #ff2fa8;
+  border: 6px solid #ff2fa8;
+  border-radius: 10px;
+  padding: 2px 18px;
+  white-space: nowrap;
+  text-shadow: 4px 0 #3cf0ff, -4px 0 #b6ff2a, 0 0 0 #000;
+  box-shadow: 4px 0 #3cf0ff, -4px 0 #b6ff2a;
+  pointer-events: none;
+  opacity: 0;
+  z-index: 5;
+  transform: translate(-50%, -50%) rotate(var(--tilt, -8deg));
+}
+.s-stamped .s-stamp {
+  animation: s-stamp 1.3s cubic-bezier(0.2, 1.5, 0.4, 1) forwards;
+}
+@keyframes s-stamp {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -50%) rotate(var(--tilt)) scale(2.4);
+  }
+  12% {
+    opacity: 1;
+    transform: translate(-50%, -50%) rotate(var(--tilt)) scale(1);
+  }
+  78% {
+    opacity: 1;
+    transform: translate(-50%, -50%) rotate(var(--tilt)) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -54%) rotate(var(--tilt)) scale(1.04);
+  }
+}
+.s-stamped canvas {
+  animation: s-filed 0.5s, s-punch 0.18s;
+}
+@keyframes s-punch {
+  40% {
+    transform: scale(1.025);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .s-filed canvas {
+    animation: none;
+  }
+}
+
+/* On a touch screen the stage is drawn at about half size: the strip grows to stay tappable,
+   skills on one row and Forms on the next. */
+@media (pointer: coarse) {
+  .s-strip {
+    flex-wrap: wrap;
+    font-size: 26px;
+    padding: 6px;
+    gap: 6px;
+  }
+  .s-slot {
+    padding: 8px 14px;
+    line-height: 32px;
+    background: rgba(255, 255, 255, 0.06);
+  }
+  .s-slot small {
+    font-size: 18px;
+    line-height: 20px;
+  }
+  .s-sep {
+    flex-basis: 100%;
+    height: 0;
+    width: auto;
+    margin: 0;
+  }
+  .s-strip-on {
+    bottom: 222px;
+    font-size: 22px;
+    line-height: 26px;
+    max-width: 780px;
+  }
+}
+
+.set .c-stage canvas { width: 100%; }
+
+/* Room 702's listing as the Inventory's bar: a card, lines struck through in red as they go. */
+.set .c-foe .s-listing {
+  display: block;
+  margin-bottom: 2px;
+  padding: 3px 8px;
+  background: #eee4c8;
+  color: #281a24;
+  border: 2px solid #96682a;
+  font-size: 13px;
+  line-height: 16px;
+}
+.set .c-foe .s-listing b {
+  display: block;
+  text-align: center;
+  letter-spacing: 1px;
+}
+.set .c-foe .s-listing span,
+.set .c-foe .s-listing s {
+  display: block;
+}
+.set .c-foe .s-listing s {
+  color: #8a6a6a;
+  text-decoration: line-through;
+  text-decoration-color: #d0202a;
+  text-decoration-thickness: 2px;
+}
+
+/* A clipped portrait facing the reverse of the last field report. */
+.set .c-card:has(.s-final-file) {
+  background: radial-gradient(ellipse at 42% 36%, #3c2330bb, #130f1aef 74%), url('../../tools/blender/textures/tower/blacklight/timber.jpg') center / cover;
+  gap: 36px;
+}
+.set .c-card:has(.s-final-file)::before { display: none; }
+.s-final-file {
+  isolation: isolate; position: relative; display: grid; grid-template-columns: 38% 1fr;
+  align-items: center; gap: 5%; width: min(91%, 835px); box-sizing: border-box;
+  padding: 32px 40px 32px 26px; text-align: left; color: #322536;
+  background: linear-gradient(105deg, #c4ac89f5, #efdfbff3 40%, #ddc9a6ed), url('../../tools/blender/textures/tower/business/paper.jpg') center / cover;
+  border-radius: 3px 6px 9px 2px; box-shadow: 1px 4px #9a805e, 3px 7px #584733, 0 18px 32px #09050eb3;
+  transform: rotate(-1deg); animation: s-file-arrives .85s ease-out both;
+}
+.s-final-photo {
+  position: relative; margin: 0; padding: 8px 8px 0; background: #e8d8b8;
+  transform: rotate(-4deg); box-shadow: 1px 4px 9px #30222e65;
+}
+.s-final-photo::before {
+  content: ''; position: absolute; z-index: 1; left: 20px; top: -14px; width: 12px; height: 41px;
+  border: 2px solid #897759; border-radius: 8px; transform: rotate(12deg); box-shadow: 1px 1px 1px #fff8 inset, 1px 1px 1px #372327aa;
+}
+.s-final-photo img { display: block; width: 100%; height: 256px; object-fit: cover; object-position: center 12%; background: radial-gradient(ellipse at 52% 35%, #685466, #362d40 80%); }
+.s-final-photo figcaption { padding: 12px 0; text-align: center; font: italic 19px Georgia, serif; }
+.s-final-record { padding: 0 0 11px; border-bottom: 1px solid #95806b; font: bold 13px monospace; letter-spacing: .09em; text-transform: uppercase; }
+.set .s-final-file h1 { margin: 16px 0 10px; font: italic 74px/.98 Georgia, serif; color: #332434; letter-spacing: -.065em; text-shadow: none; }
+.s-final-page blockquote { margin: 22px 0 24px; font: italic 28px/1.2 Georgia, serif; }
+.s-final-page cite { display: block; margin: 8px 0 0; font-size: 19px; }
+.s-final-signoff { display: flex; align-items: center; justify-content: space-between; border-top: 1px solid #998570; padding-top: 10px; font: 15px monospace; }
+.s-final-signoff b { color: #973e3b; border: 3px double currentColor; padding: 2px 7px; transform: rotate(-7deg); font: bold 19px monospace; letter-spacing: .14em; text-transform: uppercase; }
+.set .c-card:has(.s-final-file) .c-list { min-width: 208px; }
+.set .c-card:has(.s-final-file) button { text-align: center; }
+@keyframes s-file-arrives { from { opacity: 0; transform: translateY(10px) rotate(-2deg); } }
+@media (prefers-reduced-motion: reduce) { .s-final-file { animation: none; } }
+.set:has(.c-card:not(.c-hidden) .s-final-file) :is(.s-touch, .s-menu) { display: none; }

@@ -1,0 +1,312 @@
+{
+  "source": "ElevenLabs Sound Effects",
+  "model": "eleven_text_to_sound_v2",
+  "flow_url": "https://elevenlabs.io/app/flows/FF4OEZpdZGmRngQ65apg",
+  "cues": {
+    "Attack3": {
+      "generation_id": "QSR5fEuKh740D3cnLgQL",
+      "prompt": "A hard, extremely fast paper-whip from a rolled expense ledger swung through the air. Punchy rising stereo-feeling tape warp into one crisp paper crack, close and dry. Distinct sense of a swing, no explosion. Isolated one-shot game sound. No music or voices.",
+      "settings": {
+        "duration_seconds": 0.78,
+        "prompt_influence": 0.63,
+        "loop": false
+      },
+      "seconds": 0.232,
+      "active_rms_dbfs": -7.5,
+      "peak_dbfs": -1.1,
+      "sha256": "fd11e888a5bc1bd99ab111f3021eaf82514874a91ec04bf102ca33dcee25a215",
+      "pitch_ratio": 0.9
+    },
+    "Blow1": {
+      "generation_id": "EnzLtnL5wZpJW2MFuUmj",
+      "prompt": "One chunky low thud as a cardboard archive box full of paper hits a carpeted floor. Sharp front, felt-muffled bottom, tiny aftershock of loose paper. Close-miked, no echo. Isolated one-shot game sound. No music or voices.",
+      "settings": {
+        "duration_seconds": 0.5,
+        "prompt_influence": 0.63,
+        "loop": false
+      },
+      "seconds": 0.34,
+      "active_rms_dbfs": -8.5,
+      "peak_dbfs": -1.8,
+      "sha256": "549f66e0896358fa662c118df59c9acb4c21e3b53fd327e5787274388dbc893f",
+      "pitch_ratio": 0.82
+    },
+    "Blow3": {
+      "generation_id": "sD8ysE0xYMIzKkZLrLd8",
+      "prompt": "One blunt hit on the side of a steel filing cabinet, a nasal sheet-metal clang with a brief pitch wobble like bent tape. Tight attack, choke the ring quickly. Close and very punchy. Isolated one-shot game sound. No music or voices.",
+      "settings": {
+        "duration_seconds": 0.5,
+        "prompt_influence": 0.63,
+        "loop": false
+      },
+      "seconds": 0.33,
+      "active_rms_dbfs": -6.8,
+      "peak_dbfs": -1.4,
+      "sha256": "5eb75945d96bd0d40188fb894813a383ba1493c8f7392f5e836d6745138970d6",
+      "pitch_ratio": 0.86
+    },
+    "Book1": {
+      "generation_id": "DMnqiDH13B8eyyryLEfX",
+      "prompt": "One fast, crisp page flick in a heavy paper ledger followed by a small dry rubber date-stamp tap. Close-miked foley, slightly strange papery flutter, no sustained sound. Isolated one-shot game sound. No music or voices.",
+      "settings": {
+        "duration_seconds": 0.6,
+        "prompt_influence": 0.63,
+        "loop": false
+      },
+      "seconds": 0.284,
+      "active_rms_dbfs": -10.7,
+      "peak_dbfs": -1.3,
+      "sha256": "630c147d4200519eb833a978e55a7a58110a08521be451d4f07b94a84f24dfc3",
+      "pitch_ratio": 0.91
+    },
+    "Buzzer3": {
+      "generation_id": "U3o42d0DGP8sq2hqgxup",
+      "prompt": "One short sour two-tone error buzz from a cheap plastic office intercom rejecting a badge. Detuned falling square-wave flutter, warmly distorted, deliberately petty. Instant start and clean end. Isolated one-shot game sound. No music or voices.",
+      "settings": {
+        "duration_seconds": 0.57,
+        "prompt_influence": 0.63,
+        "loop": false
+      },
+      "seconds": 0.43,
+      "active_rms_dbfs": -9.5,
+      "peak_dbfs": -2.2,
+      "sha256": "8666f32911fa6e81fa6b8e98991ceebfab94dafe36d62a102d5b6b739b528555",
+      "pitch_ratio": 0.85
+    },
+    "Cancel2": {
+      "generation_id": "e3uRXbMa3T4lva4JNwNP",
+      "prompt": "A tiny falling two-note pocket-calculator chirp with a soft rubber key release. Dry, muted and understated. One menu back sound, no room tone. Isolated one-shot game sound. No music or voices.",
+      "settings": {
+        "duration_seconds": 0.5,
+        "prompt_influence": 0.63,
+        "loop": false
+      },
+      "seconds": 0.25,
+      "active_rms_dbfs": -13.7,
+      "peak_dbfs": -1.8,
+      "sha256": "c604a1e07c757646651d3cfa0f8a7c83e5a24d3a29f576e35d24108d9913c137",
+      "pitch_ratio": 0.93
+    },
+    "Collapse1": {
+      "generation_id": "e4Qc2mwJzGGiIAY6mbaS",
+      "prompt": "A single deflating office chair and loose files slithering onto the floor. Use a deep drooping tape-stop pitch bend, tired and absurd, with a low rubbery knock into a papery fade. Surreal game defeat cue, dry foreground. Isolated one-shot game sound. No music or voices.",
+      "settings": {
+        "duration_seconds": 1.89,
+        "prompt_influence": 0.63,
+        "loop": false
+      },
+      "seconds": 1.132,
+      "active_rms_dbfs": -10.3,
+      "peak_dbfs": -1.5,
+      "sha256": "902638e5be3f400fdc7702388dccb4bac102c33909afcd8b8eed923dd05420aa",
+      "pitch_ratio": 0.82
+    },
+    "Crash": {
+      "generation_id": "f6yUkuNCrNgjWu1yl5Tb",
+      "prompt": "One hard crash of a framed document hitting the office floor, with a nasty papery crack, a little glass clatter and a quick fizz of detuned tape static. Strong impact, compact tail, dry and close. Isolated one-shot game sound. No music or voices.",
+      "settings": {
+        "duration_seconds": 1.08,
+        "prompt_influence": 0.63,
+        "loop": false
+      },
+      "seconds": 0.44,
+      "active_rms_dbfs": -11.0,
+      "peak_dbfs": -1.5,
+      "sha256": "e8a2f03131a08aa8c14e4992f17891d56a5cf312ef296e2b41f49ddc95fbb36d",
+      "pitch_ratio": 0.86
+    },
+    "Cursor3": {
+      "generation_id": "teT5ePem2UK3GiX3DNLg",
+      "prompt": "Single very soft ballpoint-pen click mixed with a tiny plastic calculator tick. One instant dry navigation click right at the start, immediately cut to silence. Gentle and low-pitched. No extra clicks. Isolated one-shot game sound. No music or voices.",
+      "settings": {
+        "duration_seconds": 0.5,
+        "prompt_influence": 0.63,
+        "loop": false
+      },
+      "seconds": 0.105,
+      "active_rms_dbfs": -18.1,
+      "peak_dbfs": -7.3,
+      "sha256": "8197a054aa08f97e55727b6924c7c97071c77eee0b695692e4d139402c301520",
+      "pitch_ratio": 1
+    },
+    "Damage4": {
+      "generation_id": "JeBeTUr9e7gTlFivzDuF",
+      "prompt": "Sharp rubbery clipboard smack with one low, squashed boing that dips in pitch. Emphatic, funny in a deadpan way, short and dry, one single hit. Isolated one-shot game sound. No music or voices.",
+      "settings": {
+        "duration_seconds": 0.54,
+        "prompt_influence": 0.63,
+        "loop": false
+      },
+      "seconds": 0.4,
+      "active_rms_dbfs": -7.0,
+      "peak_dbfs": -1.7,
+      "sha256": "ecb089965307337fbf3f7c78ed0a173aee0e94e36e23af2a35572adf9db5c4cf",
+      "pitch_ratio": 0.83
+    },
+    "Decision2": {
+      "generation_id": "YC4mZnO1dum1NgoOdogc",
+      "prompt": "Snappy rubber APPROVED stamp against a paper form with a tiny rising calculator chirp glued to its attack. A single short menu confirm sound, warm, tactile, dry, no voice. Isolated one-shot game sound. No music or voices.",
+      "settings": {
+        "duration_seconds": 0.5,
+        "prompt_influence": 0.63,
+        "loop": false
+      },
+      "seconds": 0.24,
+      "active_rms_dbfs": -10.2,
+      "peak_dbfs": -1.6,
+      "sha256": "827ad0d22c7595ab6ed5b189f52e335f7033e174390eedf10a432025fd5c2489",
+      "pitch_ratio": 0.9
+    },
+    "Door1": {
+      "generation_id": "ki4CGcrvdJZBaU8xGSpH",
+      "prompt": "A single old metal office door being opened quickly: one clear latch snap and a short hinge groan that bends slightly off-pitch. Quiet and close, no footsteps. Isolated one-shot game sound. No music or voices.",
+      "settings": {
+        "duration_seconds": 0.62,
+        "prompt_influence": 0.63,
+        "loop": false
+      },
+      "seconds": 0.432,
+      "active_rms_dbfs": -12.3,
+      "peak_dbfs": -1.3,
+      "sha256": "e34cb9fc642b119f01a012bd89439d5ec359d1dec5ebdb12aafe0d8b316ec5f4",
+      "pitch_ratio": 0.88
+    },
+    "Equip1": {
+      "generation_id": "fQg5IeFFt9sWqjxnWzSc",
+      "prompt": "A binder clip clamps onto a stack of paper with a satisfying punchy clak and a tiny detuned metallic overtone. One dry mechanical click, compact and tangible. Isolated one-shot game sound. No music or voices.",
+      "settings": {
+        "duration_seconds": 0.5,
+        "prompt_influence": 0.63,
+        "loop": false
+      },
+      "seconds": 0.144,
+      "active_rms_dbfs": -10.4,
+      "peak_dbfs": -1.2,
+      "sha256": "bcad87daa60ba86eac32edd59913aec6adcb0e1ad7ef5e2255dfbbb4cd01ba01",
+      "pitch_ratio": 0.89
+    },
+    "Item3": {
+      "generation_id": "kHdUVR0Hjzq8RWYnwsiP",
+      "prompt": "Brief cash register payout: one solid coin-tray tick and a bright two-note detuned desk bell, like an office reward that is a little too cheerful. Tight decay and no backing music. Isolated one-shot game sound. No music or voices.",
+      "settings": {
+        "duration_seconds": 0.8,
+        "prompt_influence": 0.63,
+        "loop": false
+      },
+      "seconds": 0.416,
+      "active_rms_dbfs": -11.1,
+      "peak_dbfs": -2.0,
+      "sha256": "5a6e31cafdeed7da392498d074d5fba77747b56c11829e062ff1a0def86f1177",
+      "pitch_ratio": 0.94
+    },
+    "Knock": {
+      "generation_id": "BVaEvxtxGtg9GvtgzsuG",
+      "prompt": "One close, dull knuckle knock on a hollow wooden office desk. Low woody tock with a fast muted resonance, no other knocks, no conversation or room tone. Isolated one-shot game sound. No music or voices.",
+      "settings": {
+        "duration_seconds": 0.5,
+        "prompt_influence": 0.63,
+        "loop": false
+      },
+      "seconds": 0.2,
+      "active_rms_dbfs": -10.9,
+      "peak_dbfs": -1.4,
+      "sha256": "7e93bd5836848ce0f138acf1943de15e1a70e29f7cc54841d729a63b41910f93",
+      "pitch_ratio": 0.84
+    },
+    "Move1": {
+      "generation_id": "71KyhJ5i5Wv5pSfVFyk3",
+      "prompt": "Soft quick whoomp of air pressure through a doorway, with a faint descending tape flutter as the threshold is crossed. Like walking from a fluorescent office into a dream. No footsteps, no ambient bed. Isolated one-shot game sound. No music or voices.",
+      "settings": {
+        "duration_seconds": 0.63,
+        "prompt_influence": 0.63,
+        "loop": false
+      },
+      "seconds": 0.49,
+      "active_rms_dbfs": -11.6,
+      "peak_dbfs": -2.4,
+      "sha256": "1dfa09861b2bcf4f33de3a48995d93e39343721ff9ddc5b1c476dc1b21dfb59b",
+      "pitch_ratio": 0.88
+    },
+    "Open1": {
+      "generation_id": "MuGvH8OLW5nzR1PVFHjW",
+      "prompt": "Tiny metal catch unlocking and snapping open in one short movement, narrow close-up office foley. Crisp light tactile release, dry, one event. Isolated one-shot game sound. No music or voices.",
+      "settings": {
+        "duration_seconds": 0.5,
+        "prompt_influence": 0.63,
+        "loop": false
+      },
+      "seconds": 0.212,
+      "active_rms_dbfs": -13.1,
+      "peak_dbfs": -1.9,
+      "sha256": "8990afccf2821b1c3811dcbdcb8bea27663d6d79606100ee3c68ea7ccbcfc8ba",
+      "pitch_ratio": 0.91
+    },
+    "Push": {
+      "generation_id": "nHTCcEZkesTBMoUyrJsy",
+      "prompt": "A short dry scritch and cloth-rubber bump from a swivel chair shoved a foot across hard office tiles. Low springy end, with a little odd tape flutter. One brief push, no squealing. Isolated one-shot game sound. No music or voices.",
+      "settings": {
+        "duration_seconds": 0.61,
+        "prompt_influence": 0.63,
+        "loop": false
+      },
+      "seconds": 0.47,
+      "active_rms_dbfs": -9.0,
+      "peak_dbfs": -1.6,
+      "sha256": "ba0cb0652e1e0ab5a79e8aa01f32036d348719b1ba9e26957cd1b9fa3cddd7f1",
+      "pitch_ratio": 0.86
+    },
+    "Recovery": {
+      "generation_id": "Mh5bP9wzmVBt9kuSIdaf",
+      "prompt": "A soft upward shimmer of a warm photocopier scan turning into two gently detuned glassy notes. One short game healing cue. Calm, hazy and hopeful with a quick fade, no backing music. Isolated one-shot game sound. No music or voices.",
+      "settings": {
+        "duration_seconds": 0.86,
+        "prompt_influence": 0.63,
+        "loop": false
+      },
+      "seconds": 0.608,
+      "active_rms_dbfs": -11.6,
+      "peak_dbfs": -2.1,
+      "sha256": "14f17f7564ae787df758cc9a9342b41d87625ec3b5d6d6c54143e858bd94c150",
+      "pitch_ratio": 0.96
+    },
+    "SE hover": {
+      "generation_id": "1EkZhVOzBiA4kKTBnDzl",
+      "prompt": "One extremely brief, soft rounded voiced blip like a muted typewriter key with a tiny wet analogue vowel pop. Single quiet syllabic tick at the very start, dry, gentle, warm, fully isolated and otherwise silent. No intelligible speech or laugh. Isolated one-shot game sound. No music or voices.",
+      "settings": {
+        "duration_seconds": 0.5,
+        "prompt_influence": 0.63,
+        "loop": false
+      },
+      "seconds": 0.08,
+      "active_rms_dbfs": -24.1,
+      "peak_dbfs": -14.2,
+      "sha256": "44d58e1a28ef73cab1af7d52cc7b6c117fc9824dbe324417d574fa709db8dd3b",
+      "pitch_ratio": 1
+    },
+    "review-hit": {
+      "derived_from": [
+        "Blow3",
+        "Damage4",
+        "Blow1"
+      ],
+      "mix": "Onset-aligned steel crack, rubber smack and pitch-shifted archive box thump.",
+      "seconds": 0.226,
+      "active_rms_dbfs": -6.4,
+      "peak_dbfs": -1.6,
+      "sha256": "b34569f67de539f82e34e9939c14bb2c05c2dfb9820977576ae904c17de33f1c"
+    },
+    "water-splash": {
+      "generation_id": "gLzhUNaINQTld1g22Ur3",
+      "model": "eleven_text_to_sound_v2",
+      "flow_url": "https://elevenlabs.io/app/flows/BD4NTGnjuIhEjdh9nwp2",
+      "prompt": "One single shallow-water footstep splash for a compact video game sound effect, exactly one close quick foot landing in ankle-deep canal water. Punchy low plosh and distinct crisp water slap right at the start, a few tight droplets that vanish fast. Warm, weighty, slightly saturated old sampler texture. Dry close mic, no long reverb, no ambient water, no multiple footsteps, no voices or music. Active sound under a quarter second.",
+      "source_start_seconds": 0.347,
+      "source_end_seconds": 0.626,
+      "seconds": 0.279,
+      "active_rms_dbfs": -12.3,
+      "peak_dbfs": -1.5,
+      "sha256": "115e8ccb12b9737762ff3661acea1c608aeb2572aa4646fa36f2b1aafeb8f43e"
+    }
+  },
+  "mastering": "Downward pitch shifts, transient shaping, body and presence EQ, saturation and parallel bitcrushing. Dialogue and navigation use lighter drive."
+}

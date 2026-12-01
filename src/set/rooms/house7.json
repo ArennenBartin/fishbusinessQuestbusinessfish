@@ -1,0 +1,1015 @@
+{
+ "key": "house7",
+ "name": "A house",
+ "size": {
+  "w": 11.0,
+  "d": 8.0,
+  "h": 3.9
+ },
+ "model": "sets/house7.glb",
+ "bgm": "",
+ "light": "indoor",
+ "camera": {
+  "pitchDeg": 34,
+  "fovDeg": 30,
+  "distance": 16
+ },
+ "fishStart": {
+  "x": 5.5,
+  "y": 0,
+  "z": 7.0
+ },
+ "pieces": [
+  {
+   "id": "wall-n",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": -1
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.0,
+    "z": 0.5999999999999996
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w0",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 0.5999999999999996
+   },
+   "max": {
+    "x": 5.5,
+    "y": 6.0,
+    "z": 0.9999999999999997
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e0",
+   "min": {
+    "x": 5.5,
+    "y": 0,
+    "z": 0.5999999999999996
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.0,
+    "z": 0.9999999999999997
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w1",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 0.9999999999999997
+   },
+   "max": {
+    "x": 1.825112221605357,
+    "y": 6.0,
+    "z": 1.3999999999999997
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e1",
+   "min": {
+    "x": 9.174887778394643,
+    "y": 0,
+    "z": 0.9999999999999997
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.0,
+    "z": 1.3999999999999997
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w2",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 1.3999999999999997
+   },
+   "max": {
+    "x": 1.2185000538017627,
+    "y": 6.0,
+    "z": 1.7999999999999998
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e2",
+   "min": {
+    "x": 9.781499946198238,
+    "y": 0,
+    "z": 1.3999999999999997
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.0,
+    "z": 1.7999999999999998
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w3",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 1.7999999999999998
+   },
+   "max": {
+    "x": 0.8584291238590973,
+    "y": 6.0,
+    "z": 2.1999999999999997
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e3",
+   "min": {
+    "x": 10.141570876140904,
+    "y": 0,
+    "z": 1.7999999999999998
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.0,
+    "z": 2.1999999999999997
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w4",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 2.1999999999999997
+   },
+   "max": {
+    "x": 0.6144044154961543,
+    "y": 6.0,
+    "z": 2.5999999999999996
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e4",
+   "min": {
+    "x": 10.385595584503847,
+    "y": 0,
+    "z": 2.1999999999999997
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.0,
+    "z": 2.5999999999999996
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w5",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 2.5999999999999996
+   },
+   "max": {
+    "x": 0.43992062000843823,
+    "y": 6.0,
+    "z": 2.9999999999999996
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e5",
+   "min": {
+    "x": 10.560079379991562,
+    "y": 0,
+    "z": 2.5999999999999996
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.0,
+    "z": 2.9999999999999996
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w6",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 2.9999999999999996
+   },
+   "max": {
+    "x": 0.31217296774095615,
+    "y": 6.0,
+    "z": 3.3999999999999995
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e6",
+   "min": {
+    "x": 10.687827032259044,
+    "y": 0,
+    "z": 2.9999999999999996
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.0,
+    "z": 3.3999999999999995
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w7",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 3.3999999999999995
+   },
+   "max": {
+    "x": 0.21792164902471,
+    "y": 6.0,
+    "z": 3.7999999999999994
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e7",
+   "min": {
+    "x": 10.78207835097529,
+    "y": 0,
+    "z": 3.3999999999999995
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.0,
+    "z": 3.7999999999999994
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w8",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 3.7999999999999994
+   },
+   "max": {
+    "x": 0.14859767247421196,
+    "y": 6.0,
+    "z": 4.199999999999999
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e8",
+   "min": {
+    "x": 10.851402327525788,
+    "y": 0,
+    "z": 3.7999999999999994
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.0,
+    "z": 4.199999999999999
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w9",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 4.199999999999999
+   },
+   "max": {
+    "x": 0.09821089939189065,
+    "y": 6.0,
+    "z": 4.6
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e9",
+   "min": {
+    "x": 10.90178910060811,
+    "y": 0,
+    "z": 4.199999999999999
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.0,
+    "z": 4.6
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w10",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 4.6
+   },
+   "max": {
+    "x": 0.06232764410895797,
+    "y": 6.0,
+    "z": 5.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e10",
+   "min": {
+    "x": 10.937672355891042,
+    "y": 0,
+    "z": 4.6
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.0,
+    "z": 5.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w11",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 5.0
+   },
+   "max": {
+    "x": 0.03752388748775637,
+    "y": 6.0,
+    "z": 5.4
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e11",
+   "min": {
+    "x": 10.962476112512244,
+    "y": 0,
+    "z": 5.0
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.0,
+    "z": 5.4
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w12",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 5.4
+   },
+   "max": {
+    "x": 0.021074933040170052,
+    "y": 6.0,
+    "z": 5.800000000000001
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e12",
+   "min": {
+    "x": 10.97892506695983,
+    "y": 0,
+    "z": 5.4
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.0,
+    "z": 5.800000000000001
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w13",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 5.800000000000001
+   },
+   "max": {
+    "x": 0.010773151444304574,
+    "y": 6.0,
+    "z": 6.200000000000001
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e13",
+   "min": {
+    "x": 10.989226848555695,
+    "y": 0,
+    "z": 5.800000000000001
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.0,
+    "z": 6.200000000000001
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w14",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 6.200000000000001
+   },
+   "max": {
+    "x": 0.004819886013584629,
+    "y": 6.0,
+    "z": 6.600000000000001
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e14",
+   "min": {
+    "x": 10.995180113986414,
+    "y": 0,
+    "z": 6.200000000000001
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.0,
+    "z": 6.600000000000001
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w15",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 6.600000000000001
+   },
+   "max": {
+    "x": 0.0017623684498158099,
+    "y": 6.0,
+    "z": 7.000000000000002
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e15",
+   "min": {
+    "x": 10.998237631550184,
+    "y": 0,
+    "z": 6.600000000000001
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.0,
+    "z": 7.000000000000002
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w16",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 7.000000000000002
+   },
+   "max": {
+    "x": 0.00045859586816465736,
+    "y": 6.0,
+    "z": 7.400000000000002
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e16",
+   "min": {
+    "x": 10.999541404131836,
+    "y": 0,
+    "z": 7.000000000000002
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.0,
+    "z": 7.400000000000002
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w17",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 7.400000000000002
+   },
+   "max": {
+    "x": 5.9427554584878806e-05,
+    "y": 6.0,
+    "z": 7.8000000000000025
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e17",
+   "min": {
+    "x": 10.999940572445414,
+    "y": 0,
+    "z": 7.400000000000002
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.0,
+    "z": 7.8000000000000025
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w18",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 7.8000000000000025
+   },
+   "max": {
+    "x": 7.336617695585801e-07,
+    "y": 6.0,
+    "z": 8.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e18",
+   "min": {
+    "x": 10.99999926633823,
+    "y": 0,
+    "z": 7.8000000000000025
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.0,
+    "z": 8.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "floor",
+   "min": {
+    "x": -1,
+    "y": -1,
+    "z": -1
+   },
+   "max": {
+    "x": 12.0,
+    "y": 0,
+    "z": 9.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-s",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 8.0
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.9,
+    "z": 9.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "files-0",
+   "min": {
+    "x": 1.8,
+    "y": 0,
+    "z": 1.7214747875728347
+   },
+   "max": {
+    "x": 4.6,
+    "y": 2.6,
+    "z": 2.171474787572835
+   },
+   "look": "none",
+   "name": "Shelves",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Shelf status: filed. Alphabetical, then by fear."
+    }
+   ],
+   "hit": [
+    {
+     "face": "",
+     "text": "*thunk*"
+    }
+   ],
+   "noise": "Knock"
+  },
+  {
+   "id": "files-1",
+   "min": {
+    "x": 8.2,
+    "y": 0,
+    "z": 2.2905361250928826
+   },
+   "max": {
+    "x": 9.8,
+    "y": 2.6,
+    "z": 2.740536125092883
+   },
+   "look": "none",
+   "name": "Shelves",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Shelf status: filed. Alphabetical, then by fear."
+    }
+   ],
+   "hit": [
+    {
+     "face": "",
+     "text": "*thunk*"
+    }
+   ],
+   "noise": "Knock"
+  },
+  {
+   "id": "archive-desk",
+   "min": {
+    "x": 4.8,
+    "y": 0,
+    "z": 4.0
+   },
+   "max": {
+    "x": 6.6,
+    "y": 0.8,
+    "z": 4.8
+   },
+   "look": "none",
+   "name": "Desk",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Desk status: stamped. In tray: full. Out tray: also full."
+    }
+   ],
+   "hit": [
+    {
+     "face": "",
+     "text": "*thunk*"
+    }
+   ],
+   "noise": "Knock"
+  },
+  {
+   "id": "archive-chair",
+   "min": {
+    "x": 5.45,
+    "y": 0,
+    "z": 3.3
+   },
+   "max": {
+    "x": 5.95,
+    "y": 0.48,
+    "z": 3.8
+   },
+   "look": "none",
+   "name": "Chair",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Chair status: tucked in. Somebody sits here."
+    }
+   ],
+   "hit": [
+    {
+     "face": "",
+     "text": "*thunk*"
+    }
+   ],
+   "noise": "Knock"
+  },
+  {
+   "id": "file-boxes-0",
+   "min": {
+    "x": 1.0799999999999998,
+    "y": 0,
+    "z": 4.95
+   },
+   "max": {
+    "x": 1.72,
+    "y": 1.1400000000000001,
+    "z": 5.45
+   },
+   "look": "none",
+   "name": "File boxes",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Box status: archived. Do not open until never."
+    }
+   ],
+   "hit": [
+    {
+     "face": "",
+     "text": "*thud*"
+    }
+   ],
+   "noise": "Knock"
+  },
+  {
+   "id": "file-boxes-1",
+   "min": {
+    "x": 9.08,
+    "y": 0,
+    "z": 4.35
+   },
+   "max": {
+    "x": 9.72,
+    "y": 0.76,
+    "z": 4.85
+   },
+   "look": "none",
+   "name": "File boxes",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Box status: archived. Do not open until never."
+    }
+   ],
+   "hit": [
+    {
+     "face": "",
+     "text": "*thud*"
+    }
+   ],
+   "noise": "Knock"
+  },
+  {
+   "id": "file-boxes-2",
+   "min": {
+    "x": 7.68,
+    "y": 0,
+    "z": 6.15
+   },
+   "max": {
+    "x": 8.32,
+    "y": 0.76,
+    "z": 6.65
+   },
+   "look": "none",
+   "name": "File boxes",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Box status: archived. Do not open until never."
+    }
+   ],
+   "hit": [
+    {
+     "face": "",
+     "text": "*thud*"
+    }
+   ],
+   "noise": "Knock"
+  },
+  {
+   "id": "bed",
+   "min": {
+    "x": 0.8,
+    "y": 0,
+    "z": 3.0
+   },
+   "max": {
+    "x": 1.8,
+    "y": 0.55,
+    "z": 4.6
+   },
+   "look": "none",
+   "name": "Bed",
+   "bounce": true,
+   "noise": "Push",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Bed status: under a stack of folders. Somebody sleeps here, between filings."
+    }
+   ],
+   "hit": [
+    {
+     "face": "",
+     "text": "*boing*"
+    }
+   ]
+  }
+ ],
+ "doors": [
+  {
+   "box": {
+    "min": {
+     "x": 4.8,
+     "y": -0.5,
+     "z": 7.45
+    },
+    "max": {
+     "x": 6.2,
+     "y": 2,
+     "z": 8.5
+    }
+   },
+   "to": "fishland2",
+   "at": null
+  }
+ ],
+ "entrances": {},
+ "props": [
+  {
+   "id": "house7:picture:0",
+   "kind": "picture",
+   "at": {
+    "x": 5.3,
+    "y": 1.45,
+    "z": 0.829
+   },
+   "bolted": true
+  },
+  {
+   "id": "house7:stool:1",
+   "kind": "stool",
+   "at": {
+    "x": 3.2,
+    "y": 0,
+    "z": 4.9
+   },
+   "known": true
+  },
+  {
+   "id": "house7:pouf:2",
+   "kind": "pouf",
+   "at": {
+    "x": 7.2,
+    "y": 0,
+    "z": 5.4
+   },
+   "known": false
+  },
+  {
+   "id": "house7:pouf:4",
+   "kind": "pouf",
+   "at": {
+    "x": 2.6,
+    "y": 0,
+    "z": 6.4
+   },
+   "known": false
+  },
+  {
+   "id": "house7:2",
+   "kind": "printer",
+   "at": {
+    "x": 4.0,
+    "y": 0,
+    "z": 6.6
+   },
+   "form": "MED-5"
+  }
+ ],
+ "npcs": [],
+ "pickups": [],
+ "hints": [],
+ "glows": [
+  {
+   "at": {
+    "x": 6.598689080087338,
+    "y": 2.117589100845483,
+    "z": 1.0557204236871778
+   },
+   "color": "#7aa8ff",
+   "r": 1.0,
+   "floor": 0.0,
+   "reflect": false
+  },
+  {
+   "at": {
+    "x": 6.1,
+    "y": 1.05,
+    "z": 4.32
+   },
+   "color": "#a0e8a0",
+   "r": 0.45,
+   "floor": 0.0,
+   "reflect": false
+  },
+  {
+   "at": {
+    "x": 5.032485907499502,
+    "y": 2.65,
+    "z": 1.4076516322279693
+   },
+   "color": "#ffb050",
+   "r": 0.55,
+   "floor": 0.0,
+   "reflect": false
+  }
+ ],
+ "spots": []
+}

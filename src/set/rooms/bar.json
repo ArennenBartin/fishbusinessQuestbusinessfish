@@ -1,0 +1,603 @@
+{
+ "key": "bar",
+ "name": "The bar",
+ "size": {
+  "w": 14.0,
+  "d": 9.0,
+  "h": 4.2
+ },
+ "model": "sets/bar.glb",
+ "bgm": "moon tower",
+ "light": "indoor",
+ "camera": {
+  "pitchDeg": 34,
+  "fovDeg": 30,
+  "distance": 16
+ },
+ "fishStart": {
+  "x": 12.4,
+  "y": 0,
+  "z": 5.6
+ },
+ "pieces": [
+  {
+   "id": "floor",
+   "min": {
+    "x": -1,
+    "y": -1,
+    "z": -1
+   },
+   "max": {
+    "x": 15.0,
+    "y": 0,
+    "z": 10.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-n",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": -1
+   },
+   "max": {
+    "x": 15.0,
+    "y": 4.2,
+    "z": 0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e",
+   "min": {
+    "x": 14.0,
+    "y": 0,
+    "z": 0
+   },
+   "max": {
+    "x": 15.0,
+    "y": 4.2,
+    "z": 9.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-s",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 9.0
+   },
+   "max": {
+    "x": 15.0,
+    "y": 7.2,
+    "z": 10.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "back-bar",
+   "min": {
+    "x": 4.0,
+    "y": 0,
+    "z": 0.07
+   },
+   "max": {
+    "x": 12.0,
+    "y": 1.95,
+    "z": 0.42
+   },
+   "look": "shelf",
+   "name": "Back bar",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Bottle status: full. Drinks: not on record."
+    }
+   ],
+   "hit": [
+    {
+     "face": "",
+     "text": "\u2014 the bottles chime and settle."
+    }
+   ],
+   "noise": "Crash"
+  },
+  {
+   "id": "back-bar-ledge",
+   "min": {
+    "x": 4.0,
+    "y": 0,
+    "z": 0.42
+   },
+   "max": {
+    "x": 12.0,
+    "y": 0.95,
+    "z": 0.58
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "bar:counter-piece",
+   "min": {
+    "x": 4.0,
+    "y": 0,
+    "z": 2.18
+   },
+   "max": {
+    "x": 12.0,
+    "y": 1.12,
+    "z": 3.02
+   },
+   "look": "desk",
+   "name": "Bar",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Bar status: carved. Somebody is in the wood."
+    }
+   ],
+   "hit": [
+    {
+     "face": "",
+     "text": "\u2014 *thunk*"
+    },
+    {
+     "face": "",
+     "text": "\u2014 The face in the wood frowns. Did it always?"
+    }
+   ],
+   "noise": "Knock"
+  },
+  {
+   "id": "balcony",
+   "min": {
+    "x": -1.0,
+    "y": 0,
+    "z": 0
+   },
+   "max": {
+    "x": 0.12,
+    "y": 1.05,
+    "z": 9.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  }
+ ],
+ "doors": [
+  {
+   "box": {
+    "min": {
+     "x": 13.0,
+     "y": -0.5,
+     "z": 4.699999999999999
+    },
+    "max": {
+     "x": 13.899999999999999,
+     "y": 2.0,
+     "z": 6.5
+    }
+   },
+   "to": "lobby",
+   "at": null
+  }
+ ],
+ "entrances": {
+  "lobby": {
+   "at": {
+    "x": 12.4,
+    "y": 0,
+    "z": 5.6
+   },
+   "facing": {
+    "x": -1.0,
+    "z": 0.0
+   }
+  }
+ },
+ "props": [
+  {
+   "id": "bar:counter-stool:4.6",
+   "kind": "barStool",
+   "at": {
+    "x": 4.6,
+    "y": 0,
+    "z": 3.75
+   },
+   "setMesh": "Prop_bar-counter-stool-4_6",
+   "rotation": {
+    "x": 0,
+    "y": 1.0,
+    "z": 0,
+    "w": 6.123233995736766e-17
+   }
+  },
+  {
+   "id": "bar:counter-stool:5.9",
+   "kind": "barStool",
+   "at": {
+    "x": 5.9,
+    "y": 0,
+    "z": 3.75
+   },
+   "setMesh": "Prop_bar-counter-stool-5_9",
+   "rotation": {
+    "x": 0,
+    "y": 1.0,
+    "z": 0,
+    "w": 6.123233995736766e-17
+   }
+  },
+  {
+   "id": "bar:counter-stool:7.2",
+   "kind": "barStool",
+   "at": {
+    "x": 7.2,
+    "y": 0,
+    "z": 3.75
+   },
+   "setMesh": "Prop_bar-counter-stool-7_2",
+   "rotation": {
+    "x": 0,
+    "y": 1.0,
+    "z": 0,
+    "w": 6.123233995736766e-17
+   }
+  },
+  {
+   "id": "bar:counter-stool:8.8",
+   "kind": "barStool",
+   "at": {
+    "x": 8.8,
+    "y": 0,
+    "z": 3.75
+   },
+   "setMesh": "Prop_bar-counter-stool-8_8",
+   "rotation": {
+    "x": 0,
+    "y": 1.0,
+    "z": 0,
+    "w": 6.123233995736766e-17
+   }
+  },
+  {
+   "id": "bar:counter-stool:10.1",
+   "kind": "barStool",
+   "at": {
+    "x": 10.1,
+    "y": 0,
+    "z": 3.75
+   },
+   "setMesh": "Prop_bar-counter-stool-10_1",
+   "rotation": {
+    "x": 0,
+    "y": 1.0,
+    "z": 0,
+    "w": 6.123233995736766e-17
+   }
+  },
+  {
+   "id": "bar:counter-stool:11.4",
+   "kind": "barStool",
+   "at": {
+    "x": 11.4,
+    "y": 0,
+    "z": 3.75
+   },
+   "setMesh": "Prop_bar-counter-stool-11_4",
+   "rotation": {
+    "x": 0,
+    "y": 1.0,
+    "z": 0,
+    "w": 6.123233995736766e-17
+   }
+  },
+  {
+   "id": "bar:mug:6.2",
+   "kind": "mug",
+   "at": {
+    "x": 6.2,
+    "y": 1.12,
+    "z": 2.55
+   },
+   "setMesh": "Prop_bar-mug-6_2",
+   "rotation": {
+    "x": 0,
+    "y": 0.0,
+    "z": 0,
+    "w": 1.0
+   }
+  },
+  {
+   "id": "bar:mug:9.4",
+   "kind": "mug",
+   "at": {
+    "x": 9.4,
+    "y": 1.12,
+    "z": 2.55
+   },
+   "setMesh": "Prop_bar-mug-9_4",
+   "rotation": {
+    "x": 0,
+    "y": 0.0,
+    "z": 0,
+    "w": 1.0
+   }
+  },
+  {
+   "id": "bar:towels",
+   "kind": "towels",
+   "at": {
+    "x": 10.6,
+    "y": 1.12,
+    "z": 2.45
+   },
+   "setMesh": "Prop_bar-towels",
+   "rotation": {
+    "x": 0,
+    "y": 0.0,
+    "z": 0,
+    "w": 1.0
+   }
+  },
+  {
+   "id": "bar:table:0",
+   "kind": "diningTable",
+   "at": {
+    "x": 3.0,
+    "y": 0,
+    "z": 6.4
+   },
+   "setMesh": "Prop_bar-table-0",
+   "rotation": {
+    "x": 0,
+    "y": 0.0,
+    "z": 0,
+    "w": 1.0
+   }
+  },
+  {
+   "id": "bar:chair:0-0",
+   "kind": "chair",
+   "at": {
+    "x": 3.95,
+    "y": 0,
+    "z": 6.4
+   },
+   "setMesh": "Prop_bar-chair-0-0",
+   "rotation": {
+    "x": 0,
+    "y": -0.7071067811865475,
+    "z": 0,
+    "w": 0.7071067811865476
+   }
+  },
+  {
+   "id": "bar:chair:0-3",
+   "kind": "chair",
+   "at": {
+    "x": 2.05,
+    "y": 0,
+    "z": 6.4
+   },
+   "setMesh": "Prop_bar-chair-0-3",
+   "rotation": {
+    "x": 0,
+    "y": 0.7071067811865475,
+    "z": 0,
+    "w": 0.7071067811865476
+   }
+  },
+  {
+   "id": "bar:table:1",
+   "kind": "diningTable",
+   "at": {
+    "x": 6.8,
+    "y": 0,
+    "z": 7.2
+   },
+   "setMesh": "Prop_bar-table-1",
+   "rotation": {
+    "x": 0,
+    "y": 0.0,
+    "z": 0,
+    "w": 1.0
+   }
+  },
+  {
+   "id": "bar:chair:1-0",
+   "kind": "chair",
+   "at": {
+    "x": 7.75,
+    "y": 0,
+    "z": 7.2
+   },
+   "setMesh": "Prop_bar-chair-1-0",
+   "rotation": {
+    "x": 0,
+    "y": -0.7071067811865475,
+    "z": 0,
+    "w": 0.7071067811865476
+   }
+  },
+  {
+   "id": "bar:chair:1-3",
+   "kind": "chair",
+   "at": {
+    "x": 5.85,
+    "y": 0,
+    "z": 7.2
+   },
+   "setMesh": "Prop_bar-chair-1-3",
+   "rotation": {
+    "x": 0,
+    "y": 0.7071067811865475,
+    "z": 0,
+    "w": 0.7071067811865476
+   }
+  },
+  {
+   "id": "bar:crate:0",
+   "kind": "crate",
+   "at": {
+    "x": 12.9,
+    "y": 0,
+    "z": 2.2
+   }
+  },
+  {
+   "id": "bar:crate:1",
+   "kind": "crate",
+   "at": {
+    "x": 13.2,
+    "y": 0,
+    "z": 3.3
+   }
+  }
+ ],
+ "npcs": [
+  {
+   "id": "bar:bartender",
+   "at": {
+    "x": 8.0,
+    "y": 0,
+    "z": 1.35
+   },
+   "facing": {
+    "x": 0,
+    "z": 1
+   },
+   "sprite": "bartender",
+   "talk": [
+    {
+     "face": "",
+     "text": "Get your drink and then get the hell away from me."
+    },
+    {
+     "face": "Actor1",
+     "text": "This guy gets it."
+    }
+   ]
+  },
+  {
+   "id": "bar:spiders",
+   "at": {
+    "x": 4.6,
+    "y": 0,
+    "z": 5.7
+   },
+   "facing": {
+    "x": 0,
+    "z": 1
+   },
+   "sprite": "resident",
+   "talk": [
+    {
+     "face": "",
+     "text": "I heard that the Crimson Moon Tower's walls have *SPIDERS* within!"
+    }
+   ]
+  }
+ ],
+ "pickups": [],
+ "hints": [],
+ "glows": [
+  {
+   "at": {
+    "x": 5.0,
+    "y": 2.55,
+    "z": 0.45
+   },
+   "color": "#c8f0a0",
+   "r": 0.8,
+   "floor": 0.0,
+   "reflect": false
+  },
+  {
+   "at": {
+    "x": 8.0,
+    "y": 2.55,
+    "z": 0.45
+   },
+   "color": "#c8f0a0",
+   "r": 0.8,
+   "floor": 0.0,
+   "reflect": false
+  },
+  {
+   "at": {
+    "x": 11.0,
+    "y": 2.55,
+    "z": 0.45
+   },
+   "color": "#c8f0a0",
+   "r": 0.8,
+   "floor": 0.0,
+   "reflect": false
+  },
+  {
+   "at": {
+    "x": 3.0,
+    "y": 2.9,
+    "z": 6.4
+   },
+   "color": "#ffc070",
+   "r": 0.8,
+   "floor": 0.0,
+   "reflect": false
+  },
+  {
+   "at": {
+    "x": 6.8,
+    "y": 2.9,
+    "z": 7.2
+   },
+   "color": "#ffc070",
+   "r": 0.8,
+   "floor": 0.0,
+   "reflect": false
+  }
+ ],
+ "spots": [
+  {
+   "id": "bar:counter",
+   "box": {
+    "min": {
+     "x": 7.0,
+     "y": 0,
+     "z": 2.17
+    },
+    "max": {
+     "x": 9.0,
+     "y": 1.2,
+     "z": 3.13
+    }
+   },
+   "of": "bar:bartender",
+   "name": "Bartender",
+   "talk": [
+    {
+     "face": "",
+     "text": "Get your drink and then get the hell away from me."
+    },
+    {
+     "face": "Actor1",
+     "text": "This guy gets it."
+    }
+   ]
+  }
+ ]
+}

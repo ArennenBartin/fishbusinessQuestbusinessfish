@@ -1,0 +1,348 @@
+{
+ "key": "hallway",
+ "name": "The hallway",
+ "size": {
+  "w": 26.0,
+  "d": 8.3,
+  "h": 3.6
+ },
+ "model": "sets/hallway.glb",
+ "bgm": "moon tower",
+ "light": "indoor",
+ "camera": {
+  "pitchDeg": 34,
+  "fovDeg": 30,
+  "distance": 15
+ },
+ "fishStart": {
+  "x": 24.4,
+  "y": 0,
+  "z": 5.3
+ },
+ "pieces": [
+  {
+   "id": "bay-step",
+   "min": {
+    "x": 10.6,
+    "y": 0,
+    "z": 0
+   },
+   "max": {
+    "x": 15.4,
+    "y": 0.2,
+    "z": 1.9
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "floor",
+   "min": {
+    "x": -1,
+    "y": -1,
+    "z": -1
+   },
+   "max": {
+    "x": 27.0,
+    "y": 0,
+    "z": 9.3
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-n0",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": -1
+   },
+   "max": {
+    "x": 10.6,
+    "y": 3.6,
+    "z": 1.9
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-n1",
+   "min": {
+    "x": 15.4,
+    "y": 0,
+    "z": -1
+   },
+   "max": {
+    "x": 27.0,
+    "y": 3.6,
+    "z": 1.9
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "bay-back",
+   "min": {
+    "x": 9.6,
+    "y": 0,
+    "z": -1
+   },
+   "max": {
+    "x": 16.4,
+    "y": 3.6,
+    "z": 0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 1.9
+   },
+   "max": {
+    "x": 0,
+    "y": 3.6,
+    "z": 8.3
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e",
+   "min": {
+    "x": 26.0,
+    "y": 0,
+    "z": 1.9
+   },
+   "max": {
+    "x": 27.0,
+    "y": 3.6,
+    "z": 8.3
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-s",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 8.3
+   },
+   "max": {
+    "x": 27.0,
+    "y": 6.6,
+    "z": 9.3
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  }
+ ],
+ "doors": [
+  {
+   "box": {
+    "min": {
+     "x": 0.10000000000000003,
+     "y": -0.5,
+     "z": 4.3999999999999995
+    },
+    "max": {
+     "x": 1.0,
+     "y": 2.0,
+     "z": 6.2
+    }
+   },
+   "to": "officelobby",
+   "at": null
+  },
+  {
+   "box": {
+    "min": {
+     "x": 25.0,
+     "y": -0.5,
+     "z": 4.3999999999999995
+    },
+    "max": {
+     "x": 25.9,
+     "y": 2.0,
+     "z": 6.2
+    }
+   },
+   "to": "lobby",
+   "at": null
+  }
+ ],
+ "entrances": {
+  "officelobby": {
+   "at": {
+    "x": 1.6,
+    "y": 0,
+    "z": 5.3
+   },
+   "facing": {
+    "x": 1.0,
+    "z": 0.0
+   }
+  },
+  "lobby": {
+   "at": {
+    "x": 24.4,
+    "y": 0,
+    "z": 5.3
+   },
+   "facing": {
+    "x": -1.0,
+    "z": 0.0
+   }
+  }
+ },
+ "props": [
+  {
+   "id": "hallway:bay-chair:0",
+   "kind": "chair",
+   "at": {
+    "x": 12.0,
+    "y": 0.2,
+    "z": 0.5
+   },
+   "setMesh": "Prop_hallway-bay-chair-0"
+  },
+  {
+   "id": "hallway:bay-chair:1",
+   "kind": "chair",
+   "at": {
+    "x": 13.0,
+    "y": 0.2,
+    "z": 0.5
+   },
+   "setMesh": "Prop_hallway-bay-chair-1"
+  },
+  {
+   "id": "hallway:bay-chair:2",
+   "kind": "chair",
+   "at": {
+    "x": 14.0,
+    "y": 0.2,
+    "z": 0.5
+   },
+   "setMesh": "Prop_hallway-bay-chair-2"
+  },
+  {
+   "id": "hallway:fallen-chair",
+   "kind": "chair",
+   "at": {
+    "x": 7.85,
+    "y": -0.23,
+    "z": 6.300000000000001
+   },
+   "setMesh": "Prop_hallway-fallen-chair",
+   "rotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0.7071067811865476,
+    "w": 0.7071067811865476
+   }
+  },
+  {
+   "id": "hallway:bin:0",
+   "kind": "bin",
+   "at": {
+    "x": 16.2,
+    "y": 0,
+    "z": 2.5
+   }
+  }
+ ],
+ "npcs": [
+  {
+   "id": "hallway:waiting",
+   "at": {
+    "x": 13.0,
+    "y": 0.2,
+    "z": 1.15
+   },
+   "facing": {
+    "x": 0.0,
+    "z": 1.0
+   },
+   "sprite": "workerCream",
+   "talk": [
+    {
+     "face": "",
+     "text": "I'm next. I've been next since the clock said this."
+    }
+   ]
+  }
+ ],
+ "pickups": [],
+ "hints": [],
+ "glows": [
+  {
+   "at": {
+    "x": 13.0,
+    "y": 3.05,
+    "z": 0.2
+   },
+   "color": "#ffe0b0",
+   "r": 0.9,
+   "floor": 0.2,
+   "reflect": false
+  },
+  {
+   "at": {
+    "x": 4.5,
+    "y": 2.3,
+    "z": 2.1999999999999997
+   },
+   "color": "#c8f090",
+   "r": 0.7,
+   "floor": 0.0,
+   "reflect": false
+  },
+  {
+   "at": {
+    "x": 8.3,
+    "y": 2.3,
+    "z": 2.1999999999999997
+   },
+   "color": "#c8f090",
+   "r": 0.7,
+   "floor": 0.0,
+   "reflect": false
+  },
+  {
+   "at": {
+    "x": 20.7,
+    "y": 2.3,
+    "z": 2.1999999999999997
+   },
+   "color": "#c8f090",
+   "r": 0.7,
+   "floor": 0.0,
+   "reflect": false
+  },
+  {
+   "at": {
+    "x": 24.5,
+    "y": 2.3,
+    "z": 2.1999999999999997
+   },
+   "color": "#c8f090",
+   "r": 0.7,
+   "floor": 0.0,
+   "reflect": false
+  }
+ ],
+ "spots": []
+}

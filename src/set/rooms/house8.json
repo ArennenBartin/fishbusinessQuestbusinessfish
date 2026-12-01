@@ -1,0 +1,1015 @@
+{
+ "key": "house8",
+ "name": "A house",
+ "size": {
+  "w": 11.0,
+  "d": 8.0,
+  "h": 3.8
+ },
+ "model": "sets/house8.glb",
+ "bgm": "",
+ "light": "indoor",
+ "camera": {
+  "pitchDeg": 34,
+  "fovDeg": 30,
+  "distance": 16
+ },
+ "fishStart": {
+  "x": 5.5,
+  "y": 0,
+  "z": 7.0
+ },
+ "pieces": [
+  {
+   "id": "wall-n",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": -1
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.0,
+    "z": 0.5999999999999996
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w0",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 0.5999999999999996
+   },
+   "max": {
+    "x": 5.5,
+    "y": 6.0,
+    "z": 0.9999999999999997
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e0",
+   "min": {
+    "x": 5.5,
+    "y": 0,
+    "z": 0.5999999999999996
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.0,
+    "z": 0.9999999999999997
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w1",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 0.9999999999999997
+   },
+   "max": {
+    "x": 1.825112221605357,
+    "y": 6.0,
+    "z": 1.3999999999999997
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e1",
+   "min": {
+    "x": 9.174887778394643,
+    "y": 0,
+    "z": 0.9999999999999997
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.0,
+    "z": 1.3999999999999997
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w2",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 1.3999999999999997
+   },
+   "max": {
+    "x": 1.2185000538017627,
+    "y": 6.0,
+    "z": 1.7999999999999998
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e2",
+   "min": {
+    "x": 9.781499946198238,
+    "y": 0,
+    "z": 1.3999999999999997
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.0,
+    "z": 1.7999999999999998
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w3",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 1.7999999999999998
+   },
+   "max": {
+    "x": 0.8584291238590973,
+    "y": 6.0,
+    "z": 2.1999999999999997
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e3",
+   "min": {
+    "x": 10.141570876140904,
+    "y": 0,
+    "z": 1.7999999999999998
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.0,
+    "z": 2.1999999999999997
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w4",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 2.1999999999999997
+   },
+   "max": {
+    "x": 0.6144044154961543,
+    "y": 6.0,
+    "z": 2.5999999999999996
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e4",
+   "min": {
+    "x": 10.385595584503847,
+    "y": 0,
+    "z": 2.1999999999999997
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.0,
+    "z": 2.5999999999999996
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w5",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 2.5999999999999996
+   },
+   "max": {
+    "x": 0.43992062000843823,
+    "y": 6.0,
+    "z": 2.9999999999999996
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e5",
+   "min": {
+    "x": 10.560079379991562,
+    "y": 0,
+    "z": 2.5999999999999996
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.0,
+    "z": 2.9999999999999996
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w6",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 2.9999999999999996
+   },
+   "max": {
+    "x": 0.31217296774095615,
+    "y": 6.0,
+    "z": 3.3999999999999995
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e6",
+   "min": {
+    "x": 10.687827032259044,
+    "y": 0,
+    "z": 2.9999999999999996
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.0,
+    "z": 3.3999999999999995
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w7",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 3.3999999999999995
+   },
+   "max": {
+    "x": 0.21792164902471,
+    "y": 6.0,
+    "z": 3.7999999999999994
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e7",
+   "min": {
+    "x": 10.78207835097529,
+    "y": 0,
+    "z": 3.3999999999999995
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.0,
+    "z": 3.7999999999999994
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w8",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 3.7999999999999994
+   },
+   "max": {
+    "x": 0.14859767247421196,
+    "y": 6.0,
+    "z": 4.199999999999999
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e8",
+   "min": {
+    "x": 10.851402327525788,
+    "y": 0,
+    "z": 3.7999999999999994
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.0,
+    "z": 4.199999999999999
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w9",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 4.199999999999999
+   },
+   "max": {
+    "x": 0.09821089939189065,
+    "y": 6.0,
+    "z": 4.6
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e9",
+   "min": {
+    "x": 10.90178910060811,
+    "y": 0,
+    "z": 4.199999999999999
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.0,
+    "z": 4.6
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w10",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 4.6
+   },
+   "max": {
+    "x": 0.06232764410895797,
+    "y": 6.0,
+    "z": 5.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e10",
+   "min": {
+    "x": 10.937672355891042,
+    "y": 0,
+    "z": 4.6
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.0,
+    "z": 5.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w11",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 5.0
+   },
+   "max": {
+    "x": 0.03752388748775637,
+    "y": 6.0,
+    "z": 5.4
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e11",
+   "min": {
+    "x": 10.962476112512244,
+    "y": 0,
+    "z": 5.0
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.0,
+    "z": 5.4
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w12",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 5.4
+   },
+   "max": {
+    "x": 0.021074933040170052,
+    "y": 6.0,
+    "z": 5.800000000000001
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e12",
+   "min": {
+    "x": 10.97892506695983,
+    "y": 0,
+    "z": 5.4
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.0,
+    "z": 5.800000000000001
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w13",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 5.800000000000001
+   },
+   "max": {
+    "x": 0.010773151444304574,
+    "y": 6.0,
+    "z": 6.200000000000001
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e13",
+   "min": {
+    "x": 10.989226848555695,
+    "y": 0,
+    "z": 5.800000000000001
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.0,
+    "z": 6.200000000000001
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w14",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 6.200000000000001
+   },
+   "max": {
+    "x": 0.004819886013584629,
+    "y": 6.0,
+    "z": 6.600000000000001
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e14",
+   "min": {
+    "x": 10.995180113986414,
+    "y": 0,
+    "z": 6.200000000000001
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.0,
+    "z": 6.600000000000001
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w15",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 6.600000000000001
+   },
+   "max": {
+    "x": 0.0017623684498158099,
+    "y": 6.0,
+    "z": 7.000000000000002
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e15",
+   "min": {
+    "x": 10.998237631550184,
+    "y": 0,
+    "z": 6.600000000000001
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.0,
+    "z": 7.000000000000002
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w16",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 7.000000000000002
+   },
+   "max": {
+    "x": 0.00045859586816465736,
+    "y": 6.0,
+    "z": 7.400000000000002
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e16",
+   "min": {
+    "x": 10.999541404131836,
+    "y": 0,
+    "z": 7.000000000000002
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.0,
+    "z": 7.400000000000002
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w17",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 7.400000000000002
+   },
+   "max": {
+    "x": 5.9427554584878806e-05,
+    "y": 6.0,
+    "z": 7.8000000000000025
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e17",
+   "min": {
+    "x": 10.999940572445414,
+    "y": 0,
+    "z": 7.400000000000002
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.0,
+    "z": 7.8000000000000025
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w18",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 7.8000000000000025
+   },
+   "max": {
+    "x": 7.336617695585801e-07,
+    "y": 6.0,
+    "z": 8.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e18",
+   "min": {
+    "x": 10.99999926633823,
+    "y": 0,
+    "z": 7.8000000000000025
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.0,
+    "z": 8.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "floor",
+   "min": {
+    "x": -1,
+    "y": -1,
+    "z": -1
+   },
+   "max": {
+    "x": 12.0,
+    "y": 0,
+    "z": 9.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-s",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 8.0
+   },
+   "max": {
+    "x": 12.0,
+    "y": 6.8,
+    "z": 9.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "potting-bench",
+   "min": {
+    "x": 1.8,
+    "y": 0,
+    "z": 1.1452354444925912
+   },
+   "max": {
+    "x": 4.2,
+    "y": 0.9,
+    "z": 1.8452354444925911
+   },
+   "look": "none",
+   "name": "Potting bench",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Bench status: muddy. Seedlings, labelled in a hurry."
+    }
+   ],
+   "hit": [
+    {
+     "face": "",
+     "text": "*thunk*"
+    }
+   ],
+   "noise": "Knock"
+  },
+  {
+   "id": "pot-big0",
+   "min": {
+    "x": 4.66,
+    "y": 0.0,
+    "z": 1.26
+   },
+   "max": {
+    "x": 5.34,
+    "y": 0.44200000000000006,
+    "z": 1.9400000000000002
+   },
+   "look": "none",
+   "name": "Plant pot",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Plant status: watered. Thriving, unlike some."
+    }
+   ],
+   "hit": [
+    {
+     "face": "",
+     "text": "*tok*"
+    }
+   ],
+   "noise": "Knock"
+  },
+  {
+   "id": "pot-big1",
+   "min": {
+    "x": 6.3,
+    "y": 0.0,
+    "z": 1.5
+   },
+   "max": {
+    "x": 6.8999999999999995,
+    "y": 0.39,
+    "z": 2.1
+   },
+   "look": "none",
+   "name": "Plant pot",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Plant status: watered. Thriving, unlike some."
+    }
+   ],
+   "hit": [
+    {
+     "face": "",
+     "text": "*tok*"
+    }
+   ],
+   "noise": "Knock"
+  },
+  {
+   "id": "pot-big2",
+   "min": {
+    "x": 8.899999999999999,
+    "y": 0.0,
+    "z": 4.6000000000000005
+   },
+   "max": {
+    "x": 9.5,
+    "y": 0.39,
+    "z": 5.2
+   },
+   "look": "none",
+   "name": "Plant pot",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Plant status: watered. Thriving, unlike some."
+    }
+   ],
+   "hit": [
+    {
+     "face": "",
+     "text": "*tok*"
+    }
+   ],
+   "noise": "Knock"
+  },
+  {
+   "id": "pot-big3",
+   "min": {
+    "x": 1.0799999999999998,
+    "y": 0.0,
+    "z": 5.08
+   },
+   "max": {
+    "x": 1.72,
+    "y": 0.41600000000000004,
+    "z": 5.720000000000001
+   },
+   "look": "none",
+   "name": "Plant pot",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Plant status: watered. Thriving, unlike some."
+    }
+   ],
+   "hit": [
+    {
+     "face": "",
+     "text": "*tok*"
+    }
+   ],
+   "noise": "Knock"
+  },
+  {
+   "id": "pot-big4",
+   "min": {
+    "x": 5.859999999999999,
+    "y": 0.0,
+    "z": 6.16
+   },
+   "max": {
+    "x": 6.34,
+    "y": 0.312,
+    "z": 6.640000000000001
+   },
+   "look": "none",
+   "name": "Plant pot",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Plant status: watered. Thriving, unlike some."
+    }
+   ],
+   "hit": [
+    {
+     "face": "",
+     "text": "*tok*"
+    }
+   ],
+   "noise": "Knock"
+  },
+  {
+   "id": "mushrooms",
+   "min": {
+    "x": 8.15,
+    "y": 0,
+    "z": 2.25
+   },
+   "max": {
+    "x": 9.049999999999999,
+    "y": 0.4,
+    "z": 2.95
+   },
+   "look": "none",
+   "name": "Mushroom crate",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Mushroom status: glowing. Not for the soup."
+    }
+   ],
+   "hit": [
+    {
+     "face": "",
+     "text": "*tok*"
+    }
+   ],
+   "noise": "Knock"
+  },
+  {
+   "id": "bed",
+   "min": {
+    "x": 9.2,
+    "y": 0,
+    "z": 4.0
+   },
+   "max": {
+    "x": 10.1,
+    "y": 0.62,
+    "z": 5.8
+   },
+   "look": "none",
+   "name": "Hammock",
+   "bounce": true,
+   "noise": "Push",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Hammock status: swaying. Nobody in it."
+    }
+   ],
+   "hit": [
+    {
+     "face": "",
+     "text": "*fwoomp*"
+    }
+   ]
+  }
+ ],
+ "doors": [
+  {
+   "box": {
+    "min": {
+     "x": 4.8,
+     "y": -0.5,
+     "z": 7.45
+    },
+    "max": {
+     "x": 6.2,
+     "y": 2,
+     "z": 8.5
+    }
+   },
+   "to": "fishland2",
+   "at": null
+  }
+ ],
+ "entrances": {},
+ "props": [
+  {
+   "id": "house8:picture:0",
+   "kind": "picture",
+   "at": {
+    "x": 3.009,
+    "y": 1.65,
+    "z": 0.963
+   },
+   "bolted": true
+  },
+  {
+   "id": "house8:stool:1",
+   "kind": "stool",
+   "at": {
+    "x": 5.2,
+    "y": 0,
+    "z": 5.4
+   },
+   "known": true
+  },
+  {
+   "id": "house8:pouf:2",
+   "kind": "pouf",
+   "at": {
+    "x": 3.4,
+    "y": 0,
+    "z": 6.4
+   },
+   "known": false
+  },
+  {
+   "id": "house8:pouf:4",
+   "kind": "pouf",
+   "at": {
+    "x": 8.4,
+    "y": 0,
+    "z": 6.6
+   },
+   "known": false
+  },
+  {
+   "id": "house8:3",
+   "kind": "printer",
+   "at": {
+    "x": 6.9,
+    "y": 0,
+    "z": 4.5
+   },
+   "form": "MED-5"
+  }
+ ],
+ "npcs": [],
+ "pickups": [],
+ "hints": [],
+ "glows": [
+  {
+   "at": {
+    "x": 5.49997789335872,
+    "y": 2.1176348841749597,
+    "z": 1.0523083371631534
+   },
+   "color": "#7aa8ff",
+   "r": 1.0,
+   "floor": 0.0,
+   "reflect": false
+  },
+  {
+   "at": {
+    "x": 8.6,
+    "y": 0.5,
+    "z": 2.6
+   },
+   "color": "#7aff9a",
+   "r": 0.7,
+   "floor": 0.0,
+   "reflect": false
+  },
+  {
+   "at": {
+    "x": 3.1406490616501026,
+    "y": 2.3499999999999996,
+    "z": 1.3486481461961748
+   },
+   "color": "#ffb050",
+   "r": 0.55,
+   "floor": 0.0,
+   "reflect": false
+  }
+ ],
+ "spots": []
+}

@@ -1,0 +1,403 @@
+@import '../menu-ink.css';
+
+@font-face {
+  font-family: 'Yoster';
+  src: url('/commute/fonts/yoster.ttf') format('truetype');
+  font-display: block;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: #000;
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+body {
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#app.commute {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Yoster', monospace;
+  color: #fff;
+}
+
+.c-stage {
+  position: relative;
+  width: 816px;
+  height: 624px;
+  transform-origin: center center;
+  flex: none;
+  overflow: hidden;
+  background: #000;
+}
+.c-stage canvas {
+  position: absolute;
+  inset: 0;
+  width: 816px;
+  height: 624px;
+  image-rendering: pixelated;
+}
+.c-host {
+  position: absolute;
+  inset: 0;
+  visibility: hidden;
+}
+.c-host.plain {
+  visibility: visible;
+}
+.c-fade {
+  position: absolute;
+  inset: 0;
+  background: #000;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 180ms linear;
+}
+.c-fade.on {
+  opacity: 1;
+}
+
+/* The original RPG window proportions, bound in warm metal and dark ink. */
+.c-win {
+  position: absolute;
+  color: var(--fbq-cream);
+  background: var(--fbq-paper), var(--fbq-binding);
+  border: 2px solid transparent;
+  border-radius: 4px 7px 3px 6px;
+  box-shadow: inset 0 0 0 1px #080c10, 0 0 0 1px #150f17, 0 3px 9px #04060b99;
+  font-size: 22px;
+  line-height: 36px;
+  text-shadow: 2px 2px 0 #000;
+}
+.c-hidden {
+  display: none !important;
+}
+
+.c-message {
+  left: 8px;
+  right: 8px;
+  bottom: 8px;
+  height: 172px;
+  display: flex;
+  gap: 18px;
+  padding: 12px 18px;
+  box-sizing: border-box;
+}
+.c-face {
+  width: 144px;
+  height: 144px;
+  flex: none;
+}
+.c-text {
+  flex: 1;
+  white-space: pre-wrap;
+  word-break: break-word;
+  padding-top: 4px;
+}
+.c-more {
+  position: absolute;
+  bottom: 6px;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-top: 10px solid var(--fbq-amber);
+  animation: c-bob 0.7s steps(2) infinite;
+}
+@keyframes c-bob {
+  50% {
+    transform: translateY(3px);
+  }
+}
+
+.c-choice {
+  right: 8px;
+  bottom: 188px;
+  min-width: 240px;
+  padding: 8px 6px;
+}
+.c-list button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 2px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  text-shadow: inherit;
+}
+.c-list button[disabled] {
+  color: #a8a39d;
+  cursor: default;
+}
+.c-list button.sel,
+.c-list button:focus-visible {
+  color: #fff3d8;
+  background: var(--fbq-selection);
+  box-shadow: inset 3px 0 0 var(--fbq-amber), inset 0 0 0 1px #a79871;
+  outline: none;
+}
+.c-list button:not(:disabled):hover:not(.sel) {
+  background: #a0b6a41a;
+}
+
+/* Field readouts */
+.c-stage:has(.c-menu:not(.c-hidden)) :is(.c-hud, .c-foe, .c-plate, .c-verbs) {
+  visibility: hidden;
+}
+.c-hud {
+  left: 8px;
+  top: 8px;
+  padding: 6px 12px 6px 6px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-size: 16px;
+  line-height: 20px;
+}
+.c-hud .c-mini {
+  width: 48px;
+  height: 48px;
+}
+.c-bars {
+  display: grid;
+  grid-template-columns: 26px 110px 46px;
+  column-gap: 6px;
+  align-items: center;
+}
+.c-bar {
+  height: 8px;
+  background: #11171e;
+  border: 1px solid #71685e;
+}
+.c-bar i {
+  display: block;
+  height: 100%;
+}
+.c-bar.hp i {
+  background: linear-gradient(90deg, #a64054, #f49b86);
+}
+.c-bar.mp i {
+  background: linear-gradient(90deg, #356f81, #9bd8db);
+}
+.c-bar.tp i {
+  background: linear-gradient(90deg, #4e805b, #c6de89);
+}
+.c-num {
+  text-align: right;
+}
+
+.c-foe {
+  right: 8px;
+  top: 8px;
+  padding: 6px 14px;
+  font-size: 18px;
+  line-height: 26px;
+  max-width: 330px;
+}
+.c-foe .next {
+  color: #ff6b81;
+}
+
+.c-plate {
+  left: 8px;
+  bottom: 44px;
+  padding: 0 12px;
+  font-size: 17px;
+  line-height: 30px;
+}
+.c-verbs {
+  left: 8px;
+  bottom: 8px;
+  padding: 0 10px;
+  font-size: 13px;
+  line-height: 26px;
+  border-width: 1px;
+  display: flex;
+  gap: 16px;
+  flex-wrap: nowrap;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.c-verbs b {
+  color: var(--fbq-amber);
+  font-weight: normal;
+}
+.c-verbs .off {
+  opacity: 0.4;
+}
+
+.c-menu {
+  left: 8px;
+  top: 8px;
+  width: 268px;
+  box-sizing: border-box;
+  padding: 8px;
+}
+.c-panel {
+  left: 284px;
+  top: 8px;
+  right: 8px;
+  bottom: 8px;
+  padding: 12px 18px;
+  font-size: 18px;
+  line-height: 28px;
+  overflow: auto;
+}
+.c-panel h2 {
+  font-size: 22px;
+  font-weight: normal;
+  margin: 0 0 12px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #897660;
+  color: var(--fbq-amber);
+}
+.c-panel p {
+  margin: 0 0 10px;
+}
+.c-panel .dim {
+  color: var(--fbq-mist);
+}
+
+.c-card {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 14px;
+  color: var(--fbq-cream);
+  background: linear-gradient(180deg, #070c1099, #10141c80 52%, #090c10c9),
+    url('/commute/crossing/night.jpg') center / cover;
+  padding: 32px 40px;
+  box-sizing: border-box;
+}
+/* The painted canal mural doubles as the title illustration. Its edges disappear
+   into the ink so it can share the same field as the lettering. */
+.c-card:has(h1)::before {
+  content: '';
+  width: min(90%, 530px);
+  aspect-ratio: 3 / 1;
+  flex: 0 0 auto;
+  background: url('../../tools/blender/textures/crossing/frieze.jpg') center / cover;
+  filter: sepia(0.25) saturate(0.64) brightness(0.93);
+  mask-image: radial-gradient(ellipse 50% 50% at center, black 66%, transparent 100%);
+}
+.c-card h1 {
+  font-weight: normal;
+  font-size: 40px;
+  margin: 0;
+  letter-spacing: 1px;
+  color: #ffe9bf;
+  text-shadow: 2px 2px #5c3d38, -1px -1px #508077, 0 3px 12px #090b14;
+}
+.c-card .tag {
+  font-size: 14px;
+  color: var(--fbq-amber);
+  letter-spacing: 2px;
+}
+.c-card:has(.c-opening-art) {
+  padding: 0;
+  background: #08070b;
+}
+.c-opening-art {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.c-opening-caption, .c-opening-skip {
+  position: absolute;
+  bottom: 12px;
+  padding: 6px 12px;
+  background: #100e16de;
+  color: var(--fbq-cream);
+  font: inherit;
+}
+.c-opening-caption { left: 12px; max-width: 72%; text-align: left; }
+.c-opening-skip { right: 12px; border: 1px solid var(--fbq-amber); cursor: pointer; }
+.c-card .c-list {
+  min-width: 300px;
+  padding: 6px;
+  background: var(--fbq-paper), var(--fbq-binding);
+  border: 2px solid transparent;
+  border-radius: 4px 7px 3px 6px;
+  font-size: 22px;
+  line-height: 38px;
+}
+.c-card .small {
+  font-size: 14px;
+  color: var(--fbq-mist);
+}
+
+/* Touch controls live under the stage on phones. */
+.c-touch {
+  display: none;
+  width: 100%;
+  max-width: 816px;
+  box-sizing: border-box;
+  padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+@media (pointer: coarse) {
+  .c-touch {
+    display: flex;
+  }
+  /* Keyboard hints mean nothing on a phone. */
+  .c-verbs {
+    display: none !important;
+  }
+  .c-plate {
+    bottom: 8px;
+  }
+}
+.c-pad {
+  flex: none;
+  display: grid;
+  grid-template-columns: repeat(3, 48px);
+  grid-template-rows: repeat(3, 48px);
+  gap: 4px;
+}
+.c-pad button,
+.c-acts button {
+  font: inherit;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.08);
+  border: 2px solid rgba(255, 255, 255, 0.55);
+  border-radius: 10px;
+  touch-action: none;
+}
+.c-pad button:active,
+.c-acts button:active {
+  background: rgba(255, 255, 255, 0.3);
+}
+.c-acts {
+  flex: 1;
+  max-width: 300px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+.c-acts button {
+  height: 50px;
+  font-size: 13px;
+  padding: 0 4px;
+}

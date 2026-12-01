@@ -1,0 +1,733 @@
+{
+ "key": "doublebooking",
+ "name": "The Double Booking",
+ "size": {
+  "w": 10.974,
+  "d": 10.444,
+  "h": 3.0
+ },
+ "model": "sets/doublebooking.glb",
+ "bgm": "moon tower",
+ "light": "indoor",
+ "camera": {
+  "pitchDeg": 34,
+  "fovDeg": 30,
+  "distance": 15
+ },
+ "fishStart": {
+  "x": 3.2,
+  "y": 0,
+  "z": 1.8439999999999999
+ },
+ "pieces": [
+  {
+   "id": "doublebooking-0",
+   "min": {
+    "x": 1.7000000000000002,
+    "y": 0.0,
+    "z": 6.894
+   },
+   "max": {
+    "x": 2.9000000000000004,
+    "y": 0.74,
+    "z": 9.094
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "doublebooking-1",
+   "min": {
+    "x": 3.2799982919669133,
+    "y": 0.030000000000000027,
+    "z": 9.258998016475518
+   },
+   "max": {
+    "x": 3.8200017080330873,
+    "y": 0.64,
+    "z": 9.724001983524483
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true,
+   "hull": [
+    3.82,
+    0.03,
+    9.724,
+    3.82,
+    0.03,
+    9.259,
+    3.82,
+    0.64,
+    9.724,
+    3.82,
+    0.64,
+    9.259,
+    3.28,
+    0.03,
+    9.724,
+    3.28,
+    0.03,
+    9.259,
+    3.28,
+    0.64,
+    9.724,
+    3.28,
+    0.64,
+    9.259
+   ]
+  },
+  {
+   "id": "doublebooking-2",
+   "min": {
+    "x": 3.5020887151463627,
+    "y": 0.0,
+    "z": 5.72902063157479
+   },
+   "max": {
+    "x": 4.101511284853638,
+    "y": 0.26,
+    "z": 6.27037936842521
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true,
+   "hull": [
+    3.5021,
+    0.0,
+    5.8768,
+    3.6238,
+    0.0,
+    6.2704,
+    3.5021,
+    0.26,
+    5.8768,
+    3.6238,
+    0.26,
+    6.2704,
+    3.9798,
+    0.0,
+    5.729,
+    4.1015,
+    0.0,
+    6.1226,
+    3.9798,
+    0.26,
+    5.729,
+    4.1015,
+    0.26,
+    6.1226
+   ]
+  },
+  {
+   "id": "doublebooking-3",
+   "min": {
+    "x": 6.423782562977101,
+    "y": 0.0,
+    "z": 4.2400825659521315
+   },
+   "max": {
+    "x": 8.7694174370229,
+    "y": 0.74,
+    "z": 6.055117434047868
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true,
+   "hull": [
+    6.4238,
+    0.0,
+    5.1988,
+    8.3413,
+    0.0,
+    6.0551,
+    6.4238,
+    0.74,
+    5.1988,
+    8.3413,
+    0.74,
+    6.0551,
+    6.8519,
+    0.0,
+    4.2401,
+    8.7694,
+    0.0,
+    5.0964,
+    6.8519,
+    0.74,
+    4.2401,
+    8.7694,
+    0.74,
+    5.0964
+   ]
+  },
+  {
+   "id": "doublebooking-4",
+   "min": {
+    "x": 1.0500000000000003,
+    "y": 0.0,
+    "z": 0.694
+   },
+   "max": {
+    "x": 1.2500000000000004,
+    "y": 3.0,
+    "z": 9.794
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "doublebooking-5",
+   "min": {
+    "x": 1.2500496326987407,
+    "y": 0.0,
+    "z": 9.793989518326253
+   },
+   "max": {
+    "x": 6.95715036730126,
+    "y": 3.0,
+    "z": 9.994010481673747
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true,
+   "hull": [
+    1.2501,
+    0.0,
+    9.994,
+    6.9572,
+    0.0,
+    9.994,
+    1.2501,
+    3.0,
+    9.994,
+    6.9572,
+    3.0,
+    9.994,
+    1.25,
+    0.0,
+    9.794,
+    6.9571,
+    0.0,
+    9.794,
+    1.25,
+    3.0,
+    9.794,
+    6.9571,
+    3.0,
+    9.794
+   ]
+  },
+  {
+   "id": "doublebooking-6",
+   "min": {
+    "x": 4.0000439319994445,
+    "y": 0.0,
+    "z": 0.511343948999629
+   },
+   "max": {
+    "x": 9.742756068000556,
+    "y": 3.0,
+    "z": 3.2220560510003704
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true,
+   "hull": [
+    4.0,
+    0.0,
+    0.694,
+    9.6612,
+    0.0,
+    3.2221,
+    4.0,
+    3.0,
+    0.694,
+    9.6612,
+    3.0,
+    3.2221,
+    4.0816,
+    0.0,
+    0.5113,
+    9.7428,
+    0.0,
+    3.0394,
+    4.0816,
+    3.0,
+    0.5113,
+    9.7428,
+    3.0,
+    3.0394
+   ]
+  },
+  {
+   "id": "doublebooking-7",
+   "min": {
+    "x": 6.68449963267949,
+    "y": 0.0,
+    "z": 9.787700000000676
+   },
+   "max": {
+    "x": 6.68450036732051,
+    "y": 3.0,
+    "z": 9.987699999999325
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true,
+   "hull": [
+    6.6845,
+    0.0,
+    9.9877,
+    6.6845,
+    0.0,
+    9.9877,
+    6.6845,
+    3.0,
+    9.9877,
+    6.6845,
+    3.0,
+    9.9877,
+    6.6845,
+    0.0,
+    9.7877,
+    6.6845,
+    0.0,
+    9.7877,
+    6.6845,
+    3.0,
+    9.7877,
+    6.6845,
+    3.0,
+    9.7877
+   ]
+  },
+  {
+   "id": "doublebooking-8",
+   "min": {
+    "x": 6.725253474954318,
+    "y": 0.0,
+    "z": 3.222103769569733
+   },
+   "max": {
+    "x": 9.843746525045685,
+    "y": 3.0,
+    "z": 9.877896230430267
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true,
+   "hull": [
+    9.6611,
+    0.0,
+    3.2221,
+    6.7253,
+    0.0,
+    9.7963,
+    9.6611,
+    3.0,
+    3.2221,
+    6.7253,
+    3.0,
+    9.7963,
+    9.8437,
+    0.0,
+    3.3037,
+    6.9079,
+    0.0,
+    9.8779,
+    9.8437,
+    3.0,
+    3.3037,
+    6.9079,
+    3.0,
+    9.8779
+   ]
+  },
+  {
+   "id": "doublebooking-9",
+   "min": {
+    "x": -1.2999999999999998,
+    "y": -0.3,
+    "z": 0.39400000000000013
+   },
+   "max": {
+    "x": 12.7,
+    "y": 0.0,
+    "z": 12.394
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "doublebooking-10",
+   "min": {
+    "x": 4.819056524444042,
+    "y": 0.39499999999999996,
+    "z": 4.710388553535505
+   },
+   "max": {
+    "x": 6.00954347555596,
+    "y": 0.445,
+    "z": 5.477611446464496
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true,
+   "hull": [
+    4.9337,
+    0.395,
+    4.7104,
+    4.8191,
+    0.395,
+    5.2483,
+    4.9337,
+    0.445,
+    4.7104,
+    4.8191,
+    0.445,
+    5.2483,
+    6.0095,
+    0.395,
+    4.9397,
+    5.8949,
+    0.395,
+    5.4776,
+    6.0095,
+    0.445,
+    4.9397,
+    5.8949,
+    0.445,
+    5.4776
+   ]
+  },
+  {
+   "id": "edge-door-w",
+   "min": {
+    "x": -1,
+    "y": -0.5,
+    "z": -0.005999999999999894
+   },
+   "max": {
+    "x": 2.6500000000000004,
+    "y": 6.0,
+    "z": 0.39400000000000013
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "edge-door-e",
+   "min": {
+    "x": 3.75,
+    "y": -0.5,
+    "z": -0.005999999999999894
+   },
+   "max": {
+    "x": 11.974,
+    "y": 6.0,
+    "z": 0.39400000000000013
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "edge-ceiling",
+   "min": {
+    "x": -1,
+    "y": 3.0,
+    "z": -1
+   },
+   "max": {
+    "x": 11.974,
+    "y": 3.3,
+    "z": 11.444
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "edge-under",
+   "min": {
+    "x": -1,
+    "y": -40,
+    "z": -1
+   },
+   "max": {
+    "x": 11.974,
+    "y": -39,
+    "z": 11.444
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  }
+ ],
+ "doors": [
+  {
+   "box": {
+    "min": {
+     "x": 2.6500000000000004,
+     "y": -0.5,
+     "z": -0.15599999999999997
+    },
+    "max": {
+     "x": 3.75,
+     "y": 2.0,
+     "z": 0.894
+    }
+   },
+   "to": "corridor",
+   "at": null
+  }
+ ],
+ "entrances": {
+  "corridor": {
+   "at": {
+    "x": 3.2,
+    "y": 0,
+    "z": 1.8439999999999999
+   },
+   "facing": {
+    "x": 0,
+    "z": 1
+   }
+  }
+ },
+ "props": [],
+ "npcs": [],
+ "pickups": [],
+ "hints": [],
+ "glows": [
+  {
+   "at": {
+    "x": 2.7,
+    "y": 2.7,
+    "z": 3.794
+   },
+   "color": "#ffd18c",
+   "r": 0.7,
+   "floor": 0.0,
+   "reflect": false
+  },
+  {
+   "at": {
+    "x": 3.5500000000000003,
+    "y": 1.1,
+    "z": 9.444
+   },
+   "color": "#ffb26b",
+   "r": 0.7,
+   "floor": 0.0,
+   "reflect": false
+  },
+  {
+   "at": {
+    "x": 7.5948,
+    "y": 2.0,
+    "z": 6.1325
+   },
+   "color": "#ff3826",
+   "r": 0.7,
+   "floor": 0.0,
+   "reflect": false
+  }
+ ],
+ "spots": [
+  {
+   "id": "doublebooking:cups",
+   "kind": "fixture",
+   "name": "Two cups",
+   "box": {
+    "min": {
+     "x": 5.114300000000001,
+     "y": 0.4,
+     "z": 4.194
+    },
+    "max": {
+     "x": 5.714300000000001,
+     "y": 1.3,
+     "z": 4.794
+    }
+   },
+   "talk": [
+    {
+     "face": "",
+     "text": "Two cups on one table. One is still warm."
+    }
+   ],
+   "account": [
+    {
+     "face": "",
+     "text": "Two cups on one table. One is still warm."
+    },
+    {
+     "face": "",
+     "text": "The other has lipstick on it, from somebody who isn't here."
+    }
+   ],
+   "hit": [
+    [
+     {
+      "face": "",
+      "text": "\u2014 *thunk*"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "doublebooking:seam",
+   "kind": "fixture",
+   "name": "The seam",
+   "box": {
+    "min": {
+     "x": 4.407100000000001,
+     "y": 0.4,
+     "z": 2.5940000000000003
+    },
+    "max": {
+     "x": 5.0071,
+     "y": 1.3,
+     "z": 3.194
+    }
+   },
+   "talk": [
+    {
+     "face": "",
+     "text": "The rooms don't quite meet. A draught comes up from between them, smelling of somebody else's house."
+    }
+   ],
+   "account": [
+    {
+     "face": "",
+     "text": "The rooms don't quite meet. A draught comes up from between them, smelling of somebody else's house."
+    }
+   ],
+   "hit": [
+    [
+     {
+      "face": "",
+      "text": "\u2014 *thunk*"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "doublebooking:neat_bed",
+   "kind": "fixture",
+   "name": "Neat bed",
+   "box": {
+    "min": {
+     "x": 6.7505,
+     "y": 0.4,
+     "z": 3.6181
+    },
+    "max": {
+     "x": 7.350499999999999,
+     "y": 1.3,
+     "z": 4.2181
+    }
+   },
+   "talk": [
+    {
+     "face": "",
+     "text": "Hospital corners. Nobody on this side has ever slept in it."
+    }
+   ],
+   "account": [
+    {
+     "face": "",
+     "text": "Hospital corners. Nobody on this side has ever slept in it."
+    }
+   ],
+   "hit": [
+    [
+     {
+      "face": "",
+      "text": "\u2014 *thunk*"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "doublebooking:messy_bed",
+   "kind": "fixture",
+   "name": "Messy bed",
+   "box": {
+    "min": {
+     "x": 2.7,
+     "y": 0.4,
+     "z": 6.694
+    },
+    "max": {
+     "x": 3.3,
+     "y": 1.3,
+     "z": 7.294
+    }
+   },
+   "talk": [
+    {
+     "face": "",
+     "text": "Kicked-off covers. Somebody on this side never stops sleeping in it."
+    }
+   ],
+   "account": [
+    {
+     "face": "",
+     "text": "Kicked-off covers. Somebody on this side never stops sleeping in it."
+    }
+   ],
+   "hit": [
+    [
+     {
+      "face": "",
+      "text": "\u2014 *thunk*"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "doublebooking:tapes",
+   "kind": "fixture",
+   "name": "Tapes",
+   "box": {
+    "min": {
+     "x": 3.5000000000000004,
+     "y": 0.0,
+     "z": 5.094
+    },
+    "max": {
+     "x": 4.1000000000000005,
+     "y": 0.8999999999999999,
+     "z": 5.694
+    }
+   },
+   "talk": [
+    {
+     "face": "",
+     "text": "Mixtapes, all labelled FOR YOU. None of them say who."
+    }
+   ],
+   "account": [
+    {
+     "face": "",
+     "text": "Mixtapes, all labelled FOR YOU. None of them say who."
+    }
+   ],
+   "hit": [
+    [
+     {
+      "face": "",
+      "text": "\u2014 *thunk*"
+     }
+    ]
+   ]
+  }
+ ]
+}

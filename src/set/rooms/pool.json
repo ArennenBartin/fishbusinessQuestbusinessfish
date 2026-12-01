@@ -1,0 +1,385 @@
+{
+ "key": "pool",
+ "name": "The pool",
+ "size": {
+  "w": 14.0,
+  "d": 10.0,
+  "h": 6.0
+ },
+ "model": "sets/pool.glb",
+ "bgm": "moon tower",
+ "light": "indoor",
+ "camera": {
+  "pitchDeg": 34,
+  "fovDeg": 30,
+  "distance": 16
+ },
+ "fishStart": {
+  "x": 1.6,
+  "y": 0,
+  "z": 7.6
+ },
+ "pieces": [
+  {
+   "id": "floor",
+   "min": {
+    "x": -1,
+    "y": -1,
+    "z": -1
+   },
+   "max": {
+    "x": 15.0,
+    "y": 0,
+    "z": 11.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-n",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": -1
+   },
+   "max": {
+    "x": 15.0,
+    "y": 6.0,
+    "z": 0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 0
+   },
+   "max": {
+    "x": 0,
+    "y": 6.0,
+    "z": 10.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e",
+   "min": {
+    "x": 14.0,
+    "y": 0,
+    "z": 0
+   },
+   "max": {
+    "x": 15.0,
+    "y": 6.0,
+    "z": 10.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-s",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 10.0
+   },
+   "max": {
+    "x": 15.0,
+    "y": 9.0,
+    "z": 11.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "tank-N",
+   "min": {
+    "x": 3.0,
+    "y": 0.9,
+    "z": 1.6
+   },
+   "max": {
+    "x": 11.0,
+    "y": 2.0,
+    "z": 1.85
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "tank-S",
+   "min": {
+    "x": 3.0,
+    "y": 0.9,
+    "z": 5.75
+   },
+   "max": {
+    "x": 11.0,
+    "y": 2.0,
+    "z": 6.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "tank-W",
+   "min": {
+    "x": 3.0,
+    "y": 0.9,
+    "z": 1.6
+   },
+   "max": {
+    "x": 3.25,
+    "y": 2.0,
+    "z": 6.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "tank-E",
+   "min": {
+    "x": 10.75,
+    "y": 0.9,
+    "z": 1.6
+   },
+   "max": {
+    "x": 11.0,
+    "y": 2.0,
+    "z": 6.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "tank-floor",
+   "min": {
+    "x": 3.0,
+    "y": 0.65,
+    "z": 1.6
+   },
+   "max": {
+    "x": 11.0,
+    "y": 0.9,
+    "z": 6.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "step-0",
+   "min": {
+    "x": 12.5,
+    "y": 0,
+    "z": 3.0
+   },
+   "max": {
+    "x": 13.2,
+    "y": 0.5,
+    "z": 4.6
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "step-1",
+   "min": {
+    "x": 11.799999999999999,
+    "y": 0,
+    "z": 3.0
+   },
+   "max": {
+    "x": 12.5,
+    "y": 1.0,
+    "z": 4.6
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "step-2",
+   "min": {
+    "x": 11.1,
+    "y": 0,
+    "z": 3.0
+   },
+   "max": {
+    "x": 11.799999999999999,
+    "y": 1.5,
+    "z": 4.6
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "diving-tower",
+   "min": {
+    "x": 1.0,
+    "y": 0,
+    "z": 3.15
+   },
+   "max": {
+    "x": 2.3,
+    "y": 6.4,
+    "z": 4.45
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  }
+ ],
+ "doors": [
+  {
+   "box": {
+    "min": {
+     "x": 0.10000000000000003,
+     "y": -0.5,
+     "z": 6.699999999999999
+    },
+    "max": {
+     "x": 1.0,
+     "y": 2.0,
+     "z": 8.5
+    }
+   },
+   "to": "lobby",
+   "at": null
+  }
+ ],
+ "entrances": {
+  "lobby": {
+   "at": {
+    "x": 1.6,
+    "y": 0,
+    "z": 7.6
+   },
+   "facing": {
+    "x": 1.0,
+    "z": 0.0
+   }
+  }
+ },
+ "props": [
+  {
+   "id": "pool:bucket:0",
+   "kind": "bucket",
+   "at": {
+    "x": 10.35,
+    "y": 0,
+    "z": 6.7
+   }
+  },
+  {
+   "id": "pool:plant",
+   "kind": "poolPlant",
+   "at": {
+    "x": 9.4,
+    "y": 0,
+    "z": 6.5
+   },
+   "always": true
+  }
+ ],
+ "npcs": [
+  {
+   "id": "pool:sun",
+   "at": {
+    "x": 6.0,
+    "y": 0,
+    "z": 7.4
+   },
+   "facing": {
+    "x": 0,
+    "z": -1
+   },
+   "sprite": "girlMoss",
+   "talk": [
+    {
+     "face": "",
+     "text": "Do you remember the sun?"
+    }
+   ]
+  }
+ ],
+ "pickups": [],
+ "hints": [],
+ "glows": [
+  {
+   "at": {
+    "x": 4.0,
+    "y": 4.7,
+    "z": 7.6
+   },
+   "color": "#ffb860",
+   "r": 0.8,
+   "floor": 0.0,
+   "reflect": false
+  },
+  {
+   "at": {
+    "x": 7.0,
+    "y": 4.7,
+    "z": 7.6
+   },
+   "color": "#ffb860",
+   "r": 0.8,
+   "floor": 0.0,
+   "reflect": false
+  },
+  {
+   "at": {
+    "x": 10.0,
+    "y": 4.7,
+    "z": 7.6
+   },
+   "color": "#ffb860",
+   "r": 0.8,
+   "floor": 0.0,
+   "reflect": false
+  }
+ ],
+ "spots": [],
+ "water": [
+  {
+   "y": 1.7,
+   "bottom": 0.9,
+   "rings": [
+    [
+     [
+      3.25,
+      1.85
+     ],
+     [
+      10.75,
+      1.85
+     ],
+     [
+      10.75,
+      5.75
+     ],
+     [
+      3.25,
+      5.75
+     ]
+    ]
+   ]
+  }
+ ]
+}

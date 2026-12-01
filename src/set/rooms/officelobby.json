@@ -1,0 +1,619 @@
+{
+ "key": "officelobby",
+ "name": "The office lobby",
+ "size": {
+  "w": 20.0,
+  "d": 14.0,
+  "h": 4.0
+ },
+ "model": "sets/officelobby.glb",
+ "bgm": "moon tower",
+ "light": "indoor",
+ "camera": {
+  "pitchDeg": 34,
+  "fovDeg": 30,
+  "distance": 17
+ },
+ "fishStart": {
+  "x": 18.4,
+  "y": 0,
+  "z": 11.0
+ },
+ "pieces": [
+  {
+   "id": "floor",
+   "min": {
+    "x": -1,
+    "y": -1,
+    "z": -1
+   },
+   "max": {
+    "x": 21.0,
+    "y": 0,
+    "z": 15.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-n",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": -1
+   },
+   "max": {
+    "x": 21.0,
+    "y": 4.0,
+    "z": 0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 0
+   },
+   "max": {
+    "x": 0,
+    "y": 4.0,
+    "z": 14.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e",
+   "min": {
+    "x": 20.0,
+    "y": 0,
+    "z": 0
+   },
+   "max": {
+    "x": 21.0,
+    "y": 4.0,
+    "z": 14.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-s",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 14.0
+   },
+   "max": {
+    "x": 21.0,
+    "y": 7.0,
+    "z": 15.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "officelobby:planter",
+   "min": {
+    "x": 13.86,
+    "y": 0,
+    "z": 10.26
+   },
+   "max": {
+    "x": 14.54,
+    "y": 0.5,
+    "z": 10.94
+   },
+   "look": "none",
+   "name": "Planter",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Plant status: watching."
+    },
+    {
+     "face": "Actor1",
+     "text": "It blinks when I write."
+    }
+   ],
+   "hit": [
+    {
+     "face": "",
+     "text": "\u2014 The eye shuts. It opens again when you stop."
+    }
+   ]
+  }
+ ],
+ "doors": [
+  {
+   "box": {
+    "min": {
+     "x": 3.35,
+     "y": -0.5,
+     "z": -0.4
+    },
+    "max": {
+     "x": 4.65,
+     "y": 2.0,
+     "z": 0.65
+    }
+   },
+   "to": "records",
+   "at": null
+  },
+  {
+   "box": {
+    "min": {
+     "x": 9.35,
+     "y": -0.5,
+     "z": -0.4
+    },
+    "max": {
+     "x": 10.65,
+     "y": 2.0,
+     "z": 0.65
+    }
+   },
+   "to": "office",
+   "at": null
+  },
+  {
+   "box": {
+    "min": {
+     "x": 15.35,
+     "y": -0.5,
+     "z": -0.4
+    },
+    "max": {
+     "x": 16.65,
+     "y": 2.0,
+     "z": 0.65
+    }
+   },
+   "to": "accounts",
+   "at": null
+  },
+  {
+   "box": {
+    "min": {
+     "x": 0.10000000000000003,
+     "y": -0.5,
+     "z": 6.1
+    },
+    "max": {
+     "x": 1.0,
+     "y": 2.0,
+     "z": 7.9
+    }
+   },
+   "to": "supply",
+   "at": null
+  },
+  {
+   "box": {
+    "min": {
+     "x": 19.0,
+     "y": -0.5,
+     "z": 10.2
+    },
+    "max": {
+     "x": 19.9,
+     "y": 2.0,
+     "z": 11.8
+    }
+   },
+   "to": "hallway",
+   "at": null
+  }
+ ],
+ "entrances": {
+  "records": {
+   "at": {
+    "x": 4.0,
+    "y": 0,
+    "z": 1.6
+   },
+   "facing": {
+    "x": 0.0,
+    "z": 1.0
+   }
+  },
+  "office": {
+   "at": {
+    "x": 10.0,
+    "y": 0,
+    "z": 1.6
+   },
+   "facing": {
+    "x": 0.0,
+    "z": 1.0
+   }
+  },
+  "accounts": {
+   "at": {
+    "x": 16.0,
+    "y": 0,
+    "z": 1.6
+   },
+   "facing": {
+    "x": 0.0,
+    "z": 1.0
+   }
+  },
+  "supply": {
+   "at": {
+    "x": 1.6,
+    "y": 0,
+    "z": 7.0
+   },
+   "facing": {
+    "x": 1.0,
+    "z": 0.0
+   }
+  },
+  "hallway": {
+   "at": {
+    "x": 18.4,
+    "y": 0,
+    "z": 11.0
+   },
+   "facing": {
+    "x": -1.0,
+    "z": 0.0
+   }
+  }
+ },
+ "props": [
+  {
+   "id": "officelobby:chair:0",
+   "kind": "chair",
+   "at": {
+    "x": 4.6,
+    "y": 0,
+    "z": 6.0
+   },
+   "setMesh": "Prop_officelobby-chair-0"
+  },
+  {
+   "id": "officelobby:chair:1",
+   "kind": "chair",
+   "at": {
+    "x": 5.5,
+    "y": 0,
+    "z": 6.0
+   },
+   "setMesh": "Prop_officelobby-chair-1"
+  },
+  {
+   "id": "officelobby:chair:2",
+   "kind": "chair",
+   "at": {
+    "x": 6.3999999999999995,
+    "y": 0,
+    "z": 6.0
+   },
+   "setMesh": "Prop_officelobby-chair-2"
+  },
+  {
+   "id": "officelobby:chair:3",
+   "kind": "chair",
+   "at": {
+    "x": 7.3,
+    "y": 0,
+    "z": 6.0
+   },
+   "setMesh": "Prop_officelobby-chair-3"
+  },
+  {
+   "id": "officelobby:chair:4",
+   "kind": "chair",
+   "at": {
+    "x": 8.2,
+    "y": 0,
+    "z": 6.0
+   },
+   "setMesh": "Prop_officelobby-chair-4"
+  },
+  {
+   "id": "officelobby:chair:5",
+   "kind": "chair",
+   "at": {
+    "x": 12.0,
+    "y": 0,
+    "z": 6.0
+   },
+   "setMesh": "Prop_officelobby-chair-5"
+  },
+  {
+   "id": "officelobby:chair:6",
+   "kind": "chair",
+   "at": {
+    "x": 12.9,
+    "y": 0,
+    "z": 6.0
+   },
+   "setMesh": "Prop_officelobby-chair-6"
+  },
+  {
+   "id": "officelobby:chair:7",
+   "kind": "chair",
+   "at": {
+    "x": 13.8,
+    "y": 0,
+    "z": 6.0
+   },
+   "setMesh": "Prop_officelobby-chair-7"
+  },
+  {
+   "id": "officelobby:chair:8",
+   "kind": "chair",
+   "at": {
+    "x": 14.7,
+    "y": 0,
+    "z": 6.0
+   },
+   "setMesh": "Prop_officelobby-chair-8"
+  },
+  {
+   "id": "officelobby:chair:9",
+   "kind": "chair",
+   "at": {
+    "x": 15.6,
+    "y": 0,
+    "z": 6.0
+   },
+   "setMesh": "Prop_officelobby-chair-9"
+  },
+  {
+   "id": "officelobby:chair:10",
+   "kind": "chair",
+   "at": {
+    "x": 4.6,
+    "y": 0,
+    "z": 8.3
+   },
+   "setMesh": "Prop_officelobby-chair-10"
+  },
+  {
+   "id": "officelobby:chair:11",
+   "kind": "chair",
+   "at": {
+    "x": 5.5,
+    "y": 0,
+    "z": 8.3
+   },
+   "setMesh": "Prop_officelobby-chair-11"
+  },
+  {
+   "id": "officelobby:chair:12",
+   "kind": "chair",
+   "at": {
+    "x": 6.3999999999999995,
+    "y": 0,
+    "z": 8.3
+   },
+   "setMesh": "Prop_officelobby-chair-12"
+  },
+  {
+   "id": "officelobby:chair:13",
+   "kind": "chair",
+   "at": {
+    "x": 7.3,
+    "y": 0,
+    "z": 8.3
+   },
+   "setMesh": "Prop_officelobby-chair-13"
+  },
+  {
+   "id": "officelobby:chair:14",
+   "kind": "chair",
+   "at": {
+    "x": 8.2,
+    "y": 0,
+    "z": 8.3
+   },
+   "setMesh": "Prop_officelobby-chair-14"
+  },
+  {
+   "id": "officelobby:chair:15",
+   "kind": "chair",
+   "at": {
+    "x": 12.0,
+    "y": 0,
+    "z": 8.3
+   },
+   "setMesh": "Prop_officelobby-chair-15"
+  },
+  {
+   "id": "officelobby:chair:16",
+   "kind": "chair",
+   "at": {
+    "x": 12.9,
+    "y": 0,
+    "z": 8.3
+   },
+   "setMesh": "Prop_officelobby-chair-16"
+  },
+  {
+   "id": "officelobby:chair:17",
+   "kind": "chair",
+   "at": {
+    "x": 13.8,
+    "y": 0,
+    "z": 8.3
+   },
+   "setMesh": "Prop_officelobby-chair-17"
+  },
+  {
+   "id": "officelobby:chair:18",
+   "kind": "chair",
+   "at": {
+    "x": 14.7,
+    "y": 0,
+    "z": 8.3
+   },
+   "setMesh": "Prop_officelobby-chair-18"
+  },
+  {
+   "id": "officelobby:chair:19",
+   "kind": "chair",
+   "at": {
+    "x": 15.6,
+    "y": 0,
+    "z": 8.3
+   },
+   "setMesh": "Prop_officelobby-chair-19"
+  },
+  {
+   "id": "officelobby:tree:0",
+   "kind": "tree",
+   "at": {
+    "x": 2.3,
+    "y": 0,
+    "z": 2.4
+   }
+  },
+  {
+   "id": "officelobby:tree:1",
+   "kind": "tree",
+   "at": {
+    "x": 17.7,
+    "y": 0,
+    "z": 2.4
+   }
+  },
+  {
+   "id": "officelobby:tree:2",
+   "kind": "tree",
+   "at": {
+    "x": 2.3,
+    "y": 0,
+    "z": 11.6
+   }
+  },
+  {
+   "id": "officelobby:tree:3",
+   "kind": "tree",
+   "at": {
+    "x": 16.6,
+    "y": 0,
+    "z": 12.6
+   }
+  },
+  {
+   "id": "officelobby:tree:4",
+   "kind": "tree",
+   "at": {
+    "x": 7.0,
+    "y": 0,
+    "z": 1.2
+   }
+  },
+  {
+   "id": "officelobby:tree:5",
+   "kind": "tree",
+   "at": {
+    "x": 13.0,
+    "y": 0,
+    "z": 1.2
+   }
+  }
+ ],
+ "npcs": [
+  {
+   "id": "officelobby:ticket",
+   "at": {
+    "x": 6.4,
+    "y": 0,
+    "z": 7.15
+   },
+   "facing": {
+    "x": 0.0,
+    "z": 1.0
+   },
+   "sprite": "workerCream",
+   "talk": [
+    {
+     "face": "",
+     "text": "My number was called. Not out loud. I just know."
+    }
+   ]
+  },
+  {
+   "id": "officelobby:early",
+   "at": {
+    "x": 16.9,
+    "y": 0,
+    "z": 9.4
+   },
+   "facing": {
+    "x": -1.0,
+    "z": 0.0
+   },
+   "sprite": "workerLilac",
+   "talk": [
+    {
+     "face": "",
+     "text": "I came in early to be early. Now I'm early for tomorrow."
+    }
+   ]
+  }
+ ],
+ "pickups": [],
+ "hints": [],
+ "glows": [
+  {
+   "at": {
+    "x": 19.85,
+    "y": 2.66,
+    "z": 11.0
+   },
+   "color": "#30f070",
+   "r": 0.9,
+   "floor": 0.0,
+   "reflect": false
+  },
+  {
+   "at": {
+    "x": 4.0,
+    "y": 3.3,
+    "z": 0.2
+   },
+   "color": "#ffd8a0",
+   "r": 0.8,
+   "floor": 0.0,
+   "reflect": false
+  },
+  {
+   "at": {
+    "x": 10.0,
+    "y": 3.3,
+    "z": 0.2
+   },
+   "color": "#ffd8a0",
+   "r": 0.8,
+   "floor": 0.0,
+   "reflect": false
+  },
+  {
+   "at": {
+    "x": 16.0,
+    "y": 3.3,
+    "z": 0.2
+   },
+   "color": "#ffd8a0",
+   "r": 0.8,
+   "floor": 0.0,
+   "reflect": false
+  }
+ ],
+ "spots": []
+}

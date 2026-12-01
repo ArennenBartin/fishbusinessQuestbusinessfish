@@ -1,0 +1,562 @@
+{
+ "key": "office",
+ "name": "The central office",
+ "size": {
+  "w": 14.0,
+  "d": 10.0,
+  "h": 3.4
+ },
+ "model": "sets/office.glb",
+ "bgm": "moon tower",
+ "light": "indoor",
+ "camera": {
+  "pitchDeg": 34,
+  "fovDeg": 30,
+  "distance": 15
+ },
+ "fishStart": {
+  "x": 7.0,
+  "y": 0,
+  "z": 8.4
+ },
+ "pieces": [
+  {
+   "id": "floor",
+   "min": {
+    "x": -1,
+    "y": -1,
+    "z": -1
+   },
+   "max": {
+    "x": 15.0,
+    "y": 0,
+    "z": 11.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-n",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": -1
+   },
+   "max": {
+    "x": 15.0,
+    "y": 3.4,
+    "z": 0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-w",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 0
+   },
+   "max": {
+    "x": 0,
+    "y": 3.4,
+    "z": 10.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-e",
+   "min": {
+    "x": 14.0,
+    "y": 0,
+    "z": 0
+   },
+   "max": {
+    "x": 15.0,
+    "y": 3.4,
+    "z": 10.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "wall-s",
+   "min": {
+    "x": -1,
+    "y": 0,
+    "z": 10.0
+   },
+   "max": {
+    "x": 15.0,
+    "y": 6.4,
+    "z": 11.0
+   },
+   "name": "Wall",
+   "look": "none",
+   "structural": true
+  },
+  {
+   "id": "office-desk-0",
+   "min": {
+    "x": 1.6,
+    "y": 0.0,
+    "z": 1.7
+   },
+   "max": {
+    "x": 2.8000000000000003,
+    "y": 0.75,
+    "z": 2.3
+   },
+   "look": "desk",
+   "name": "Desk",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Desk status: at work."
+    }
+   ],
+   "hit": [
+    {
+     "face": "",
+     "text": "\u2014 *thunk*"
+    }
+   ]
+  },
+  {
+   "id": "office-desk-1",
+   "min": {
+    "x": 6.0,
+    "y": 0.0,
+    "z": 1.7
+   },
+   "max": {
+    "x": 7.199999999999999,
+    "y": 0.75,
+    "z": 2.3
+   },
+   "look": "desk",
+   "name": "Desk",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Desk status: at work."
+    }
+   ],
+   "hit": [
+    {
+     "face": "",
+     "text": "\u2014 *thunk*"
+    }
+   ]
+  },
+  {
+   "id": "office-desk-2",
+   "min": {
+    "x": 10.4,
+    "y": 0.0,
+    "z": 1.7
+   },
+   "max": {
+    "x": 11.6,
+    "y": 0.75,
+    "z": 2.3
+   },
+   "look": "desk",
+   "name": "Desk",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Desk status: at work."
+    }
+   ],
+   "hit": [
+    {
+     "face": "",
+     "text": "\u2014 *thunk*"
+    }
+   ]
+  },
+  {
+   "id": "office-desk-3",
+   "min": {
+    "x": 1.6,
+    "y": 0.0,
+    "z": 5.3
+   },
+   "max": {
+    "x": 2.8000000000000003,
+    "y": 0.75,
+    "z": 5.8999999999999995
+   },
+   "look": "desk",
+   "name": "Guy's desk",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Desk status: clocked in."
+    }
+   ],
+   "hit": [
+    {
+     "face": "",
+     "text": "\u2014 *thunk*"
+    }
+   ]
+  },
+  {
+   "id": "office-desk-4",
+   "min": {
+    "x": 6.0,
+    "y": 0.0,
+    "z": 5.3
+   },
+   "max": {
+    "x": 7.199999999999999,
+    "y": 0.75,
+    "z": 5.8999999999999995
+   },
+   "look": "desk",
+   "name": "Your desk",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Desk status: mine."
+    },
+    {
+     "face": "Actor1",
+     "text": "In-tray: empty. For now."
+    }
+   ],
+   "hit": [
+    {
+     "face": "",
+     "text": "\u2014 *thud*. The chair spins round once on its own."
+    }
+   ]
+  },
+  {
+   "id": "office-desk-5",
+   "min": {
+    "x": 10.4,
+    "y": 0.0,
+    "z": 5.3
+   },
+   "max": {
+    "x": 11.6,
+    "y": 0.75,
+    "z": 5.8999999999999995
+   },
+   "look": "desk",
+   "name": "Desk",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Desk status: at work."
+    }
+   ],
+   "hit": [
+    {
+     "face": "",
+     "text": "\u2014 *thunk*"
+    }
+   ]
+  },
+  {
+   "id": "cubbies",
+   "min": {
+    "x": 3.588,
+    "y": -0.013,
+    "z": 0.01999999999999999
+   },
+   "max": {
+    "x": 5.212000000000001,
+    "y": 1.9000000000000001,
+    "z": 0.42000000000000004
+   },
+   "look": "none",
+   "name": "Cubbies",
+   "account": [
+    {
+     "face": "Actor1",
+     "text": "Cubbies status: full."
+    }
+   ],
+   "hit": [
+    {
+     "face": "",
+     "text": "\u2014 *thunk*"
+    }
+   ]
+  }
+ ],
+ "doors": [
+  {
+   "box": {
+    "min": {
+     "x": 6.3,
+     "y": -0.5,
+     "z": 9.45
+    },
+    "max": {
+     "x": 7.7,
+     "y": 2.0,
+     "z": 10.5
+    }
+   },
+   "to": "officelobby",
+   "at": null
+  }
+ ],
+ "entrances": {
+  "officelobby": {
+   "at": {
+    "x": 7.0,
+    "y": 0,
+    "z": 8.4
+   },
+   "facing": {
+    "x": 0.0,
+    "z": -1.0
+   }
+  }
+ },
+ "props": [
+  {
+   "id": "office-desk-0-monitor0",
+   "kind": "monitor",
+   "at": {
+    "x": 2.2,
+    "y": 0.76,
+    "z": 2.07
+   },
+   "setMesh": "Prop_office-desk-0-monitor0"
+  },
+  {
+   "id": "office-desk-1-monitor0",
+   "kind": "monitor",
+   "at": {
+    "x": 6.6,
+    "y": 0.76,
+    "z": 2.07
+   },
+   "setMesh": "Prop_office-desk-1-monitor0"
+  },
+  {
+   "id": "office-desk-1-chair",
+   "kind": "swivelChair",
+   "at": {
+    "x": 6.6,
+    "y": 0,
+    "z": 2.75
+   },
+   "setMesh": "Prop_office-desk-1-chair"
+  },
+  {
+   "id": "office-desk-2-monitor0",
+   "kind": "monitor",
+   "at": {
+    "x": 11.0,
+    "y": 0.76,
+    "z": 2.07
+   },
+   "setMesh": "Prop_office-desk-2-monitor0"
+  },
+  {
+   "id": "office-desk-3-monitor0",
+   "kind": "monitor",
+   "at": {
+    "x": 2.2,
+    "y": 0.76,
+    "z": 5.67
+   },
+   "setMesh": "Prop_office-desk-3-monitor0"
+  },
+  {
+   "id": "office-desk-3-chair",
+   "kind": "swivelChair",
+   "at": {
+    "x": 2.2,
+    "y": 0,
+    "z": 6.35
+   },
+   "setMesh": "Prop_office-desk-3-chair"
+  },
+  {
+   "id": "office-desk-4-laptop0",
+   "kind": "laptop",
+   "at": {
+    "x": 6.6,
+    "y": 0.76,
+    "z": 5.6
+   },
+   "setMesh": "Prop_office-desk-4-laptop0"
+  },
+  {
+   "id": "office-desk-4-chair",
+   "kind": "swivelChair",
+   "at": {
+    "x": 6.6,
+    "y": 0,
+    "z": 6.35
+   },
+   "setMesh": "Prop_office-desk-4-chair"
+  },
+  {
+   "id": "office-desk-5-monitor0",
+   "kind": "monitor",
+   "at": {
+    "x": 11.0,
+    "y": 0.76,
+    "z": 5.67
+   },
+   "setMesh": "Prop_office-desk-5-monitor0"
+  },
+  {
+   "id": "office:tree:0",
+   "kind": "tree",
+   "at": {
+    "x": 13.2,
+    "y": 0,
+    "z": 0.7
+   }
+  },
+  {
+   "id": "office:plant:0",
+   "kind": "plant",
+   "at": {
+    "x": 0.7,
+    "y": 0,
+    "z": 0.7
+   }
+  },
+  {
+   "id": "office:printer:0",
+   "kind": "printer",
+   "at": {
+    "x": 13.0,
+    "y": 0,
+    "z": 5.4
+   },
+   "form": "MED-5"
+  },
+  {
+   "id": "office:bin:0",
+   "kind": "bin",
+   "at": {
+    "x": 4.4,
+    "y": 0,
+    "z": 6.6
+   }
+  }
+ ],
+ "npcs": [
+  {
+   "id": "office:typist",
+   "at": {
+    "x": 2.2,
+    "y": 0,
+    "z": 2.62
+   },
+   "facing": {
+    "x": 0.0,
+    "z": -1.0
+   },
+   "sprite": "worker",
+   "talk": [
+    {
+     "face": "",
+     "text": "The screen says I'm doing well. It doesn't say at what."
+    }
+   ]
+  },
+  {
+   "id": "office:window",
+   "at": {
+    "x": 11.0,
+    "y": 0,
+    "z": 2.62
+   },
+   "facing": {
+    "x": 0.0,
+    "z": -1.0
+   },
+   "sprite": "workerCream",
+   "talk": [
+    {
+     "face": "",
+     "text": "There used to be a window here. I still look out of it."
+    }
+   ]
+  },
+  {
+   "id": "office:plants",
+   "at": {
+    "x": 11.0,
+    "y": 0,
+    "z": 6.22
+   },
+   "facing": {
+    "x": 0.0,
+    "z": -1.0
+   },
+   "sprite": "workerCoral",
+   "talk": [
+    {
+     "face": "",
+     "text": "I water them. They water me back. It's a system."
+    }
+   ]
+  },
+  {
+   "id": "office:manager",
+   "at": {
+    "x": 6.6,
+    "y": 0,
+    "z": 1.38
+   },
+   "facing": {
+    "x": 0.0,
+    "z": 1.0
+   },
+   "sprite": "manager",
+   "talk": [
+    {
+     "face": "",
+     "text": "What are you doing here? Go! Begone!"
+    }
+   ]
+  },
+  {
+   "id": "office:guy",
+   "at": {
+    "x": 4.1,
+    "y": 0,
+    "z": 4.45
+   },
+   "facing": {
+    "x": 0,
+    "z": 1
+   },
+   "sprite": "guy",
+   "talk": [
+    {
+     "face": "",
+     "text": "A great day to be human! :)"
+    },
+    {
+     "face": "Actor1",
+     "text": "Yeah, man."
+    }
+   ]
+  }
+ ],
+ "pickups": [],
+ "hints": [],
+ "glows": [],
+ "spots": []
+}
